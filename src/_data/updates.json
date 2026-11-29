@@ -1,5 +1,10 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.3.0-1",
+    "date": "2026-11-29T01:01:48Z"
+  },
+  {
     "name": "github-copilot-cli",
     "version": "1.0.117-1",
     "date": "2026-11-28T11:13:23Z"
@@ -18,11 +23,6 @@
     "name": "infisical",
     "version": "0.45.15-1",
     "date": "2026-11-26T16:46:21Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.2.1-1",
-    "date": "2026-11-26T00:08:52Z"
   },
   {
     "name": "visual-studio-code-bin",
