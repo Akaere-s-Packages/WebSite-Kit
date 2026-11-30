@@ -6,15 +6,15 @@
   "maintainer": "Integral",
   "submitter": "redchenjs",
   "votes": 113,
-  "popularity": 1.250512,
+  "popularity": 1.084418,
   "first_submitted": "2019-10-24T14:27:34Z",
   "description": "New Linux QQ based on Electron",
   "url": "https://im.qq.com/linuxqq",
   "licenses": [
     "LicenseRef-QQ"
   ],
-  "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41275821220/job/124757717874",
+  "build_status": "build_failed",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/46478223411/job/142058219629",
   "version": "5:3.2.35_54395-1",
   "last_updated": "2026-11-01T05:39:05Z",
   "packager": "Lilithya <me@lilithya.su>",
@@ -66,16 +66,16 @@
       "name": "linuxqq.sh"
     },
     {
-      "name": "linuxqq_3.2.35-54395_amd64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79/linuxqq_3.2.35-54395_amd64.deb"
+      "name": "linuxqq_3.2.36-55123_amd64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_amd64.deb"
     },
     {
-      "name": "linuxqq_3.2.35-54395_arm64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79/linuxqq_3.2.35-54395_arm64.deb"
+      "name": "linuxqq_3.2.36-55123_arm64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_arm64.deb"
     },
     {
-      "name": "linuxqq_3.2.35-54395_loongarch64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79/linuxqq_3.2.35-54395_loongarch64.deb"
+      "name": "linuxqq_3.2.36-55123_loongarch64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_loongarch64.deb"
     }
   ],
   "files": [
@@ -6238,6 +6238,6 @@
   ],
   "package_size_bytes": 655980173,
   "required_by": [],
-  "filename": "linuxqq-5:3.2.35_54395-1-x86_64.pkg.tar.zst",
-  "sha256": "958b934b338923bd79fc52381e1812b31fb3b716cb1376b2d857f68e86c7a4de"
+  "filename": null,
+  "sha256": null
 }

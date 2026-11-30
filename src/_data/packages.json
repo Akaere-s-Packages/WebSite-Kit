@@ -92,7 +92,7 @@
     "description": "New Linux QQ based on Electron",
     "maintainer": "Integral",
     "last_updated": "2026-11-01T05:39:05Z",
-    "build_status": "published",
+    "build_status": "build_failed",
     "detail_url": "/packages/linuxqq/"
   },
   {
