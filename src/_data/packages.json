@@ -112,10 +112,10 @@
     "pkgbase": "netbird-bin",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "0.84.0-1",
+    "version": "0.84.1-1",
     "description": "WireGuard-based mesh network",
     "maintainer": "tarball",
-    "last_updated": "2026-11-27T19:22:21Z",
+    "last_updated": "2026-12-03T08:39:35Z",
     "build_status": "published",
     "detail_url": "/packages/netbird-bin/"
   },

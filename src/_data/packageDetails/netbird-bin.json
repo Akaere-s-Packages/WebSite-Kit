@@ -14,9 +14,9 @@
     "BSD-3-Clause"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/46055898785/job/140698264646",
-  "version": "0.84.0-1",
-  "last_updated": "2026-11-27T19:22:21Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47068049177/job/144120125297",
+  "version": "0.84.1-1",
+  "last_updated": "2026-12-03T08:39:35Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -89,6 +89,6 @@
     }
   ],
   "required_by": [],
-  "filename": "netbird-bin-0.84.0-1-x86_64.pkg.tar.zst",
-  "sha256": "0abcdaf391136e68ea0e959abb134eacbeefd752fa7fc1f90097e5143d5a0963"
+  "filename": "netbird-bin-0.84.1-1-x86_64.pkg.tar.zst",
+  "sha256": "681210eb4f9c154fdc755ec416758a751d40ea7fd6e143e98a6660d46acbfc12"
 }

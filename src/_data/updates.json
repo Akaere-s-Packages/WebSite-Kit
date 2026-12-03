@@ -1,5 +1,10 @@
 [
   {
+    "name": "netbird-bin",
+    "version": "0.84.1-1",
+    "date": "2026-12-03T08:39:35Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.335-1",
     "date": "2026-12-03T08:35:38Z"
@@ -23,11 +28,6 @@
     "name": "pi",
     "version": "1.7.0-1",
     "date": "2026-11-27T19:26:36Z"
-  },
-  {
-    "name": "netbird-bin",
-    "version": "0.84.0-1",
-    "date": "2026-11-27T19:22:21Z"
   },
   {
     "name": "infisical",
