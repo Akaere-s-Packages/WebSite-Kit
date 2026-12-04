@@ -88,12 +88,12 @@
       "url": "https://code.claude.com/docs/en/legal-and-compliance.md"
     },
     {
-      "name": "claude-2.1.335-x86_64",
-      "url": "https://downloads.claude.ai/claude-code-releases/2.1.335/linux-x64/claude"
+      "name": "claude-2.1.336-x86_64",
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude"
     },
     {
-      "name": "claude-2.1.335-aarch64",
-      "url": "https://downloads.claude.ai/claude-code-releases/2.1.335/linux-arm64/claude"
+      "name": "claude-2.1.336-aarch64",
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-arm64/claude"
     }
   ],
   "required_by": [],

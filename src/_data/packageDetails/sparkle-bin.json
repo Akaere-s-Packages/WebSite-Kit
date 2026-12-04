@@ -14,9 +14,9 @@
     "GPL-3.0-only"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41893980104/job/126798563423",
-  "version": "1.26.10-1",
-  "last_updated": "2026-11-04T19:12:02Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47285530334/job/144881262508",
+  "version": "1.26.11-1",
+  "last_updated": "2026-12-04T07:02:34Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -145,7 +145,7 @@
       "repo": "core"
     }
   ],
-  "package_size_bytes": 536431035,
+  "package_size_bytes": 536899317,
   "files": [
     {
       "path": "/opt/sparkle/LICENSE.electron.txt",
@@ -161,11 +161,11 @@
     },
     {
       "path": "/opt/sparkle/chrome_100_percent.pak",
-      "size_bytes": 568310
+      "size_bytes": 568371
     },
     {
       "path": "/opt/sparkle/chrome_200_percent.pak",
-      "size_bytes": 927734
+      "size_bytes": 927795
     },
     {
       "path": "/opt/sparkle/chrome_crashpad_handler",
@@ -173,19 +173,19 @@
     },
     {
       "path": "/opt/sparkle/icudtl.dat",
-      "size_bytes": 10824432
+      "size_bytes": 10824576
     },
     {
       "path": "/opt/sparkle/libffmpeg.so",
-      "size_bytes": 2794016
+      "size_bytes": 2794144
     },
     {
       "path": "/opt/sparkle/libvk_swiftshader.so",
-      "size_bytes": 4575032
+      "size_bytes": 4575064
     },
     {
       "path": "/opt/sparkle/libvulkan.so.1",
-      "size_bytes": 670840
+      "size_bytes": 670888
     },
     {
       "path": "/opt/sparkle/locales/af.pak",
@@ -197,7 +197,7 @@
     },
     {
       "path": "/opt/sparkle/locales/ar.pak",
-      "size_bytes": 166488
+      "size_bytes": 166497
     },
     {
       "path": "/opt/sparkle/locales/bg.pak",
@@ -237,7 +237,7 @@
     },
     {
       "path": "/opt/sparkle/locales/es-419.pak",
-      "size_bytes": 114257
+      "size_bytes": 114260
     },
     {
       "path": "/opt/sparkle/locales/es.pak",
@@ -329,7 +329,7 @@
     },
     {
       "path": "/opt/sparkle/locales/nl.pak",
-      "size_bytes": 108996
+      "size_bytes": 108994
     },
     {
       "path": "/opt/sparkle/locales/pl.pak",
@@ -385,7 +385,7 @@
     },
     {
       "path": "/opt/sparkle/locales/tr.pak",
-      "size_bytes": 111560
+      "size_bytes": 111553
     },
     {
       "path": "/opt/sparkle/locales/uk.pak",
@@ -405,11 +405,11 @@
     },
     {
       "path": "/opt/sparkle/locales/zh-TW.pak",
-      "size_bytes": 92384
+      "size_bytes": 92377
     },
     {
       "path": "/opt/sparkle/resources.pak",
-      "size_bytes": 13572592
+      "size_bytes": 13573248
     },
     {
       "path": "/opt/sparkle/resources/app-update.yml",
@@ -417,7 +417,7 @@
     },
     {
       "path": "/opt/sparkle/resources/app.asar",
-      "size_bytes": 59504683
+      "size_bytes": 59598631
     },
     {
       "path": "/opt/sparkle/resources/app.asar.unpacked/node_modules/@uruhalushia/sparkle-native-linux-x64-gnu/package.json",
@@ -433,31 +433,31 @@
     },
     {
       "path": "/opt/sparkle/resources/files/ASN.mmdb",
-      "size_bytes": 9000080
+      "size_bytes": 9081677
     },
     {
       "path": "/opt/sparkle/resources/files/BundleMRS.7z",
-      "size_bytes": 9332700
+      "size_bytes": 9475161
     },
     {
       "path": "/opt/sparkle/resources/files/country.mmdb",
-      "size_bytes": 402703
+      "size_bytes": 407464
     },
     {
       "path": "/opt/sparkle/resources/files/geoip.dat",
-      "size_bytes": 16549675
+      "size_bytes": 16676025
     },
     {
       "path": "/opt/sparkle/resources/files/geoip.metadb",
-      "size_bytes": 8426932
+      "size_bytes": 8505514
     },
     {
       "path": "/opt/sparkle/resources/files/geosite.dat",
-      "size_bytes": 4354422
+      "size_bytes": 4353819
     },
     {
       "path": "/opt/sparkle/resources/files/sparkle-service",
-      "size_bytes": 10618592
+      "size_bytes": 10647232
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/144x144.png",
@@ -496,80 +496,80 @@
       "size_bytes": 11069
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/APISetting-dc242b55.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/APISetting-42dda052.js",
       "size_bytes": 13414
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/APISetting-dc242b55.js.gz",
-      "size_bytes": 4385
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/APISetting-42dda052.js.gz",
+      "size_bytes": 4384
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/AboutUs-15d822c0.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/AboutUs-e4ef05dc.js",
       "size_bytes": 2847
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Archive-0b00bc94.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Archive-12e7bf84.js",
       "size_bytes": 24780
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Archive-0b00bc94.js.gz",
-      "size_bytes": 6528
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Archive-12e7bf84.js.gz",
+      "size_bytes": 6529
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/FileEditor-413c33af.js",
-      "size_bytes": 27730
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/FileEditor-0ab37325.js",
+      "size_bytes": 27828
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/FileEditor-413c33af.js.gz",
-      "size_bytes": 8460
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/FileEditor-0ab37325.js.gz",
+      "size_bytes": 8499
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Logs-bc7f0123.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Logs-d07ecd0a.js",
       "size_bytes": 307
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/NotFound-26fb62c3.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/NotFound-a4e525ae.js",
       "size_bytes": 743
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Share-fb15fdc8.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Share-aeea34b7.js",
       "size_bytes": 23852
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Share-fb15fdc8.js.gz",
-      "size_bytes": 7197
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/Share-aeea34b7.js.gz",
+      "size_bytes": 7199
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/ShareEditorPage-77e396aa.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/ShareEditorPage-7c034ff1.js",
       "size_bytes": 30670
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/ShareEditorPage-77e396aa.js.gz",
-      "size_bytes": 9413
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/ShareEditorPage-7c034ff1.js.gz",
+      "size_bytes": 9412
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SubEditor-ef27f52b.js",
-      "size_bytes": 40084
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SubEditor-dccfdd7d.js",
+      "size_bytes": 40292
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SubEditor-ef27f52b.js.gz",
-      "size_bytes": 12393
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SubEditor-dccfdd7d.js.gz",
+      "size_bytes": 12420
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SyncEditor-35814db4.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SyncEditor-9c36fb6b.js",
       "size_bytes": 16217
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SyncEditor-35814db4.js.gz",
-      "size_bytes": 5345
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/SyncEditor-9c36fb6b.js.gz",
+      "size_bytes": 5346
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/actionsToPorcess-39a5178a.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/actionsToPorcess-4a903f6a.js",
       "size_bytes": 52916
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/actionsToPorcess-39a5178a.js.gz",
-      "size_bytes": 15084
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/actionsToPorcess-4a903f6a.js.gz",
+      "size_bytes": 15085
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/core-bdfb7bbc.js",
@@ -596,12 +596,12 @@
       "size_bytes": 186651
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/editorTabState-fb6dd74d.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/editorTabState-9fd099f1.js",
       "size_bytes": 15691
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/editorTabState-fb6dd74d.js.gz",
-      "size_bytes": 5294
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/editorTabState-9fd099f1.js.gz",
+      "size_bytes": 5295
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/editorTabValidation-f55eba00.js",
@@ -640,7 +640,7 @@
       "size_bytes": 7568
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/index-ea3c5cca.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/index-cf9479ab.js",
       "size_bytes": 1541
     },
     {
@@ -664,20 +664,20 @@
       "size_bytes": 3252
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/main-1712152b.js",
-      "size_bytes": 821655
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/main-94c7a655.js",
+      "size_bytes": 821697
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/main-1712152b.js.gz",
-      "size_bytes": 257859
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/main-94c7a655.js.gz",
+      "size_bytes": 257867
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/moreSetting-1bf8574d.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/moreSetting-f4cab563.js",
       "size_bytes": 17161
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/moreSetting-1bf8574d.js.gz",
-      "size_bytes": 3960
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/moreSetting-f4cab563.js.gz",
+      "size_bytes": 3961
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/nutui-52d90713.js",
@@ -688,7 +688,7 @@
       "size_bytes": 34137
     },
     {
-      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/useListViewModeSelectionLock-868f41cd.js",
+      "path": "/opt/sparkle/resources/files/sub-store-frontend/chunks/useListViewModeSelectionLock-52512978.js",
       "size_bytes": 269
     },
     {
@@ -725,7 +725,7 @@
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/css/FileEditor.css",
-      "size_bytes": 6095
+      "size_bytes": 6097
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store-frontend/css/NotFound.css",
@@ -1105,7 +1105,7 @@
     },
     {
       "path": "/opt/sparkle/resources/files/sub-store.bundle.js",
-      "size_bytes": 3347057
+      "size_bytes": 3380543
     },
     {
       "path": "/opt/sparkle/resources/package-type",
@@ -1113,23 +1113,23 @@
     },
     {
       "path": "/opt/sparkle/resources/sidecar/mihomo",
-      "size_bytes": 62016408
+      "size_bytes": 61887160
     },
     {
       "path": "/opt/sparkle/resources/sidecar/mihomo-alpha",
-      "size_bytes": 62041248
+      "size_bytes": 61928256
     },
     {
       "path": "/opt/sparkle/snapshot_blob.bin",
-      "size_bytes": 374096
+      "size_bytes": 374568
     },
     {
       "path": "/opt/sparkle/sparkle",
-      "size_bytes": 234458440
+      "size_bytes": 234577224
     },
     {
       "path": "/opt/sparkle/v8_context_snapshot.bin",
-      "size_bytes": 753112
+      "size_bytes": 753600
     },
     {
       "path": "/opt/sparkle/vk_swiftshader_icd.json",
@@ -1141,7 +1141,7 @@
     },
     {
       "path": "/usr/share/doc/sparkle/changelog.gz",
-      "size_bytes": 142
+      "size_bytes": 143
     },
     {
       "path": "/usr/share/icons/hicolor/512x512/apps/sparkle.png",
@@ -1159,6 +1159,6 @@
     }
   ],
   "required_by": [],
-  "filename": "sparkle-bin-1.26.10-1-x86_64.pkg.tar.zst",
-  "sha256": "16f46f3591e659e8cca51bc2b3fde753bf07a085d1a8db02e915d335298fee01"
+  "filename": "sparkle-bin-1.26.11-1-x86_64.pkg.tar.zst",
+  "sha256": "6adc02a4ca031aaf806122deae5f1accfb32dc9685ef9b56641d09fad51cf4c8"
 }

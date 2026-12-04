@@ -1,5 +1,10 @@
 [
   {
+    "name": "sparkle-bin",
+    "version": "1.26.11-1",
+    "date": "2026-12-04T07:02:34Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.4.1-1",
     "date": "2026-12-03T08:43:35Z"
@@ -78,11 +83,6 @@
     "name": "nexttrace-bin",
     "version": "1.7.6-1",
     "date": "2026-11-06T22:08:27Z"
-  },
-  {
-    "name": "sparkle-bin",
-    "version": "1.26.10-1",
-    "date": "2026-11-04T19:12:02Z"
   },
   {
     "name": "yubico-authenticator",
