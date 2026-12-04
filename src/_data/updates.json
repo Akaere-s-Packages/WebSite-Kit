@@ -1,5 +1,10 @@
 [
   {
+    "name": "github-copilot-cli",
+    "version": "1.0.120-1",
+    "date": "2026-12-04T07:06:48Z"
+  },
+  {
     "name": "sparkle-bin",
     "version": "1.26.11-1",
     "date": "2026-12-04T07:02:34Z"
@@ -23,11 +28,6 @@
     "name": "google-chrome",
     "version": "158.0.8127.107-1",
     "date": "2026-12-02T06:36:37Z"
-  },
-  {
-    "name": "github-copilot-cli",
-    "version": "1.0.118-1",
-    "date": "2026-12-02T06:32:09Z"
   },
   {
     "name": "pi",
