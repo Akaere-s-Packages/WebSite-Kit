@@ -1,5 +1,10 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.4.4-1",
+    "date": "2026-12-04T23:00:30Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.336-1",
     "date": "2026-12-04T07:16:38Z"
@@ -18,11 +23,6 @@
     "name": "sparkle-bin",
     "version": "1.26.11-1",
     "date": "2026-12-04T07:02:34Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.4.1-1",
-    "date": "2026-12-03T08:43:35Z"
   },
   {
     "name": "netbird-bin",

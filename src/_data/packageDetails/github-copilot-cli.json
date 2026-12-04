@@ -6,7 +6,7 @@
   "maintainer": "Dominiquini",
   "submitter": "Dominiquini",
   "votes": 14,
-  "popularity": 0.153734,
+  "popularity": 0.133371,
   "first_submitted": "2025-10-23T17:21:06Z",
   "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.",
   "url": "https://github.com/github/copilot-cli",
@@ -160,12 +160,12 @@
   ],
   "sources": [
     {
-      "name": "copilot-1.0.120.tgz",
-      "url": "https://registry.npmjs.org/@github/copilot/-/copilot-1.0.120.tgz"
+      "name": "copilot-1.0.121.tgz",
+      "url": "https://registry.npmjs.org/@github/copilot/-/copilot-1.0.121.tgz"
     },
     {
-      "name": "CHANGELOG-1.0.120.md",
-      "url": "https://raw.githubusercontent.com/github/copilot-cli/v1.0.120/changelog.md"
+      "name": "CHANGELOG-1.0.121.md",
+      "url": "https://raw.githubusercontent.com/github/copilot-cli/v1.0.121/changelog.md"
     }
   ],
   "required_by": [],
