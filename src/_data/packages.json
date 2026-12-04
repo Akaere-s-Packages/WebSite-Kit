@@ -28,10 +28,10 @@
     "pkgbase": "claude-code",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "2.1.335-1",
+    "version": "2.1.336-1",
     "description": "An agentic coding tool that lives in your terminal",
     "maintainer": "cg505",
-    "last_updated": "2026-12-03T08:35:38Z",
+    "last_updated": "2026-12-04T07:16:38Z",
     "build_status": "published",
     "detail_url": "/packages/claude-code/"
   },

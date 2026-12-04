@@ -14,9 +14,9 @@
     "LicenseRef-claude-code"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47067418537/job/144117974298",
-  "version": "2.1.335-1",
-  "last_updated": "2026-12-03T08:35:38Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47287440961/job/144887517558",
+  "version": "2.1.336-1",
+  "last_updated": "2026-12-04T07:16:38Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -67,11 +67,11 @@
       "description": "sandboxing"
     }
   ],
-  "package_size_bytes": 420077196,
+  "package_size_bytes": 425926204,
   "files": [
     {
       "path": "/opt/claude-code/bin/claude",
-      "size_bytes": 420069944
+      "size_bytes": 425918952
     },
     {
       "path": "/usr/bin/claude",
@@ -97,6 +97,6 @@
     }
   ],
   "required_by": [],
-  "filename": "claude-code-2.1.335-1-x86_64.pkg.tar.zst",
-  "sha256": "9b2eb70bb207978a36818325c91c4ee0c2ebb231c2b99ef1c13920f81ca34d07"
+  "filename": "claude-code-2.1.336-1-x86_64.pkg.tar.zst",
+  "sha256": "9d8f6af9bf67a59eb38fc2395f85d23ba19d74c7de2687670b8b21203dc4200a"
 }
