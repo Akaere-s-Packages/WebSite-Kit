@@ -1,5 +1,10 @@
 [
   {
+    "name": "pi",
+    "version": "1.8.0-1",
+    "date": "2026-12-04T23:06:37Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.4.4-1",
     "date": "2026-12-04T23:00:30Z"
@@ -33,11 +38,6 @@
     "name": "google-chrome",
     "version": "158.0.8127.107-1",
     "date": "2026-12-02T06:36:37Z"
-  },
-  {
-    "name": "pi",
-    "version": "1.7.0-1",
-    "date": "2026-11-27T19:26:36Z"
   },
   {
     "name": "infisical",

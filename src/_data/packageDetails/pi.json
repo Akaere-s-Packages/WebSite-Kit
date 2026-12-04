@@ -24,9 +24,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/46056305706/job/140699603432",
-  "version": "1.7.0-1",
-  "last_updated": "2026-11-27T19:26:36Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47443306156/job/145426410457",
+  "version": "1.8.0-1",
+  "last_updated": "2026-12-04T23:06:37Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -64,7 +64,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 133298469,
+  "package_size_bytes": 133725411,
   "files": [
     {
       "path": "/usr/bin/pi -> /usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/cli.js",
@@ -104,7 +104,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/.package-lock.json",
-      "size_bytes": 55912
+      "size_bytes": 55990
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@anthropic-ai/sdk/.github/logo.svg",
@@ -13480,31 +13480,47 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/README.md",
-      "size_bytes": 10980
+      "size_bytes": 12033
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.d.ts",
-      "size_bytes": 2960
+      "size_bytes": 3390
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.d.ts.map",
-      "size_bytes": 2166
+      "size_bytes": 2213
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.js",
-      "size_bytes": 26584
+      "size_bytes": 27342
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.js.map",
-      "size_bytes": 57365
+      "size_bytes": 59297
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.min.js",
-      "size_bytes": 10554
+      "size_bytes": 11931
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/index.min.js.map",
-      "size_bytes": 52292
+      "size_bytes": 58867
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/numeric-range.d.ts",
+      "size_bytes": 680
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/numeric-range.d.ts.map",
+      "size_bytes": 275
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/numeric-range.js",
+      "size_bytes": 2765
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/numeric-range.js.map",
+      "size_bytes": 6389
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/commonjs/package.json",
@@ -13528,27 +13544,43 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.d.ts",
-      "size_bytes": 2960
+      "size_bytes": 3390
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.d.ts.map",
-      "size_bytes": 2166
+      "size_bytes": 2213
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.js",
-      "size_bytes": 26432
+      "size_bytes": 27159
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.js.map",
-      "size_bytes": 57378
+      "size_bytes": 59334
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.min.js",
-      "size_bytes": 10231
+      "size_bytes": 11464
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.min.js.map",
-      "size_bytes": 52214
+      "size_bytes": 58738
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/numeric-range.d.ts",
+      "size_bytes": 680
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/numeric-range.d.ts.map",
+      "size_bytes": 275
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/numeric-range.js",
+      "size_bytes": 2627
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/numeric-range.js.map",
+      "size_bytes": 6372
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/package.json",
@@ -13576,7 +13608,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/src/index.ts",
-      "size_bytes": 27205
+      "size_bytes": 28274
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/src/numeric-range.ts",
+      "size_bytes": 2660
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/@isaacs/nonrecursive-glob-match/src/parse-class.ts",
@@ -20564,7 +20600,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/README.md",
-      "size_bytes": 4117
+      "size_bytes": 6674
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/index.js",
@@ -20576,23 +20612,23 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/lib/parse.js",
-      "size_bytes": 3065
+      "size_bytes": 4771
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/lib/util/escape.js",
-      "size_bytes": 1383
+      "size_bytes": 4083
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/lib/util/readShebang.js",
-      "size_bytes": 549
+      "size_bytes": 741
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/lib/util/resolveCommand.js",
-      "size_bytes": 1557
+      "size_bytes": 1791
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/cross-spawn/package.json",
-      "size_bytes": 1655
+      "size_bytes": 1582
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/data-uri-to-buffer/README.md",
@@ -26168,7 +26204,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/README.md",
-      "size_bytes": 20995
+      "size_bytes": 21988
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/assert-valid-pattern.d.ts",
@@ -26188,35 +26224,35 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/escape.d.ts",
-      "size_bytes": 781
+      "size_bytes": 999
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/escape.d.ts.map",
-      "size_bytes": 278
+      "size_bytes": 283
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/escape.js",
-      "size_bytes": 1253
+      "size_bytes": 2092
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/escape.js.map",
-      "size_bytes": 1890
+      "size_bytes": 3171
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/index.d.ts",
-      "size_bytes": 7528
+      "size_bytes": 7680
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/index.d.ts.map",
-      "size_bytes": 3836
+      "size_bytes": 3732
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/index.js",
-      "size_bytes": 63420
+      "size_bytes": 76477
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/index.js.map",
-      "size_bytes": 117647
+      "size_bytes": 140416
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/package.json",
@@ -26228,15 +26264,15 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/unescape.d.ts.map",
-      "size_bytes": 290
+      "size_bytes": 296
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/unescape.js",
-      "size_bytes": 1390
+      "size_bytes": 1627
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/commonjs/unescape.js.map",
-      "size_bytes": 2080
+      "size_bytes": 2524
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/assert-valid-pattern.d.ts",
@@ -26256,35 +26292,35 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/escape.d.ts",
-      "size_bytes": 781
+      "size_bytes": 999
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/escape.d.ts.map",
-      "size_bytes": 278
+      "size_bytes": 283
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/escape.js",
-      "size_bytes": 1133
+      "size_bytes": 1972
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/escape.js.map",
-      "size_bytes": 1874
+      "size_bytes": 3155
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/index.d.ts",
-      "size_bytes": 7528
+      "size_bytes": 7680
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/index.d.ts.map",
-      "size_bytes": 3836
+      "size_bytes": 3732
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/index.js",
-      "size_bytes": 62200
+      "size_bytes": 75257
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/index.js.map",
-      "size_bytes": 117686
+      "size_bytes": 140453
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/package.json",
@@ -26296,19 +26332,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/unescape.d.ts.map",
-      "size_bytes": 290
+      "size_bytes": 296
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/unescape.js",
-      "size_bytes": 1264
+      "size_bytes": 1488
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/dist/esm/unescape.js.map",
-      "size_bytes": 2064
+      "size_bytes": 2502
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/minimatch/package.json",
-      "size_bytes": 1862
+      "size_bytes": 1833
     },
     {
       "path": "/usr/lib/node_modules/pi/node_modules/ms/index.js",
@@ -55688,7 +55724,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/README.md",
-      "size_bytes": 114442
+      "size_bytes": 115032
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/anthropic-messages.d.ts",
@@ -55956,11 +55992,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/google-shared.js",
-      "size_bytes": 23679
+      "size_bytes": 23812
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/google-shared.js.map",
-      "size_bytes": 40470
+      "size_bytes": 40617
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/google-vertex.d.ts",
@@ -56100,11 +56136,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-codex-responses.js",
-      "size_bytes": 56197
+      "size_bytes": 56420
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-codex-responses.js.map",
-      "size_bytes": 110566
+      "size_bytes": 110865
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-codex-responses.lazy.d.ts",
@@ -56124,19 +56160,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions-reasoning.d.ts",
-      "size_bytes": 3199
+      "size_bytes": 3291
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions-reasoning.d.ts.map",
-      "size_bytes": 1642
+      "size_bytes": 1643
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions-reasoning.js",
-      "size_bytes": 5205
+      "size_bytes": 6044
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions-reasoning.js.map",
-      "size_bytes": 11822
+      "size_bytes": 13357
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions.d.ts",
@@ -56148,11 +56184,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions.js",
-      "size_bytes": 64544
+      "size_bytes": 64607
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions.js.map",
-      "size_bytes": 117528
+      "size_bytes": 117610
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openai-completions.lazy.d.ts",
@@ -56267,8 +56303,56 @@
       "size_bytes": 513
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.d.ts",
+      "size_bytes": 255
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.d.ts.map",
+      "size_bytes": 265
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.js",
+      "size_bytes": 4393
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.js.map",
+      "size_bytes": 9277
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.lazy.d.ts",
+      "size_bytes": 176
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.lazy.d.ts.map",
+      "size_bytes": 238
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.lazy.js",
+      "size_bytes": 249
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-chat-images.lazy.js.map",
+      "size_bytes": 666
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images-shared.d.ts",
+      "size_bytes": 649
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images-shared.d.ts.map",
+      "size_bytes": 651
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images-shared.js",
+      "size_bytes": 3301
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images-shared.js.map",
+      "size_bytes": 6859
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images.d.ts",
-      "size_bytes": 250
+      "size_bytes": 255
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images.d.ts.map",
@@ -56276,11 +56360,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images.js",
-      "size_bytes": 7475
+      "size_bytes": 3814
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images.js.map",
-      "size_bytes": 16555
+      "size_bytes": 7851
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/api/openrouter-images.lazy.d.ts",
@@ -56564,11 +56648,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/callback-server.js",
-      "size_bytes": 5800
+      "size_bytes": 6285
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/callback-server.js.map",
-      "size_bytes": 12796
+      "size_bytes": 13342
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/device-code.d.ts",
@@ -56660,11 +56744,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/openai-chatgpt.js",
-      "size_bytes": 11679
+      "size_bytes": 11623
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/openai-chatgpt.js.map",
-      "size_bytes": 21689
+      "size_bytes": 21623
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/auth/oauth/openai-codex.d.ts",
@@ -57252,11 +57336,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/baseten.js",
-      "size_bytes": 601
+      "size_bytes": 900
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/baseten.js.map",
-      "size_bytes": 1218
+      "size_bytes": 1718
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/baseten.models.d.ts",
@@ -57424,7 +57508,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/amazon-bedrock.json",
-      "size_bytes": 113733
+      "size_bytes": 114531
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/ant-ling.json",
@@ -57432,15 +57516,15 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/anthropic.json",
-      "size_bytes": 12738
+      "size_bytes": 11589
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/azure.json",
-      "size_bytes": 22052
+      "size_bytes": 22056
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/baseten.json",
-      "size_bytes": 14271
+      "size_bytes": 12560
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/cerebras.json",
@@ -57460,7 +57544,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/fireworks.json",
-      "size_bytes": 32897
+      "size_bytes": 33781
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/github-copilot.json",
@@ -57468,11 +57552,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/google-vertex.json",
-      "size_bytes": 9502
+      "size_bytes": 8133
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/google.json",
-      "size_bytes": 15124
+      "size_bytes": 15032
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/groq.json",
@@ -57480,7 +57564,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/huggingface.json",
-      "size_bytes": 54208
+      "size_bytes": 45157
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/kimi-coding.json",
@@ -57500,7 +57584,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/mistral.json",
-      "size_bytes": 10652
+      "size_bytes": 10246
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/moonshotai-cn.json",
@@ -57512,7 +57596,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/nvidia.json",
-      "size_bytes": 6923
+      "size_bytes": 6852
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/openai-codex.json",
@@ -57520,43 +57604,43 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/openai.json",
-      "size_bytes": 29877
+      "size_bytes": 29881
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/opencode-go.json",
-      "size_bytes": 18556
+      "size_bytes": 19301
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/opencode.json",
-      "size_bytes": 51858
+      "size_bytes": 52230
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/openrouter.json",
-      "size_bytes": 309187
+      "size_bytes": 307293
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/qwen-token-plan-cn.json",
-      "size_bytes": 11826
+      "size_bytes": 11828
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/qwen-token-plan-individual-cn.json",
-      "size_bytes": 8150
+      "size_bytes": 8152
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/qwen-token-plan-individual.json",
-      "size_bytes": 8111
+      "size_bytes": 8113
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/qwen-token-plan.json",
-      "size_bytes": 11766
+      "size_bytes": 11768
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/radius.json",
-      "size_bytes": 26294
+      "size_bytes": 33846
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/together.json",
-      "size_bytes": 15925
+      "size_bytes": 15228
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/typesafe.json",
@@ -57564,7 +57648,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/vercel-ai-gateway.json",
-      "size_bytes": 163678
+      "size_bytes": 164736
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/xai.json",
@@ -57588,11 +57672,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/zai-coding-cn.json",
-      "size_bytes": 3255
+      "size_bytes": 2050
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/data/zai.json",
-      "size_bytes": 4693
+      "size_bytes": 4700
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/deepseek.d.ts",
@@ -57836,19 +57920,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/images/register-builtins.d.ts",
-      "size_bytes": 261
+      "size_bytes": 343
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/images/register-builtins.d.ts.map",
-      "size_bytes": 297
+      "size_bytes": 350
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/images/register-builtins.js",
-      "size_bytes": 1220
+      "size_bytes": 1952
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/images/register-builtins.js.map",
-      "size_bytes": 2987
+      "size_bytes": 4763
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/kimi-coding.d.ts",
@@ -58196,11 +58280,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/opencode-go.js",
-      "size_bytes": 1194
+      "size_bytes": 1528
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/opencode-go.js.map",
-      "size_bytes": 2288
+      "size_bytes": 2798
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/opencode-go.models.d.ts",
@@ -58292,11 +58376,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/openrouter.js",
-      "size_bytes": 4292
+      "size_bytes": 4459
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/openrouter.js.map",
-      "size_bytes": 7739
+      "size_bytes": 7973
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/providers/openrouter.models.d.ts",
@@ -58860,11 +58944,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/types.d.ts",
-      "size_bytes": 34457
+      "size_bytes": 34612
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/types.d.ts.map",
-      "size_bytes": 18816
+      "size_bytes": 18916
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/types.js",
@@ -58872,7 +58956,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/types.js.map",
-      "size_bytes": 37070
+      "size_bytes": 37223
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/abort-signals.d.ts",
@@ -59116,35 +59200,35 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/openrouter-finish-reason.d.ts",
-      "size_bytes": 1949
+      "size_bytes": 1541
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/openrouter-finish-reason.d.ts.map",
-      "size_bytes": 491
+      "size_bytes": 485
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/openrouter-finish-reason.js",
-      "size_bytes": 3741
+      "size_bytes": 2387
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/openrouter-finish-reason.js.map",
-      "size_bytes": 5604
+      "size_bytes": 4029
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/overflow.d.ts",
-      "size_bytes": 3932
+      "size_bytes": 4019
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/overflow.d.ts.map",
-      "size_bytes": 459
+      "size_bytes": 460
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/overflow.js",
-      "size_bytes": 11126
+      "size_bytes": 11440
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/overflow.js.map",
-      "size_bytes": 13929
+      "size_bytes": 14278
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/provider-env.d.ts",
@@ -59188,11 +59272,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/retry.js",
-      "size_bytes": 13261
+      "size_bytes": 13635
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/retry.js.map",
-      "size_bytes": 20217
+      "size_bytes": 20683
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/ai/dist/utils/sanitize-unicode.d.ts",
@@ -59588,11 +59672,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/prelude-source.js",
-      "size_bytes": 20047
+      "size_bytes": 20028
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/prelude-source.js.map",
-      "size_bytes": 23187
+      "size_bytes": 23168
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/protocol.d.ts",
@@ -59636,11 +59720,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/vm.js",
-      "size_bytes": 14179
+      "size_bytes": 14165
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/vm.js.map",
-      "size_bytes": 25361
+      "size_bytes": 25347
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/codemode/dist/runtime/worker.d.ts",
@@ -59712,7 +59796,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/CHANGELOG.md",
-      "size_bytes": 751478
+      "size_bytes": 766108
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/README.md",
@@ -59783,15 +59867,15 @@
       "size_bytes": 402
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/anthropic-messages-VOAE66ME.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/anthropic-messages-TZF4LOZ3.js",
       "size_bytes": 36999
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/anthropic.js",
-      "size_bytes": 14498
+      "size_bytes": 14527
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/azure-openai-responses-FWQRNMCY.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/azure-openai-responses-OPCDWPFL.js",
       "size_bytes": 6215
     },
     {
@@ -59803,16 +59887,24 @@
       "size_bytes": 1513
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-2HV66XRA.js",
-      "size_bytes": 3041
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-3TDGKLEK.js",
+      "size_bytes": 44914
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-4RDFYA35.js",
-      "size_bytes": 1391655
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-4L3MQGA6.js",
+      "size_bytes": 3041
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-5AGIVGSV.js",
       "size_bytes": 112077
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-6FED4JSS.js",
+      "size_bytes": 1387642
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-6MVVCNIJ.js",
+      "size_bytes": 4732
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-6QGV3IWD.js",
@@ -59831,72 +59923,64 @@
       "size_bytes": 406
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-AIIDHDL2.js",
-      "size_bytes": 55243
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-BSRKXBKS.js",
+      "size_bytes": 2485
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-ARDROFM7.js",
-      "size_bytes": 96598
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-BXIXP3HJ.js",
+      "size_bytes": 21545
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-B5VNXULW.js",
-      "size_bytes": 11964
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-E2BKZKAA.js",
+      "size_bytes": 6861
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-D5E4JUBX.js",
-      "size_bytes": 30225
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-E3JXGAHC.js",
+      "size_bytes": 1340
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-D5U74ZAG.js",
-      "size_bytes": 17801
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-EANOEWGP.js",
+      "size_bytes": 31641
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-E3GEPN3H.js",
-      "size_bytes": 5664
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js",
+      "size_bytes": 2634087
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-FFMDRXC4.js",
       "size_bytes": 16900
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-G5K7SYL7.js",
-      "size_bytes": 41537
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-GBB3EUD7.js",
-      "size_bytes": 21545
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-GMDZZCKH.js",
-      "size_bytes": 1340
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-HFTJRRFR.js",
-      "size_bytes": 44914
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-H5S7TE7A.js",
+      "size_bytes": 111284
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-IEBK4HQA.js",
       "size_bytes": 1526
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-IKKTFUAW.js",
+      "size_bytes": 56741
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-INODY4DR.js",
       "size_bytes": 5287
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-IOF7AZCL.js",
-      "size_bytes": 6861
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-J35HXFD7.js",
-      "size_bytes": 3612
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-JXWJOIH4.js",
       "size_bytes": 1649
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-KBNQNV33.js",
+      "size_bytes": 193251
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-L2ZPNLYD.js",
       "size_bytes": 278
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-L6EYYEJG.js",
+      "size_bytes": 1021
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-LPXNMA2W.js",
@@ -59911,12 +59995,8 @@
       "size_bytes": 670473
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-MDJ5LWZA.js",
-      "size_bytes": 1080538
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-O5MXS5TI.js",
-      "size_bytes": 193154
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-MEO7B6W3.js",
+      "size_bytes": 1080540
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-OVXT2WQH.js",
@@ -59931,6 +60011,10 @@
       "size_bytes": 770
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-PHM5C7IG.js",
+      "size_bytes": 5664
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-PJACZCIR.js",
       "size_bytes": 499
     },
@@ -59939,20 +60023,16 @@
       "size_bytes": 297
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-PST3NXKM.js",
-      "size_bytes": 4732
-    },
-    {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-Q6QBNASS.js",
-      "size_bytes": 2625750
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-QVZ3O23J.js",
+      "size_bytes": 12034
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-RDZVAGPR.js",
       "size_bytes": 810
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-S2GRKWHT.js",
-      "size_bytes": 10097
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-SSLDNFEJ.js",
+      "size_bytes": 17801
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-TMTOQ7H7.js",
@@ -59963,47 +60043,55 @@
       "size_bytes": 624
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-V7D5E4XS.js",
-      "size_bytes": 477002
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-WHLWHMLX.js",
+      "size_bytes": 10670
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-Z2XZSUHM.js",
-      "size_bytes": 1175
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-WWC2H74G.js",
+      "size_bytes": 41537
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-WXHIGTRT.js",
+      "size_bytes": 477401
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-ZFO73KYQ.js",
+      "size_bytes": 3612
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/chunk-ZG74NES2.js",
       "size_bytes": 603
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/cli-VMQIKEKH.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/cli-Y6LVN3UQ.js",
       "size_bytes": 16788
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/cloudflare-workers-ai-system-one-Z73UPEZ7.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/cloudflare-workers-ai-system-one-BCB6I5BD.js",
       "size_bytes": 1741
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/codemode-worker.js",
-      "size_bytes": 78709
+      "size_bytes": 78676
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/easter-egg-3d-BOWYTYMI.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/easter-egg-3d-Q3HN3FHR.js",
       "size_bytes": 26110
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/execute-UXTJZEKY.js",
-      "size_bytes": 52402
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/execute-IDJJMLQA.js",
+      "size_bytes": 52483
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/github-copilot.js",
       "size_bytes": 40895
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/google-generative-ai-VI7CGXA2.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/google-generative-ai-ZOMWDHH6.js",
       "size_bytes": 9340
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/google-vertex-UGCMSJWH.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/google-vertex-M4BCXBBV.js",
       "size_bytes": 11378
     },
     {
@@ -60031,7 +60119,7 @@
       "size_bytes": 966765
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/llama-cpp-classify-SKDW7RUG.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/llama-cpp-classify-PRGRPOMM.js",
       "size_bytes": 10584
     },
     {
@@ -60039,7 +60127,7 @@
       "size_bytes": 6717
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/mistral-conversations-F2GKIAZI.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/mistral-conversations-D5VW6GSS.js",
       "size_bytes": 19251
     },
     {
@@ -60059,51 +60147,55 @@
       "size_bytes": 12028
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-codex-responses-B54DADY4.js",
-      "size_bytes": 38298
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-codex-responses-NM5HSETG.js",
+      "size_bytes": 38333
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-codex.js",
-      "size_bytes": 18698
+      "size_bytes": 18727
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-completions-5UNXROMA.js",
-      "size_bytes": 39227
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-completions-QZF567FN.js",
+      "size_bytes": 39736
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-decisions-IN2F5D4R.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-decisions-YJYDQHYN.js",
       "size_bytes": 4682
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-responses-2567WJBU.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openai-responses-AVMLOXIQ.js",
       "size_bytes": 11120
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openrouter-images-MPCL4RTO.js",
-      "size_bytes": 5244
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openrouter-chat-images-3V4TR7TT.js",
+      "size_bytes": 3423
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openrouter-images-UBTJFBR6.js",
+      "size_bytes": 2878
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/openrouter.js",
-      "size_bytes": 11592
+      "size_bytes": 11621
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-decision-GZ2BG2JB.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-decision-XC3CEYXE.js",
       "size_bytes": 3924
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-image-CXEQM6AW.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-image-GRYH565R.js",
       "size_bytes": 2620
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-messages-PDCTBGXV.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/pi-messages-5Z2U3PEK.js",
       "size_bytes": 7967
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/radius.js",
-      "size_bytes": 14793
+      "size_bytes": 14822
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/runtime-JESTW74H.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/runtime-PSL6AEOU.js",
       "size_bytes": 512
     },
     {
@@ -60111,12 +60203,12 @@
       "size_bytes": 30182
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/typesafe-system-one-6M47QHZX.js",
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/typesafe-system-one-3JC45JJT.js",
       "size_bytes": 1040
     },
     {
-      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/virtual-modules-GF5EVBST.js",
-      "size_bytes": 11971
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/virtual-modules-VNIAJLNI.js",
+      "size_bytes": 12062
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/chunks/xai.js",
@@ -60132,7 +60224,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/index.js",
-      "size_bytes": 7101
+      "size_bytes": 7145
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/bundle/rpc-entry.js",
@@ -60292,11 +60384,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/cli/credential-print.js",
-      "size_bytes": 3925
+      "size_bytes": 3973
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/cli/credential-print.js.map",
-      "size_bytes": 7800
+      "size_bytes": 7900
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/cli/file-processor.d.ts",
@@ -60436,11 +60528,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session-runtime.js",
-      "size_bytes": 15167
+      "size_bytes": 15379
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session-runtime.js.map",
-      "size_bytes": 29377
+      "size_bytes": 29758
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session-services.d.ts",
@@ -60460,19 +60552,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session.d.ts",
-      "size_bytes": 42757
+      "size_bytes": 43627
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session.d.ts.map",
-      "size_bytes": 16115
+      "size_bytes": 16371
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session.js",
-      "size_bytes": 176296
+      "size_bytes": 177690
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/agent-session.js.map",
-      "size_bytes": 309352
+      "size_bytes": 312160
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/auth-guidance.d.ts",
@@ -60540,7 +60632,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/bug-report.d.ts",
-      "size_bytes": 6144
+      "size_bytes": 6162
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/bug-report.d.ts.map",
@@ -60604,19 +60696,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/compaction/branch-summarization.d.ts",
-      "size_bytes": 4360
+      "size_bytes": 4394
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/compaction/branch-summarization.d.ts.map",
-      "size_bytes": 2078
+      "size_bytes": 2089
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/compaction/branch-summarization.js",
-      "size_bytes": 11273
+      "size_bytes": 11424
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/compaction/branch-summarization.js.map",
-      "size_bytes": 21018
+      "size_bytes": 21238
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/compaction/compaction.d.ts",
@@ -60668,11 +60760,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/crash-log.d.ts",
-      "size_bytes": 1196
+      "size_bytes": 1353
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/crash-log.d.ts.map",
-      "size_bytes": 1042
+      "size_bytes": 1065
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/crash-log.js",
@@ -60680,7 +60772,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/crash-log.js.map",
-      "size_bytes": 11541
+      "size_bytes": 11699
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/defaults.d.ts",
@@ -60788,11 +60880,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/export-html/index.js",
-      "size_bytes": 9942
+      "size_bytes": 10208
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/export-html/index.js.map",
-      "size_bytes": 21262
+      "size_bytes": 21710
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/export-html/template.css",
@@ -60836,11 +60928,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/index.d.ts",
-      "size_bytes": 4444
+      "size_bytes": 4477
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/index.d.ts.map",
-      "size_bytes": 2782
+      "size_bytes": 2805
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/index.js",
@@ -60848,7 +60940,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/index.js.map",
-      "size_bytes": 6004
+      "size_bytes": 6043
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/jiti-loader.d.ts",
@@ -60892,11 +60984,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/loader.js",
-      "size_bytes": 30360
+      "size_bytes": 30507
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/loader.js.map",
-      "size_bytes": 55851
+      "size_bytes": 56130
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/pi-ai-extension-view.d.ts",
@@ -60924,19 +61016,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/runner.js",
-      "size_bytes": 53080
+      "size_bytes": 53136
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/runner.js.map",
-      "size_bytes": 101242
+      "size_bytes": 101351
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/types.d.ts",
-      "size_bytes": 86210
+      "size_bytes": 86779
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/types.d.ts.map",
-      "size_bytes": 47184
+      "size_bytes": 47457
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/types.js",
@@ -60944,7 +61036,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/types.js.map",
-      "size_bytes": 93754
+      "size_bytes": 94341
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/extensions/virtual-modules.d.ts",
@@ -60988,11 +61080,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/footer-data-provider.js",
-      "size_bytes": 12637
+      "size_bytes": 12532
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/footer-data-provider.js.map",
-      "size_bytes": 23560
+      "size_bytes": 23336
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/http-dispatcher.d.ts",
@@ -61060,7 +61152,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/keybindings.d.ts",
-      "size_bytes": 20679
+      "size_bytes": 20716
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/keybindings.d.ts.map",
@@ -61068,27 +61160,43 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/keybindings.js",
-      "size_bytes": 11815
+      "size_bytes": 11803
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/keybindings.js.map",
-      "size_bytes": 21705
+      "size_bytes": 21687
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-config-schema.d.ts",
+      "size_bytes": 4255
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-config-schema.d.ts.map",
+      "size_bytes": 729
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-config-schema.js",
+      "size_bytes": 8998
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-config-schema.js.map",
+      "size_bytes": 14554
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-servers.d.ts",
-      "size_bytes": 6730
+      "size_bytes": 4812
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-servers.d.ts.map",
-      "size_bytes": 2328
+      "size_bytes": 2000
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-servers.js",
-      "size_bytes": 7507
+      "size_bytes": 7662
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/mcp-servers.js.map",
-      "size_bytes": 18165
+      "size_bytes": 15960
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/messages.d.ts",
@@ -61148,11 +61256,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/model-resolver.js",
-      "size_bytes": 19773
+      "size_bytes": 19772
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/model-resolver.js.map",
-      "size_bytes": 40977
+      "size_bytes": 40974
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/model-runtime.d.ts",
@@ -61384,15 +61492,15 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/remote-catalog-provider.d.ts.map",
-      "size_bytes": 743
+      "size_bytes": 744
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/remote-catalog-provider.js",
-      "size_bytes": 9840
+      "size_bytes": 10774
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/remote-catalog-provider.js.map",
-      "size_bytes": 17803
+      "size_bytes": 19289
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/resolve-config-value.d.ts",
@@ -61404,11 +61512,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/resolve-config-value.js",
-      "size_bytes": 9362
+      "size_bytes": 9541
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/resolve-config-value.js.map",
-      "size_bytes": 19201
+      "size_bytes": 19567
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/resource-loader.d.ts",
@@ -61492,19 +61600,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/session-manager.d.ts",
-      "size_bytes": 20077
+      "size_bytes": 20774
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/session-manager.d.ts.map",
-      "size_bytes": 9888
+      "size_bytes": 10007
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/session-manager.js",
-      "size_bytes": 62119
+      "size_bytes": 62995
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/session-manager.js.map",
-      "size_bytes": 121582
+      "size_bytes": 122631
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/settings-defaults.d.ts",
@@ -61580,11 +61688,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/skills.js",
-      "size_bytes": 15295
+      "size_bytes": 15613
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/skills.js.map",
-      "size_bytes": 29415
+      "size_bytes": 29924
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/slash-commands.d.ts",
@@ -61660,11 +61768,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/tools/bash.js",
-      "size_bytes": 18474
+      "size_bytes": 18665
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/tools/bash.js.map",
-      "size_bytes": 33897
+      "size_bytes": 34328
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/core/tools/edit-diff.d.ts",
@@ -62092,11 +62200,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/codemode/execute.js",
-      "size_bytes": 36447
+      "size_bytes": 36644
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/codemode/execute.js.map",
-      "size_bytes": 70382
+      "size_bytes": 70902
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/codemode/execute.lazy.d.ts",
@@ -62196,11 +62304,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/client.d.ts",
-      "size_bytes": 2408
+      "size_bytes": 2609
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/client.d.ts.map",
-      "size_bytes": 2566
+      "size_bytes": 2623
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/client.js",
@@ -62208,7 +62316,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/client.js.map",
-      "size_bytes": 27815
+      "size_bytes": 28013
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/huggingface.d.ts",
@@ -62252,11 +62360,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/provider.js",
-      "size_bytes": 12211
+      "size_bytes": 12167
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/provider.js.map",
-      "size_bytes": 23406
+      "size_bytes": 23318
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/llama/ui.d.ts",
@@ -62308,19 +62416,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/config.d.ts",
-      "size_bytes": 4105
+      "size_bytes": 4235
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/config.d.ts.map",
-      "size_bytes": 1365
+      "size_bytes": 1410
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/config.js",
-      "size_bytes": 8522
+      "size_bytes": 8613
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/config.js.map",
-      "size_bytes": 16795
+      "size_bytes": 16910
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/index.d.ts",
@@ -62388,19 +62496,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/runtime.d.ts",
-      "size_bytes": 5227
+      "size_bytes": 5527
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/runtime.d.ts.map",
-      "size_bytes": 3324
+      "size_bytes": 3353
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/runtime.js",
-      "size_bytes": 16245
+      "size_bytes": 20038
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/runtime.js.map",
-      "size_bytes": 32817
+      "size_bytes": 38835
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/extensions/mcp/runtime.lazy.d.ts",
@@ -62484,19 +62592,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/index.d.ts",
-      "size_bytes": 12026
+      "size_bytes": 12080
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/index.d.ts.map",
-      "size_bytes": 7842
+      "size_bytes": 7879
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/index.js",
-      "size_bytes": 5194
+      "size_bytes": 5217
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/index.js.map",
-      "size_bytes": 17326
+      "size_bytes": 17396
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/main.d.ts",
@@ -63312,11 +63420,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/components/tree-selector.js",
-      "size_bytes": 54866
+      "size_bytes": 55151
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/components/tree-selector.js.map",
-      "size_bytes": 104697
+      "size_bytes": 105171
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/components/trust-selector.d.ts",
@@ -63400,19 +63508,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/interactive-mode.d.ts",
-      "size_bytes": 20794
+      "size_bytes": 22014
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/interactive-mode.d.ts.map",
-      "size_bytes": 9498
+      "size_bytes": 9549
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/interactive-mode.js",
-      "size_bytes": 296085
+      "size_bytes": 299146
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/interactive-mode.js.map",
-      "size_bytes": 539060
+      "size_bytes": 543090
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/modes/interactive/model-catalog-refresh.d.ts",
@@ -63816,11 +63924,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/clipboard-image.js",
-      "size_bytes": 7484
+      "size_bytes": 7494
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/clipboard-image.js.map",
-      "size_bytes": 14411
+      "size_bytes": 14431
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/clipboard.d.ts",
@@ -63832,11 +63940,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/clipboard.js",
-      "size_bytes": 6365
+      "size_bytes": 6351
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/clipboard.js.map",
-      "size_bytes": 11557
+      "size_bytes": 11531
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/exif-orientation.d.ts",
@@ -64144,19 +64252,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/shell.d.ts",
-      "size_bytes": 1618
+      "size_bytes": 1908
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/shell.d.ts.map",
-      "size_bytes": 781
+      "size_bytes": 852
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/shell.js",
-      "size_bytes": 11962
+      "size_bytes": 13681
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/shell.js.map",
-      "size_bytes": 20314
+      "size_bytes": 22959
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/sleep.d.ts",
@@ -64304,19 +64412,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/wsl.d.ts",
-      "size_bytes": 191
+      "size_bytes": 416
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/wsl.d.ts.map",
-      "size_bytes": 185
+      "size_bytes": 217
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/wsl.js",
-      "size_bytes": 448
+      "size_bytes": 753
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/wsl.js.map",
-      "size_bytes": 942
+      "size_bytes": 1386
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/dist/utils/zip.d.ts",
@@ -64364,7 +64472,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/docs.json",
-      "size_bytes": 5134
+      "size_bytes": 5228
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/environment-variables.md",
@@ -64372,7 +64480,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/extensions.md",
-      "size_bytes": 159255
+      "size_bytes": 159947
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/how-pi-works.md",
@@ -64404,15 +64512,15 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/keybindings.md",
-      "size_bytes": 10962
+      "size_bytes": 10997
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/llama-cpp.md",
-      "size_bytes": 7481
+      "size_bytes": 8317
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/mcp.md",
-      "size_bytes": 20459
+      "size_bytes": 22888
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/message-types.md",
@@ -64424,7 +64532,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/models.md",
-      "size_bytes": 15331
+      "size_bytes": 15919
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/nvidia-rtx-llama-cpp.md",
@@ -64440,7 +64548,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/providers.md",
-      "size_bytes": 9996
+      "size_bytes": 10071
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/quickstart.md",
@@ -64460,7 +64568,7 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/sdk.md",
-      "size_bytes": 10147
+      "size_bytes": 10400
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/security.md",
@@ -64468,11 +64576,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/session-format.md",
-      "size_bytes": 15766
+      "size_bytes": 15859
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/sessions.md",
-      "size_bytes": 5893
+      "size_bytes": 6023
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/settings.md",
@@ -64484,15 +64592,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/skills.md",
-      "size_bytes": 4793
+      "size_bytes": 4820
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/slash-commands.md",
       "size_bytes": 2762
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/subscriptions.md",
+      "size_bytes": 6073
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/terminal-setup.md",
-      "size_bytes": 13616
+      "size_bytes": 13885
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/docs/termux.md",
@@ -64776,11 +64888,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/examples/extensions/overlay-qa-tests.ts",
-      "size_bytes": 46148
+      "size_bytes": 46572
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/examples/extensions/overlay-test.ts",
-      "size_bytes": 5517
+      "size_bytes": 5781
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/examples/extensions/permission-gate.ts",
@@ -65060,11 +65172,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/coding-agent/package.json",
-      "size_bytes": 3969
+      "size_bytes": 4009
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/README.md",
-      "size_bytes": 11130
+      "size_bytes": 15742
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/auth-provider.d.ts",
@@ -65084,51 +65196,67 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/client.d.ts",
-      "size_bytes": 4313
+      "size_bytes": 9874
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/client.d.ts.map",
-      "size_bytes": 3661
+      "size_bytes": 5047
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/client.js",
-      "size_bytes": 19601
+      "size_bytes": 34304
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/client.js.map",
-      "size_bytes": 42735
+      "size_bytes": 69636
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config-schema.d.ts",
+      "size_bytes": 6337
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config-schema.d.ts.map",
+      "size_bytes": 812
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config-schema.js",
+      "size_bytes": 6160
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config-schema.js.map",
+      "size_bytes": 10353
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config.d.ts",
-      "size_bytes": 5566
+      "size_bytes": 2785
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config.d.ts.map",
-      "size_bytes": 1873
+      "size_bytes": 907
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config.js",
-      "size_bytes": 7516
+      "size_bytes": 7973
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/config.js.map",
-      "size_bytes": 17810
+      "size_bytes": 15526
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/index.d.ts",
-      "size_bytes": 2602
+      "size_bytes": 2779
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/index.d.ts.map",
-      "size_bytes": 1927
+      "size_bytes": 2039
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/index.js",
-      "size_bytes": 1092
+      "size_bytes": 1149
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/index.js.map",
-      "size_bytes": 3735
+      "size_bytes": 3968
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/input-schema.d.ts",
@@ -65204,11 +65332,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/oauth/callback.js",
-      "size_bytes": 5189
+      "size_bytes": 5357
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/oauth/callback.js.map",
-      "size_bytes": 11870
+      "size_bytes": 12058
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/oauth/client-settings.d.ts",
@@ -65387,6 +65515,22 @@
       "size_bytes": 5488
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/http-headers.d.ts",
+      "size_bytes": 1652
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/http-headers.d.ts.map",
+      "size_bytes": 835
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/http-headers.js",
+      "size_bytes": 5866
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/http-headers.js.map",
+      "size_bytes": 11772
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/jsonrpc.d.ts",
       "size_bytes": 2307
     },
@@ -65403,20 +65547,36 @@
       "size_bytes": 6444
     },
     {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/stateless.d.ts",
+      "size_bytes": 2513
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/stateless.d.ts.map",
+      "size_bytes": 1361
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/stateless.js",
+      "size_bytes": 5019
+    },
+    {
+      "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/stateless.js.map",
+      "size_bytes": 10279
+    },
+    {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/types.d.ts",
-      "size_bytes": 3614
+      "size_bytes": 5099
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/types.d.ts.map",
-      "size_bytes": 3495
+      "size_bytes": 4359
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/types.js",
-      "size_bytes": 404
+      "size_bytes": 643
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/protocol/types.js.map",
-      "size_bytes": 3820
+      "size_bytes": 5393
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/result-schema.d.ts",
@@ -65516,27 +65676,27 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/streamable-http.d.ts",
-      "size_bytes": 4537
+      "size_bytes": 5107
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/streamable-http.d.ts.map",
-      "size_bytes": 2582
+      "size_bytes": 2754
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/streamable-http.js",
-      "size_bytes": 21922
+      "size_bytes": 24652
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/streamable-http.js.map",
-      "size_bytes": 41949
+      "size_bytes": 46867
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/transport.d.ts",
-      "size_bytes": 1743
+      "size_bytes": 2431
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/transport.d.ts.map",
-      "size_bytes": 1308
+      "size_bytes": 1443
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/transport.js",
@@ -65544,11 +65704,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/dist/transports/transport.js.map",
-      "size_bytes": 3790
+      "size_bytes": 4466
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/mcp/package.json",
-      "size_bytes": 1341
+      "size_bytes": 1528
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/schema/README.md",
@@ -66412,11 +66572,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/autocomplete.js",
-      "size_bytes": 28553
+      "size_bytes": 28702
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/autocomplete.js.map",
-      "size_bytes": 54305
+      "size_bytes": 54518
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/colors.d.ts",
@@ -66492,11 +66652,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/editor.js",
-      "size_bytes": 95687
+      "size_bytes": 95612
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/editor.js.map",
-      "size_bytes": 171920
+      "size_bytes": 171769
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/h-stack.d.ts",
@@ -66532,19 +66692,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/input.d.ts",
-      "size_bytes": 1505
+      "size_bytes": 1754
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/input.d.ts.map",
-      "size_bytes": 1461
+      "size_bytes": 1473
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/input.js",
-      "size_bytes": 17161
+      "size_bytes": 17362
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/input.js.map",
-      "size_bytes": 33133
+      "size_bytes": 33362
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/loader.d.ts",
@@ -66564,19 +66724,19 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/markdown.d.ts",
-      "size_bytes": 4055
+      "size_bytes": 4201
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/markdown.d.ts.map",
-      "size_bytes": 2762
+      "size_bytes": 2798
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/markdown.js",
-      "size_bytes": 44153
+      "size_bytes": 44477
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/markdown.js.map",
-      "size_bytes": 83858
+      "size_bytes": 84455
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/components/mouse-region.d.ts",
@@ -66756,35 +66916,35 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/index.d.ts",
-      "size_bytes": 4858
+      "size_bytes": 4878
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/index.d.ts.map",
-      "size_bytes": 3785
+      "size_bytes": 3798
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/index.js",
-      "size_bytes": 3325
+      "size_bytes": 3345
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/index.js.map",
-      "size_bytes": 8390
+      "size_bytes": 8426
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keybindings.d.ts",
-      "size_bytes": 10492
+      "size_bytes": 10529
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keybindings.d.ts.map",
-      "size_bytes": 4665
+      "size_bytes": 4654
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keybindings.js",
-      "size_bytes": 9141
+      "size_bytes": 9178
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keybindings.js.map",
-      "size_bytes": 19439
+      "size_bytes": 19512
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keys.d.ts",
@@ -66796,11 +66956,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keys.js",
-      "size_bytes": 50144
+      "size_bytes": 50324
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/keys.js.map",
-      "size_bytes": 94264
+      "size_bytes": 94618
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/kill-ring.d.ts",
@@ -67004,11 +67164,11 @@
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/terminal-image.js",
-      "size_bytes": 27820
+      "size_bytes": 28007
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/terminal-image.js.map",
-      "size_bytes": 55693
+      "size_bytes": 55929
     },
     {
       "path": "/usr/lib/node_modules/pi/packages/tui/dist/terminal.d.ts",
@@ -67144,7 +67304,7 @@
     },
     {
       "path": "/usr/share/doc/pi/CHANGELOG.md",
-      "size_bytes": 751478
+      "size_bytes": 766108
     },
     {
       "path": "/usr/share/doc/pi/README.md",
@@ -67180,7 +67340,7 @@
     },
     {
       "path": "/usr/share/doc/pi/docs.json",
-      "size_bytes": 5134
+      "size_bytes": 5228
     },
     {
       "path": "/usr/share/doc/pi/environment-variables.md",
@@ -67440,11 +67600,11 @@
     },
     {
       "path": "/usr/share/doc/pi/examples/extensions/overlay-qa-tests.ts",
-      "size_bytes": 46148
+      "size_bytes": 46572
     },
     {
       "path": "/usr/share/doc/pi/examples/extensions/overlay-test.ts",
-      "size_bytes": 5517
+      "size_bytes": 5781
     },
     {
       "path": "/usr/share/doc/pi/examples/extensions/permission-gate.ts",
@@ -67724,7 +67884,7 @@
     },
     {
       "path": "/usr/share/doc/pi/extensions.md",
-      "size_bytes": 159255
+      "size_bytes": 159947
     },
     {
       "path": "/usr/share/doc/pi/how-pi-works.md",
@@ -67756,15 +67916,15 @@
     },
     {
       "path": "/usr/share/doc/pi/keybindings.md",
-      "size_bytes": 10962
+      "size_bytes": 10997
     },
     {
       "path": "/usr/share/doc/pi/llama-cpp.md",
-      "size_bytes": 7481
+      "size_bytes": 8317
     },
     {
       "path": "/usr/share/doc/pi/mcp.md",
-      "size_bytes": 20459
+      "size_bytes": 22888
     },
     {
       "path": "/usr/share/doc/pi/message-types.md",
@@ -67776,7 +67936,7 @@
     },
     {
       "path": "/usr/share/doc/pi/models.md",
-      "size_bytes": 15331
+      "size_bytes": 15919
     },
     {
       "path": "/usr/share/doc/pi/nvidia-rtx-llama-cpp.md",
@@ -67792,7 +67952,7 @@
     },
     {
       "path": "/usr/share/doc/pi/providers.md",
-      "size_bytes": 9996
+      "size_bytes": 10071
     },
     {
       "path": "/usr/share/doc/pi/quickstart.md",
@@ -67812,7 +67972,7 @@
     },
     {
       "path": "/usr/share/doc/pi/sdk.md",
-      "size_bytes": 10147
+      "size_bytes": 10400
     },
     {
       "path": "/usr/share/doc/pi/security.md",
@@ -67820,11 +67980,11 @@
     },
     {
       "path": "/usr/share/doc/pi/session-format.md",
-      "size_bytes": 15766
+      "size_bytes": 15859
     },
     {
       "path": "/usr/share/doc/pi/sessions.md",
-      "size_bytes": 5893
+      "size_bytes": 6023
     },
     {
       "path": "/usr/share/doc/pi/settings.md",
@@ -67836,15 +67996,19 @@
     },
     {
       "path": "/usr/share/doc/pi/skills.md",
-      "size_bytes": 4793
+      "size_bytes": 4820
     },
     {
       "path": "/usr/share/doc/pi/slash-commands.md",
       "size_bytes": 2762
     },
     {
+      "path": "/usr/share/doc/pi/subscriptions.md",
+      "size_bytes": 6073
+    },
+    {
       "path": "/usr/share/doc/pi/terminal-setup.md",
-      "size_bytes": 13616
+      "size_bytes": 13885
     },
     {
       "path": "/usr/share/doc/pi/termux.md",
@@ -67879,6 +68043,6 @@
       "size_bytes": 1069
     }
   ],
-  "filename": "pi-1.7.0-1-x86_64.pkg.tar.zst",
-  "sha256": "584fd8a2eb2b2eae3e05776fe03fa152b5fb476a33863044c089813b1f93fae7"
+  "filename": "pi-1.8.0-1-x86_64.pkg.tar.zst",
+  "sha256": "a74fbc1d404b1e95ad5c94c119dccb266850efad5c1bcf86e0924487b7df9a20"
 }
