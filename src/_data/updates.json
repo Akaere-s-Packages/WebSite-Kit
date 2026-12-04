@@ -1,5 +1,10 @@
 [
   {
+    "name": "visual-studio-code-bin",
+    "version": "1.149.0-1",
+    "date": "2026-12-04T07:12:23Z"
+  },
+  {
     "name": "github-copilot-cli",
     "version": "1.0.120-1",
     "date": "2026-12-04T07:06:48Z"
@@ -38,11 +43,6 @@
     "name": "infisical",
     "version": "0.45.15-1",
     "date": "2026-11-26T16:46:21Z"
-  },
-  {
-    "name": "visual-studio-code-bin",
-    "version": "1.148.0-1",
-    "date": "2026-11-26T00:04:51Z"
   },
   {
     "name": "1password",
