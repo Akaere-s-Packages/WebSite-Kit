@@ -26,9 +26,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/45494437888/job/138801149192",
-  "version": "2026.3.0.1-1",
-  "last_updated": "2026-11-24T21:53:32Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47693603695/job/146221506542",
+  "version": "2026.3.1-1",
+  "last_updated": "2026-12-06T19:54:32Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -49,7 +49,7 @@
       "description": "JRE - Required if datagrip-jre is not installed"
     }
   ],
-  "package_size_bytes": 3265634118,
+  "package_size_bytes": 3401237924,
   "files": [
     {
       "path": "/opt/datagrip/Install-Linux-tar.txt",
@@ -57,7 +57,7 @@
     },
     {
       "path": "/opt/datagrip/bin/brokenPlugins.db",
-      "size_bytes": 235996
+      "size_bytes": 236661
     },
     {
       "path": "/opt/datagrip/bin/datagrip",
@@ -65,15 +65,15 @@
     },
     {
       "path": "/opt/datagrip/bin/datagrip.png",
-      "size_bytes": 3349
+      "size_bytes": 2748
     },
     {
       "path": "/opt/datagrip/bin/datagrip.sh",
-      "size_bytes": 27065
+      "size_bytes": 27040
     },
     {
       "path": "/opt/datagrip/bin/datagrip.svg",
-      "size_bytes": 3881
+      "size_bytes": 3627
     },
     {
       "path": "/opt/datagrip/bin/datagrip64.vmoptions",
@@ -97,7 +97,7 @@
     },
     {
       "path": "/opt/datagrip/bin/jetbrains_client.sh",
-      "size_bytes": 9590
+      "size_bytes": 9565
     },
     {
       "path": "/opt/datagrip/bin/jetbrains_client64.vmoptions",
@@ -124,7 +124,7 @@
       "size_bytes": 15
     },
     {
-      "path": "/opt/datagrip/lib/build-marker-DB-263.7307.336",
+      "path": "/opt/datagrip/lib/build-marker-DB-263.8311.197",
       "size_bytes": 15
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.datagrip.featuresTrainer.jar",
-      "size_bytes": 269421
+      "size_bytes": 269483
     },
     {
       "path": "/opt/datagrip/lib/intellij.datagrip.frontend.customization.jar",
@@ -257,7 +257,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.datagrip.jar",
-      "size_bytes": 12711308
+      "size_bytes": 12716873
     },
     {
       "path": "/opt/datagrip/lib/intellij.emojipicker.jar",
@@ -265,7 +265,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.ide.startup.importSettings.jar",
-      "size_bytes": 3772641
+      "size_bytes": 3811362
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.aalto.xml.jar",
@@ -349,11 +349,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.compose.runtime.desktop.jar",
-      "size_bytes": 8184783
+      "size_bytes": 8907514
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.compose.swing.jar",
-      "size_bytes": 10633286
+      "size_bytes": 12619430
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.download.pgp.verifier.jar",
@@ -381,7 +381,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.fus.ap.validation.jar",
-      "size_bytes": 1510195
+      "size_bytes": 1519318
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.grpc.jar",
@@ -837,15 +837,15 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.libraries.zip.signer.jar",
-      "size_bytes": 411935
+      "size_bytes": 412235
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.analysis.impl.jar",
-      "size_bytes": 5633719
+      "size_bytes": 5660788
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.analysis.jar",
-      "size_bytes": 2731975
+      "size_bytes": 2733350
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.backend.jar",
@@ -893,11 +893,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.buildView.jar",
-      "size_bytes": 1527904
+      "size_bytes": 1527665
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.builtInServer.impl.jar",
-      "size_bytes": 944197
+      "size_bytes": 969180
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.builtInServer.jar",
@@ -921,11 +921,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.collaborationTools.jar",
-      "size_bytes": 3884502
+      "size_bytes": 3884816
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.collaborationTools.shared.jar",
-      "size_bytes": 3033623
+      "size_bytes": 3050920
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.commercial.dependencies.jar",
@@ -933,7 +933,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.commercial.jar",
-      "size_bytes": 694493
+      "size_bytes": 693060
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.commercial.updateChecker.jar",
@@ -945,7 +945,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.completion.common.jar",
-      "size_bytes": 1657534
+      "size_bytes": 1669607
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.completion.frontend.jar",
@@ -953,7 +953,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.compose.swing.jar",
-      "size_bytes": 731839
+      "size_bytes": 919366
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.concurrency.jar",
@@ -973,11 +973,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.core.impl.jar",
-      "size_bytes": 7554029
+      "size_bytes": 7579758
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.core.jar",
-      "size_bytes": 4787272
+      "size_bytes": 4798932
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.core.ui.jar",
@@ -1005,7 +1005,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.cs.jar",
-      "size_bytes": 5569029
+      "size_bytes": 5580736
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.dap.jar",
@@ -1053,7 +1053,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diagnostic.errorAutoReport.frontend.jar",
-      "size_bytes": 166084
+      "size_bytes": 171474
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diagnostic.errorAutoReport.shared.jar",
@@ -1061,7 +1061,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diagnostic.freezeAnalyzer.jar",
-      "size_bytes": 629968
+      "size_bytes": 679635
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diagnostic.startUpPerformanceReporter.jar",
@@ -1085,7 +1085,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diff.impl.jar",
-      "size_bytes": 6432512
+      "size_bytes": 6432515
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.diff.jar",
@@ -1145,7 +1145,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.eel.tcp.jar",
-      "size_bytes": 107749
+      "size_bytes": 107620
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.execution.impl.backend.jar",
@@ -1157,11 +1157,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.execution.impl.jar",
-      "size_bytes": 7301565
+      "size_bytes": 7310209
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.execution.jar",
-      "size_bytes": 1918065
+      "size_bytes": 1917977
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.execution.rpc.jar",
@@ -1169,7 +1169,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.experiment.jar",
-      "size_bytes": 59493
+      "size_bytes": 59309
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.externalProcessAuthHelper.jar",
@@ -1189,7 +1189,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.feedback.jar",
-      "size_bytes": 1028227
+      "size_bytes": 1040402
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.find.backend.jar",
@@ -1209,7 +1209,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.graph.impl.jar",
-      "size_bytes": 4670832
+      "size_bytes": 4670765
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.graph.jar",
@@ -1233,7 +1233,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.icons.jar",
-      "size_bytes": 5271607
+      "size_bytes": 5273496
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.bootstrap.eel.jar",
@@ -1241,7 +1241,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.bootstrap.jar",
-      "size_bytes": 1815091
+      "size_bytes": 1815629
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.bootstrap.kernel.jar",
@@ -1261,11 +1261,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.core.impl.jar",
-      "size_bytes": 992362
+      "size_bytes": 992623
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.core.jar",
-      "size_bytes": 2135906
+      "size_bytes": 2137177
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.core.plugins.jar",
@@ -1281,15 +1281,15 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.impl.jar",
-      "size_bytes": 77917172
+      "size_bytes": 78592555
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.impl.wsl.jar",
-      "size_bytes": 268200
+      "size_bytes": 269169
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.initialConfigImport.jar",
-      "size_bytes": 230008
+      "size_bytes": 227598
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.internal.backend.jar",
@@ -1297,11 +1297,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.internal.jar",
-      "size_bytes": 1017162
+      "size_bytes": 1018253
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.jar",
-      "size_bytes": 10793550
+      "size_bytes": 10807561
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.newUiOnboarding.jar",
@@ -1309,15 +1309,15 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.nonModalWelcomeScreen.backend.jar",
-      "size_bytes": 140806
+      "size_bytes": 141524
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.nonModalWelcomeScreen.frontend.jar",
-      "size_bytes": 129514
+      "size_bytes": 129744
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.nonModalWelcomeScreen.jar",
-      "size_bytes": 863322
+      "size_bytes": 966720
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.observable.jar",
@@ -1341,7 +1341,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.recentProjects.jar",
-      "size_bytes": 8186
+      "size_bytes": 8227
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.remote.jar",
@@ -1361,7 +1361,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.updateChecker.jar",
-      "size_bytes": 694435
+      "size_bytes": 694822
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ide.util.io.impl.jar",
@@ -1389,7 +1389,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ijent.community.impl.jar",
-      "size_bytes": 1061500
+      "size_bytes": 1061464
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ijent.community.ui.jar",
@@ -1405,7 +1405,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ijent.jar",
-      "size_bytes": 1260722
+      "size_bytes": 1281492
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ijent.wsl.jar",
@@ -1465,11 +1465,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lang.impl.jar",
-      "size_bytes": 53592276
+      "size_bytes": 53709889
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lang.jar",
-      "size_bytes": 3620358
+      "size_bytes": 3620448
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.langInjection.backend.jar",
@@ -1485,7 +1485,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lsp.impl.jar",
-      "size_bytes": 2583253
+      "size_bytes": 2629897
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lsp.impl.structureView.jar",
@@ -1493,7 +1493,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lsp.jar",
-      "size_bytes": 523590
+      "size_bytes": 524226
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.lvcs.impl.jar",
@@ -1541,7 +1541,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.pluginManager.backend.jar",
-      "size_bytes": 196982
+      "size_bytes": 217719
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.pluginManager.frontend.jar",
@@ -1569,7 +1569,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.polySymbols.web.jar",
-      "size_bytes": 1172158
+      "size_bytes": 1173493
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.pratt.jar",
@@ -1593,27 +1593,27 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectFrame.jar",
-      "size_bytes": 74036
+      "size_bytes": 74113
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectModel.impl.jar",
-      "size_bytes": 3765419
+      "size_bytes": 3773801
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectModel.jar",
-      "size_bytes": 658738
+      "size_bytes": 664421
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectView.backend.jar",
-      "size_bytes": 614338
+      "size_bytes": 845816
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectView.frontend.jar",
-      "size_bytes": 1142833
+      "size_bytes": 1238825
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.projectView.jar",
-      "size_bytes": 2249846
+      "size_bytes": 2585400
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.rd.community.jar",
@@ -1637,7 +1637,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.remoteServers.impl.jar",
-      "size_bytes": 840677
+      "size_bytes": 840819
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.remoteServers.jar",
@@ -1645,7 +1645,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.resources.en.jar",
-      "size_bytes": 210255
+      "size_bytes": 210274
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.resources.jar",
@@ -1653,7 +1653,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.rpc.backend.jar",
-      "size_bytes": 73160
+      "size_bytes": 74971
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.rpc.jar",
@@ -1705,11 +1705,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.searchEverywhere.frontend.jar",
-      "size_bytes": 2421702
+      "size_bytes": 2424464
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.searchEverywhere.jar",
-      "size_bytes": 2048380
+      "size_bytes": 2168825
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.serviceContainer.jar",
@@ -1725,7 +1725,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.split.protocol.jar",
-      "size_bytes": 6767611
+      "size_bytes": 6768036
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.statistics.config.jar",
@@ -1733,11 +1733,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.statistics.jar",
-      "size_bytes": 2879466
+      "size_bytes": 2881772
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.statistics.uploader.jar",
-      "size_bytes": 707432
+      "size_bytes": 709738
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.syntax.extensions.jar",
@@ -1789,7 +1789,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.ui.tree.jar",
-      "size_bytes": 1089047
+      "size_bytes": 1089909
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.undo.jar",
@@ -1837,7 +1837,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.util.ui.jar",
-      "size_bytes": 3202307
+      "size_bytes": 3202903
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.vcs.core.jar",
@@ -1845,11 +1845,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.vcs.dvcs.impl.shared.jar",
-      "size_bytes": 159435
+      "size_bytes": 159544
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.vcs.impl.shared.jar",
-      "size_bytes": 2484486
+      "size_bytes": 2485522
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.vcs.shared.jar",
@@ -1861,7 +1861,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.vfs.impl.jar",
-      "size_bytes": 2581198
+      "size_bytes": 2654135
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.warmup.jar",
@@ -1885,15 +1885,15 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.whatsNew.jar",
-      "size_bytes": 369409
+      "size_bytes": 369125
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.workspace.jps.jar",
-      "size_bytes": 3822335
+      "size_bytes": 3822487
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.workspace.storage.jar",
-      "size_bytes": 2515396
+      "size_bytes": 2516812
     },
     {
       "path": "/opt/datagrip/lib/intellij.platform.wsl.impl.jar",
@@ -1921,11 +1921,11 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.rd.client.jar",
-      "size_bytes": 6118625
+      "size_bytes": 6120440
     },
     {
       "path": "/opt/datagrip/lib/intellij.rd.ide.model.generated.jar",
-      "size_bytes": 21301537
+      "size_bytes": 21306459
     },
     {
       "path": "/opt/datagrip/lib/intellij.rd.platform.jar",
@@ -1941,7 +1941,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.remoteDev.util.jar",
-      "size_bytes": 3414984
+      "size_bytes": 3415286
     },
     {
       "path": "/opt/datagrip/lib/intellij.rml.dfa.jar",
@@ -1953,7 +1953,7 @@
     },
     {
       "path": "/opt/datagrip/lib/intellij.spellchecker.jar",
-      "size_bytes": 493040
+      "size_bytes": 493536
     },
     {
       "path": "/opt/datagrip/lib/intellij.spellchecker.vcs.jar",
@@ -1993,7 +1993,7 @@
     },
     {
       "path": "/opt/datagrip/lib/product-backend.jar",
-      "size_bytes": 9591357
+      "size_bytes": 9588931
     },
     {
       "path": "/opt/datagrip/lib/trove.jar",
@@ -2001,11 +2001,11 @@
     },
     {
       "path": "/opt/datagrip/lib/util-8.jar",
-      "size_bytes": 16614060
+      "size_bytes": 16615004
     },
     {
       "path": "/opt/datagrip/lib/util.jar",
-      "size_bytes": 1128741
+      "size_bytes": 1128764
     },
     {
       "path": "/opt/datagrip/lib/util_rt.jar",
@@ -2033,11 +2033,11 @@
     },
     {
       "path": "/opt/datagrip/license/third-party-libraries.html",
-      "size_bytes": 114679
+      "size_bytes": 114763
     },
     {
       "path": "/opt/datagrip/license/third-party-libraries.json",
-      "size_bytes": 64712
+      "size_bytes": 64740
     },
     {
       "path": "/opt/datagrip/license/yourkit-license-redist.txt",
@@ -2045,15 +2045,15 @@
     },
     {
       "path": "/opt/datagrip/modules/module-descriptors.dat",
-      "size_bytes": 299605
+      "size_bytes": 301945
     },
     {
       "path": "/opt/datagrip/modules/module-descriptors.jar",
-      "size_bytes": 774729
+      "size_bytes": 782382
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/database-plugin.jar",
-      "size_bytes": 5475590
+      "size_bytes": 5493442
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/intellij.libraries.ktor.server.content.negotiation.jar",
@@ -2069,7 +2069,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.air.database.jar",
-      "size_bytes": 325202
+      "size_bytes": 325926
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.air.database.welcome.jar",
@@ -2077,11 +2077,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.ai.jar",
-      "size_bytes": 1192684
+      "size_bytes": 1259310
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.air.facade.jar",
-      "size_bytes": 106109
+      "size_bytes": 104385
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.backend.split.jar",
@@ -2089,7 +2089,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.cli.jar",
-      "size_bytes": 904674
+      "size_bytes": 904727
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.cliCommands.jar",
@@ -2097,47 +2097,59 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.cloudExplorer.jba.jar",
-      "size_bytes": 47543
+      "size_bytes": 48464
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.completionMlRanking.jar",
       "size_bytes": 518752
     },
     {
-      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.connectivity.ex.jar",
-      "size_bytes": 138931
+      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.config.editor.jar",
+      "size_bytes": 3632690
     },
     {
-      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.connectivity.impl.jar",
-      "size_bytes": 189348
+      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.connectivity.artifacts.jar",
+      "size_bytes": 136614
+    },
+    {
+      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.connectivity.ex.jar",
+      "size_bytes": 4235174
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.connectivity.jar",
-      "size_bytes": 4118582
+      "size_bytes": 4211797
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.core.impl.ex.jar",
-      "size_bytes": 90536
+      "size_bytes": 849986
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.core.impl.jar",
-      "size_bytes": 11058882
+      "size_bytes": 11453139
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.crossQueries.jar",
-      "size_bytes": 336764
+      "size_bytes": 376891
+    },
+    {
+      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dbimport.connectivity.ex.jar",
+      "size_bytes": 64317
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dbimport.connectivity.jar",
-      "size_bytes": 70565
+      "size_bytes": 75342
+    },
+    {
+      "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dbimport.core.ex.jar",
+      "size_bytes": 284429
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dbimport.core.jar",
-      "size_bytes": 232779
+      "size_bytes": 296360
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dbimport.impl.jar",
-      "size_bytes": 1923110
+      "size_bytes": 1513545
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.debugger.jar",
@@ -2149,7 +2161,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.base.jar",
-      "size_bytes": 3671164
+      "size_bytes": 3671221
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.bigquery.ex.jar",
@@ -2165,7 +2177,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.cassandra.jar",
-      "size_bytes": 1864984
+      "size_bytes": 1865071
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.clickhouse.ex.jar",
@@ -2173,7 +2185,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.clickhouse.jar",
-      "size_bytes": 2110119
+      "size_bytes": 2110152
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.cockroach.ex.jar",
@@ -2197,11 +2209,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.db2.jar",
-      "size_bytes": 4431699
+      "size_bytes": 4431732
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.derby.ex.jar",
-      "size_bytes": 14019
+      "size_bytes": 14206
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.derby.jar",
@@ -2209,15 +2221,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.duckdb.jar",
-      "size_bytes": 2584417
+      "size_bytes": 2606858
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.dynamo.jar",
-      "size_bytes": 541866
+      "size_bytes": 541899
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.exasol.jar",
-      "size_bytes": 2211249
+      "size_bytes": 2211348
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.generic.ex.jar",
@@ -2237,7 +2249,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.h2.ex.jar",
-      "size_bytes": 17407
+      "size_bytes": 17499
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.h2.jar",
@@ -2245,7 +2257,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.hive.jar",
-      "size_bytes": 1174559
+      "size_bytes": 1175131
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.hivebase.jar",
@@ -2261,7 +2273,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mongo.ex.jar",
-      "size_bytes": 81845
+      "size_bytes": 81925
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mongo.jar",
@@ -2277,7 +2289,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mssql.ex.jar",
-      "size_bytes": 510590
+      "size_bytes": 511097
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mssql.impl.jar",
@@ -2285,7 +2297,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mssql.jar",
-      "size_bytes": 5772378
+      "size_bytes": 5772344
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mysql.jar",
@@ -2293,7 +2305,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mysqlbase.ex.jar",
-      "size_bytes": 108523
+      "size_bytes": 108675
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.mysqlbase.impl.jar",
@@ -2309,15 +2321,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.oracle.ex.debugger.jar",
-      "size_bytes": 611918
+      "size_bytes": 612104
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.oracle.ex.jar",
-      "size_bytes": 384125
+      "size_bytes": 384161
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.oracle.jar",
-      "size_bytes": 7017079
+      "size_bytes": 7014485
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.postgres.ex.jar",
@@ -2349,7 +2361,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.redis.jar",
-      "size_bytes": 1116881
+      "size_bytes": 1116914
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.redshift.ex.jar",
@@ -2361,7 +2373,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.snowflake.ex.jar",
-      "size_bytes": 65011
+      "size_bytes": 65013
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.snowflake.jar",
@@ -2377,7 +2389,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.sqlite.ex.jar",
-      "size_bytes": 84235
+      "size_bytes": 84452
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.dialects.sqlite.jar",
@@ -2405,15 +2417,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.fulltextsearch.jar",
-      "size_bytes": 164592
+      "size_bytes": 168351
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.grid.diff.jar",
-      "size_bytes": 328849
+      "size_bytes": 328855
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.grid.impl.jar",
-      "size_bytes": 2173905
+      "size_bytes": 2227309
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.impl.bookmarks.jar",
@@ -2433,7 +2445,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.impl.jar",
-      "size_bytes": 13663618
+      "size_bytes": 4932432
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.impl.jcef.jar",
@@ -2441,23 +2453,23 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.impl.navbar.jar",
-      "size_bytes": 39421
+      "size_bytes": 39429
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.impl.vcs.jar",
-      "size_bytes": 165599
+      "size_bytes": 165603
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.jar",
-      "size_bytes": 1685466
+      "size_bytes": 1685850
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.jdbcConsole.jar",
-      "size_bytes": 1745345
+      "size_bytes": 1755190
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.jdbcConsole.shim.impl.jar",
-      "size_bytes": 33529
+      "size_bytes": 36849
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.jdbcConsole.shim.jar",
@@ -2465,11 +2477,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.mcp.jar",
-      "size_bytes": 861419
+      "size_bytes": 871182
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.plugin.backend.split.jar",
-      "size_bytes": 1185
+      "size_bytes": 1192
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.plugin.frameworks.jar",
@@ -2485,7 +2497,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.schemaEditor.jar",
-      "size_bytes": 3314223
+      "size_bytes": 3350669
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.sql.backend.core.jar",
@@ -2509,7 +2521,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.sql.core.impl.jar",
-      "size_bytes": 8312517
+      "size_bytes": 8313306
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.sql.frontend.impl.jar",
@@ -2517,7 +2529,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.sql.impl.jar",
-      "size_bytes": 2352351
+      "size_bytes": 2355012
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.sql.intelliLang.jar",
@@ -2537,7 +2549,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.ssh.ui.jar",
-      "size_bytes": 42116
+      "size_bytes": 42202
     },
     {
       "path": "/opt/datagrip/plugins/DatabaseTools/lib/modules/intellij.database.trialPromotion.idesWithFreeTier.jar",
@@ -2568,8 +2580,16 @@
       "size_bytes": 6354
     },
     {
+      "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/air-ide",
+      "size_bytes": 8392856
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/air-ide.digest",
+      "size_bytes": 16
+    },
+    {
       "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/air-session",
-      "size_bytes": 5396416
+      "size_bytes": 8110248
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/air-session.digest",
@@ -2577,7 +2597,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/libair_ide.so",
-      "size_bytes": 5387296
+      "size_bytes": 45757360
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/libair_ide.so.digest",
@@ -2588,12 +2608,16 @@
       "size_bytes": 12066432
     },
     {
+      "path": "/opt/datagrip/plugins/air-plugin/air-session/linux-x86_64/libghostty-vt.so.digest",
+      "size_bytes": 16
+    },
+    {
       "path": "/opt/datagrip/plugins/air-plugin/genui/air-genui-renderer.zip",
-      "size_bytes": 4354419
+      "size_bytes": 4519139
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/air-plugin.jar",
-      "size_bytes": 652078
+      "size_bytes": 699860
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.clion.jar",
@@ -2601,35 +2625,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.datagrip.jar",
-      "size_bytes": 133668
+      "size_bytes": 123348
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.goland.jar",
-      "size_bytes": 134499
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.idea.hibernate.debugger.jar",
-      "size_bytes": 15932
+      "size_bytes": 132255
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.idea.jar",
-      "size_bytes": 162185
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.idea.spring.debugger.jar",
-      "size_bytes": 53706
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.idea.ultimate.spring.springboot.jar",
-      "size_bytes": 35475
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.idea.ultimate.spring.web.jar",
-      "size_bytes": 21357
+      "size_bytes": 132294
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.phpstorm.jar",
-      "size_bytes": 87812
+      "size_bytes": 65296
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.pycharm.jar",
@@ -2637,7 +2645,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.rider.jar",
-      "size_bytes": 543948
+      "size_bytes": 549779
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.rubymine.jar",
@@ -2649,19 +2657,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.ide.webstorm.chromeConnect.jar",
-      "size_bytes": 41348
+      "size_bytes": 41651
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.jar",
-      "size_bytes": 439586
+      "size_bytes": 219568
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.shared.cmake.jar",
-      "size_bytes": 49135
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.shared.airterminal.jar",
+      "size_bytes": 8909
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.shared.commandmonitor.jar",
-      "size_bytes": 483119
+      "size_bytes": 603394
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.contrib.shared.vcs.jar",
@@ -2669,15 +2677,63 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.hooks.jar",
-      "size_bytes": 258672
+      "size_bytes": 258943
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.aiagentextensions.skills.jar",
-      "size_bytes": 2097967
+      "size_bytes": 1996010
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.api.jar",
+      "size_bytes": 514018
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.browser.auth.jar",
+      "size_bytes": 345887
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.claude.jar",
+      "size_bytes": 24189
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.codex.jar",
+      "size_bytes": 36992
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.debug.jar",
+      "size_bytes": 1363076
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.jar",
+      "size_bytes": 9928100
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.acp.runtime.jar",
+      "size_bytes": 3269677
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.aiEnabled.jar",
       "size_bytes": 639
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.aia.jar",
+      "size_bytes": 202854
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.airControl.jar",
+      "size_bytes": 198821
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.airSession.host.jar",
+      "size_bytes": 426098
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.airSession.jar",
+      "size_bytes": 684994
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.antigravity.auth.jar",
+      "size_bytes": 22666
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.availability.frontend.jar",
@@ -2685,11 +2741,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.availability.jar",
-      "size_bytes": 425428
+      "size_bytes": 273623
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.aiagentextensions.integration.jar",
-      "size_bytes": 89176
+      "size_bytes": 128481
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.aiagentextensions.telemetry.jar",
@@ -2697,171 +2753,31 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.api.jar",
-      "size_bytes": 420062
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.browser.auth.jar",
-      "size_bytes": 320361
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.claude.jar",
-      "size_bytes": 24332
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.codex.jar",
-      "size_bytes": 19815
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.debug.jar",
-      "size_bytes": 1334844
+      "size_bytes": 613
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.hookPackages.jar",
-      "size_bytes": 10375
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.jar",
-      "size_bytes": 9128587
+      "size_bytes": 10768
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.mcp.jar",
-      "size_bytes": 122771
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.acp.runtime.jar",
-      "size_bytes": 3148557
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.aia.jar",
-      "size_bytes": 202245
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.airControl.jar",
-      "size_bytes": 120987
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.airSession.host.jar",
-      "size_bytes": 103870
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.airSession.jar",
-      "size_bytes": 399347
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.antigravity.auth.jar",
-      "size_bytes": 23133
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.claude.common.jar",
-      "size_bytes": 544553
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.claude.threads.jar",
-      "size_bytes": 2321118
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.cli.jar",
-      "size_bytes": 114241
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.cloud.git.jar",
-      "size_bytes": 340079
+      "size_bytes": 123234
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.cmake.jar",
-      "size_bytes": 53243
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.codex.auth.jar",
-      "size_bytes": 41708
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.codex.common.jar",
-      "size_bytes": 1468616
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.codex.cost.estimated.jar",
-      "size_bytes": 410313
+      "size_bytes": 53338
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.codex.ide.jar",
-      "size_bytes": 343444
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.codex.threads.jar",
-      "size_bytes": 2901762
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.copilot.auth.jar",
-      "size_bytes": 46588
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.copilot.threads.jar",
-      "size_bytes": 748517
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.cursor.auth.jar",
-      "size_bytes": 37578
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.factory.droid.auth.jar",
-      "size_bytes": 5255
+      "size_bytes": 343764
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.figma.jar",
-      "size_bytes": 12300
+      "size_bytes": 145202
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.fileIndex.jar",
-      "size_bytes": 102708
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.filewatch.jar",
-      "size_bytes": 527088
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.grok.auth.jar",
-      "size_bytes": 12485
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.ideTheme.jar",
-      "size_bytes": 9385
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.json.jar",
-      "size_bytes": 398762
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.junie.common.jar",
-      "size_bytes": 77445
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.junie.threads.jar",
-      "size_bytes": 862161
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.llm.api.jar",
-      "size_bytes": 60624
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.llm.jar",
-      "size_bytes": 237491
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.machine.jar",
-      "size_bytes": 158001
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.mistral.auth.jar",
-      "size_bytes": 35113
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.mobile.ahp.jar",
-      "size_bytes": 3568387
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.mobile.jar",
-      "size_bytes": 4988652
+      "size_bytes": 74933
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.nextEdits.acp.api.jar",
@@ -2873,247 +2789,43 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.nextEdits.acp.jar",
-      "size_bytes": 1628276
+      "size_bytes": 1630950
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.nextEdits.proxy.jar",
-      "size_bytes": 60397
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.opencode.threads.jar",
-      "size_bytes": 1255982
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.pi.threads.jar",
-      "size_bytes": 1378856
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.prompt.api.jar",
-      "size_bytes": 285885
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.prompt.attachments.jar",
-      "size_bytes": 253138
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.prompt.vcs.jar",
-      "size_bytes": 239027
+      "size_bytes": 60661
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.rpc.jar",
-      "size_bytes": 407281
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sdd.core.jar",
-      "size_bytes": 8246
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sdd.llm.plugin.integration.jar",
-      "size_bytes": 5778
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sdd.mcp.jar",
-      "size_bytes": 176251
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.acp.jar",
-      "size_bytes": 10025123
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.actions.jar",
-      "size_bytes": 63427
+      "size_bytes": 436255
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.api.jar",
-      "size_bytes": 2786572
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.catalog.api.jar",
-      "size_bytes": 52936
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.catalog.jar",
-      "size_bytes": 1528184
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.chain.jar",
-      "size_bytes": 573018
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.changed.files.jar",
-      "size_bytes": 147529
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.cost.api.jar",
-      "size_bytes": 36065
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.cost.estimated.api.jar",
-      "size_bytes": 44838
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.cost.estimated.jar",
-      "size_bytes": 152608
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.cost.jar",
-      "size_bytes": 507132
+      "size_bytes": 6855
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.editor.jar",
-      "size_bytes": 179779
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.genui.apps.api.jar",
-      "size_bytes": 159519
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.genui.apps.jar",
-      "size_bytes": 609754
+      "size_bytes": 198361
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.jar",
-      "size_bytes": 1808950
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.launch.api.jar",
-      "size_bytes": 381306
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.launch.jar",
-      "size_bytes": 333266
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.log.api.jar",
-      "size_bytes": 115737
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.log.jar",
-      "size_bytes": 711736
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.log.storage.jar",
-      "size_bytes": 49182
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.mcp.api.jar",
-      "size_bytes": 181150
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.mcp.config.jar",
-      "size_bytes": 634385
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.mcp.runtime.jar",
-      "size_bytes": 690273
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.mcp.server.jar",
-      "size_bytes": 254250
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.mcp.tools.jar",
-      "size_bytes": 189148
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.projection.api.jar",
-      "size_bytes": 221521
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.projection.jar",
-      "size_bytes": 715198
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.runtime.api.jar",
-      "size_bytes": 787884
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.runtime.jar",
-      "size_bytes": 18453283
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.runtime.vcs.jar",
-      "size_bytes": 310616
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.search.api.jar",
-      "size_bytes": 53445
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.search.jar",
-      "size_bytes": 588726
+      "size_bytes": 1723
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.terminal.agentExtensions.jar",
-      "size_bytes": 110253
+      "size_bytes": 291619
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.terminal.hyperlinks.jar",
-      "size_bytes": 27497
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.terminal.jar",
-      "size_bytes": 575147
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.ui.api.jar",
-      "size_bytes": 88683
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.ui.jar",
-      "size_bytes": 1103123
+      "size_bytes": 27729
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.view.gui.html.jar",
-      "size_bytes": 20579
+      "size_bytes": 50829
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.view.gui.jar",
-      "size_bytes": 2317882
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.working.tree.api.jar",
-      "size_bytes": 315963
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.working.tree.git.jar",
-      "size_bytes": 918778
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.session.working.tree.jar",
-      "size_bytes": 16865
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sessionList.api.jar",
-      "size_bytes": 264088
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sessionList.jar",
-      "size_bytes": 1631941
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sessionList.paging.jar",
-      "size_bytes": 131168
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.sessionNotes.jar",
-      "size_bytes": 1835508
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.settings.api.jar",
-      "size_bytes": 22359
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.settings.jar",
-      "size_bytes": 262226
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.terminal.threads.jar",
-      "size_bytes": 294049
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.threads.toolwindow.jar",
-      "size_bytes": 1231187
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.skillsChannel.jar",
+      "size_bytes": 301754
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.welcome.jar",
@@ -3121,71 +2833,123 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.workflows.aiagentextensions.integration.jar",
-      "size_bytes": 4547
+      "size_bytes": 4673
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.workflows.git.jar",
-      "size_bytes": 94628
+      "size_bytes": 94964
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.workflows.jar",
-      "size_bytes": 2103079
+      "size_bytes": 2890609
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.backend.worktree.jar",
-      "size_bytes": 3720533
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.claude.common.jar",
+      "size_bytes": 99736
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.claude.threads.jar",
+      "size_bytes": 2555174
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.cli.jar",
+      "size_bytes": 110159
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.cloud.git.jar",
+      "size_bytes": 366710
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.api.jar",
-      "size_bytes": 749791
+      "size_bytes": 749661
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.data.backend.api.jar",
-      "size_bytes": 228683
+      "size_bytes": 223864
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.data.backend.jar",
-      "size_bytes": 841379
+      "size_bytes": 851723
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.ui.backend.jar",
-      "size_bytes": 196316
+      "size_bytes": 196873
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.ui.frontend.api.jar",
-      "size_bytes": 141744
+      "size_bytes": 131012
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.ui.frontend.jar",
-      "size_bytes": 1623731
+      "size_bytes": 1489311
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codeNotes.ui.shared.jar",
       "size_bytes": 465760
     },
     {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codex.auth.jar",
+      "size_bytes": 40852
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codex.common.jar",
+      "size_bytes": 1515736
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codex.cost.estimated.jar",
+      "size_bytes": 398798
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.codex.threads.jar",
+      "size_bytes": 3705367
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.copilot.auth.jar",
+      "size_bytes": 45748
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.copilot.threads.jar",
+      "size_bytes": 689866
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.cursor.auth.jar",
+      "size_bytes": 13541
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.factory.droid.auth.jar",
+      "size_bytes": 5087
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.figma.advertiser.jar",
+      "size_bytes": 8396
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.filewatch.jar",
+      "size_bytes": 226558
+    },
+    {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.acp.browser.auth.jar",
-      "size_bytes": 124700
+      "size_bytes": 127238
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.acp.debug.jar",
-      "size_bytes": 2263694
+      "size_bytes": 2302089
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.acp.jar",
-      "size_bytes": 739319
+      "size_bytes": 871773
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.agents.jar",
-      "size_bytes": 1034763
+      "size_bytes": 1087555
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.aia.jar",
-      "size_bytes": 151911
+      "size_bytes": 152686
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.airControl.jar",
-      "size_bytes": 442258
+      "size_bytes": 439411
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.claude.awb.jar",
@@ -3193,79 +2957,95 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.cmake.jar",
-      "size_bytes": 213456
+      "size_bytes": 211138
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.core.jar",
-      "size_bytes": 3771697
+      "size_bytes": 4476825
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.figma.advertiser.jar",
+      "size_bytes": 186809
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.figma.jar",
-      "size_bytes": 162772
+      "size_bytes": 242725
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.genui.api.jar",
-      "size_bytes": 71744
+      "size_bytes": 89747
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.genui.apps.jar",
+      "size_bytes": 950793
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.genui.execution.jar",
+      "size_bytes": 12461
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.genui.jcef.jar",
-      "size_bytes": 1586644
+      "size_bytes": 2467602
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.genui.swing.jar",
-      "size_bytes": 1736406
+      "size_bytes": 1842674
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.launch.api.jar",
-      "size_bytes": 694358
+      "size_bytes": 676071
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.launch.jar",
-      "size_bytes": 309592
+      "size_bytes": 292976
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.launch.presets.jar",
-      "size_bytes": 482134
+      "size_bytes": 791340
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.access.api.jar",
+      "size_bytes": 14869
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.analytics.jcp.jar",
-      "size_bytes": 317760
+      "size_bytes": 339933
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.api.jar",
-      "size_bytes": 430570
+      "size_bytes": 500896
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.anthropic.jar",
-      "size_bytes": 22576
+      "size_bytes": 22634
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.api.jar",
-      "size_bytes": 106669
+      "size_bytes": 110321
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.azure.jar",
-      "size_bytes": 22549
+      "size_bytes": 22607
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.bedrock.jar",
-      "size_bytes": 26601
+      "size_bytes": 26659
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.gemini.jar",
-      "size_bytes": 21835
+      "size_bytes": 21893
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.openai.jar",
-      "size_bytes": 27104
+      "size_bytes": 27166
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.openrouter.jar",
-      "size_bytes": 124037
+      "size_bytes": 124486
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.byok.vertex.jar",
-      "size_bytes": 59227
+      "size_bytes": 59287
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.governance.ideServices.jar",
@@ -3277,35 +3057,39 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.llm.jar",
-      "size_bytes": 5674199
+      "size_bytes": 6293663
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.localLaunch.jar",
-      "size_bytes": 729440
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.localApps.jar",
+      "size_bytes": 251908
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.loopback.proxy.jar",
-      "size_bytes": 264632
+      "size_bytes": 320858
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.mcp.api.jar",
-      "size_bytes": 27800
+      "size_bytes": 39706
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.mcp.jar",
-      "size_bytes": 351198
+      "size_bytes": 461644
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.mcp.proxy.jar",
-      "size_bytes": 998809
+      "size_bytes": 1384348
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.mermaid.jar",
-      "size_bytes": 121149
+      "size_bytes": 139379
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.microvm.jar",
+      "size_bytes": 123319
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.mobile.jar",
-      "size_bytes": 797357
+      "size_bytes": 830394
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.promoLink.jar",
@@ -3313,11 +3097,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.api.jar",
-      "size_bytes": 814580
+      "size_bytes": 887189
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.context.jar",
-      "size_bytes": 477916
+      "size_bytes": 513539
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.editor.api.jar",
@@ -3325,11 +3109,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.jar",
-      "size_bytes": 4829039
+      "size_bytes": 5675456
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.java.jar",
+      "size_bytes": 5312
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.screenCapture.jar",
-      "size_bytes": 528593
+      "size_bytes": 858747
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.testrunner.jar",
@@ -3337,15 +3125,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.ui.jar",
-      "size_bytes": 12489429
+      "size_bytes": 13362071
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.prompt.vcs.jar",
-      "size_bytes": 423216
+      "size_bytes": 442351
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.providers.junie.session.view.jar",
-      "size_bytes": 12706
+      "size_bytes": 10001
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.quota.jar",
@@ -3357,35 +3145,39 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.actions.jar",
-      "size_bytes": 1502455
+      "size_bytes": 1475175
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.bookmarks.jar",
+      "size_bytes": 33990
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.catalog.api.jar",
-      "size_bytes": 321243
+      "size_bytes": 288066
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.catalog.jar",
-      "size_bytes": 671306
+      "size_bytes": 666401
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.cost.estimated.jar",
-      "size_bytes": 7345
+      "size_bytes": 7302
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.preferences.api.jar",
-      "size_bytes": 570787
+      "size_bytes": 585690
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.preferences.jar",
-      "size_bytes": 2066010
+      "size_bytes": 1944470
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.terminal.jar",
-      "size_bytes": 981165
+      "size_bytes": 993885
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.toolwindow.jar",
-      "size_bytes": 12324273
+      "size_bytes": 13039481
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.toolwindow.terminal.jar",
@@ -3393,15 +3185,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.ui.api.jar",
-      "size_bytes": 348584
+      "size_bytes": 377782
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.api.jar",
-      "size_bytes": 473740
+      "size_bytes": 576585
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.debug.jar",
-      "size_bytes": 356760
+      "size_bytes": 372035
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.diagrams.jar",
@@ -3409,15 +3201,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.html.jar",
-      "size_bytes": 419305
+      "size_bytes": 854933
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.image.jar",
-      "size_bytes": 808019
+      "size_bytes": 899448
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.jar",
-      "size_bytes": 16272482
+      "size_bytes": 18032762
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.mcp.render.api.jar",
@@ -3425,43 +3217,43 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.mcp.render.jar",
-      "size_bytes": 325502
+      "size_bytes": 352875
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.media.jar",
-      "size_bytes": 665673
+      "size_bytes": 666087
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.showcase.jar",
-      "size_bytes": 2975288
+      "size_bytes": 2981090
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.terminal.jar",
-      "size_bytes": 9877
+      "size_bytes": 15490
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.jar",
-      "size_bytes": 4017844
+      "size_bytes": 4317198
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.tui.jar",
-      "size_bytes": 509414
+      "size_bytes": 590813
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.sessionNotes.jar",
-      "size_bytes": 1311521
+      "size_bytes": 1301225
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.settings.api.jar",
-      "size_bytes": 98275
+      "size_bytes": 100016
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.settings.jar",
-      "size_bytes": 277750
+      "size_bytes": 295000
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.split.jar",
-      "size_bytes": 18268
+      "size_bytes": 18823
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.storybook.jar",
@@ -3477,7 +3269,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.ui.jar",
-      "size_bytes": 302452
+      "size_bytes": 311899
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.welcome.jar",
@@ -3485,15 +3277,39 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.workflows.jar",
-      "size_bytes": 1188881
+      "size_bytes": 1540536
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.frontend.worktree.jar",
-      "size_bytes": 3123415
+      "size_bytes": 3193908
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.grok.auth.jar",
+      "size_bytes": 12205
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.ideTheme.jar",
+      "size_bytes": 9097
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.journal.jar",
+      "size_bytes": 31948
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.json.jar",
+      "size_bytes": 445070
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.junie.common.jar",
+      "size_bytes": 72791
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.junie.threads.jar",
+      "size_bytes": 920268
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.kotlin.j2k.jar",
-      "size_bytes": 129950
+      "size_bytes": 129856
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.libraries.kmermaid.jar",
@@ -3505,27 +3321,239 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.light.extensions.jar",
-      "size_bytes": 1249952
+      "size_bytes": 1252230
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.lightMigration.backend.jar",
+      "size_bytes": 9188
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.lightMigration.frontend.split.jar",
+      "size_bytes": 174016
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.lightMigration.shared.jar",
+      "size_bytes": 28107
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.llm.api.jar",
+      "size_bytes": 60097
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.llm.jar",
+      "size_bytes": 238078
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.machine.jar",
+      "size_bytes": 154089
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.microvm.api.jar",
+      "size_bytes": 2871
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.mistral.auth.jar",
+      "size_bytes": 34352
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.mobile.ahp.jar",
+      "size_bytes": 3540418
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.mobile.jar",
+      "size_bytes": 5255368
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.opencode.threads.jar",
+      "size_bytes": 1537933
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.pi.threads.jar",
+      "size_bytes": 1435812
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.placement.jar",
-      "size_bytes": 803
+      "size_bytes": 881
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.placement.remote.jar",
-      "size_bytes": 976
+      "size_bytes": 986
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.placement.vcs.jar",
+      "size_bytes": 1214
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.prompt.api.jar",
+      "size_bytes": 301918
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.prompt.attachments.jar",
+      "size_bytes": 247312
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.prompt.vcs.jar",
+      "size_bytes": 252757
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.rider.profilers.jar",
-      "size_bytes": 57132
+      "size_bytes": 57416
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sdd.wysiwyg.jar",
-      "size_bytes": 7489877
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sandbox.api.jar",
+      "size_bytes": 93803
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sandbox.jar",
+      "size_bytes": 346244
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.acp.jar",
+      "size_bytes": 10810119
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.actions.jar",
+      "size_bytes": 63366
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.analysis.jar",
       "size_bytes": 1110439
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.api.jar",
+      "size_bytes": 3054380
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.attachedFolders.jar",
+      "size_bytes": 360937
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.catalog.api.jar",
+      "size_bytes": 53232
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.catalog.jar",
+      "size_bytes": 1636571
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.chain.jar",
+      "size_bytes": 589959
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.changed.files.jar",
+      "size_bytes": 144009
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.cost.api.jar",
+      "size_bytes": 35463
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.cost.estimated.api.jar",
+      "size_bytes": 43605
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.cost.estimated.jar",
+      "size_bytes": 152690
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.cost.jar",
+      "size_bytes": 519065
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.experiments.jar",
+      "size_bytes": 389552
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.genui.apps.api.jar",
+      "size_bytes": 22220
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.genui.apps.jar",
+      "size_bytes": 295895
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.jar",
+      "size_bytes": 1915707
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.launch.api.jar",
+      "size_bytes": 375125
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.launch.jar",
+      "size_bytes": 381437
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.log.api.jar",
+      "size_bytes": 123065
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.log.jar",
+      "size_bytes": 770676
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.log.storage.jar",
+      "size_bytes": 48430
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.mcp.api.jar",
+      "size_bytes": 249410
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.mcp.config.jar",
+      "size_bytes": 635043
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.mcp.runtime.jar",
+      "size_bytes": 1959223
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.mcp.server.jar",
+      "size_bytes": 598820
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.mcp.tools.jar",
+      "size_bytes": 98023
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.projection.api.jar",
+      "size_bytes": 265218
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.projection.jar",
+      "size_bytes": 922246
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.runtime.api.jar",
+      "size_bytes": 889215
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.runtime.jar",
+      "size_bytes": 18679545
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.runtime.vcs.jar",
+      "size_bytes": 304243
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.search.api.jar",
+      "size_bytes": 59081
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.search.jar",
+      "size_bytes": 653960
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.terminal.jar",
+      "size_bytes": 814372
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.ui.api.jar",
+      "size_bytes": 85357
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.ui.jar",
+      "size_bytes": 1874775
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.view.bootstrap.api.jar",
@@ -3533,19 +3561,59 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.view.bootstrap.backend.split.jar",
-      "size_bytes": 13408
+      "size_bytes": 11802
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.view.gui.jar",
+      "size_bytes": 2713725
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.working.tree.api.jar",
+      "size_bytes": 393463
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.working.tree.git.jar",
+      "size_bytes": 1221844
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.session.working.tree.jar",
+      "size_bytes": 16877
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sessionList.api.jar",
+      "size_bytes": 269037
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sessionList.jar",
+      "size_bytes": 1628974
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sessionList.paging.jar",
+      "size_bytes": 128134
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.sessionNotes.jar",
+      "size_bytes": 1918254
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.settings.api.jar",
+      "size_bytes": 22218
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.settings.jar",
+      "size_bytes": 259790
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.acp.jar",
-      "size_bytes": 1529228
+      "size_bytes": 1645338
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.airControl.jar",
-      "size_bytes": 183662
+      "size_bytes": 215590
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.airIde.jar",
-      "size_bytes": 411598
+      "size_bytes": 4679835
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.cmake.jar",
@@ -3553,15 +3621,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.code.jar",
-      "size_bytes": 16722
+      "size_bytes": 8145
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.core.jar",
-      "size_bytes": 1827967
+      "size_bytes": 2413311
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.figma.advertiser.jar",
+      "size_bytes": 17075
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.llm.jar",
-      "size_bytes": 1152498
+      "size_bytes": 1194557
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.localPeer.consent.jar",
@@ -3569,31 +3641,31 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.localPeer.jar",
-      "size_bytes": 224014
+      "size_bytes": 224521
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.mcp.jar",
-      "size_bytes": 415767
+      "size_bytes": 430055
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.microvm.jar",
+      "size_bytes": 42747
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.mobile.jar",
-      "size_bytes": 992387
+      "size_bytes": 1008332
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.prompt.jar",
-      "size_bytes": 2290490
+      "size_bytes": 2370072
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.prompt.vcs.jar",
       "size_bytes": 12958
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.sdd.jar",
-      "size_bytes": 19896
-    },
-    {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.sdd.skills.jar",
-      "size_bytes": 54932
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.sandbox.jar",
+      "size_bytes": 60933
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.channel.jar",
@@ -3601,11 +3673,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.connection.jar",
-      "size_bytes": 95026
+      "size_bytes": 138675
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.core.jar",
-      "size_bytes": 2905872
+      "size_bytes": 3646783
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.cost.estimated.jar",
@@ -3613,47 +3685,51 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.events.jar",
-      "size_bytes": 2081878
+      "size_bytes": 2436327
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.fileIndex.jar",
+      "size_bytes": 30475
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.genui.jar",
-      "size_bytes": 527469
+      "size_bytes": 530882
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.jar",
-      "size_bytes": 5472100
+      "size_bytes": 5653440
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.mcp.jar",
-      "size_bytes": 182007
+      "size_bytes": 174671
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.surface.jar",
-      "size_bytes": 288702
+      "size_bytes": 296804
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.terminal.jar",
-      "size_bytes": 582423
+      "size_bytes": 630154
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.toolwindow.jar",
-      "size_bytes": 1766344
+      "size_bytes": 1750614
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.vcs.jar",
-      "size_bytes": 234283
+      "size_bytes": 244297
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.session.view.gui.jar",
-      "size_bytes": 2899555
+      "size_bytes": 3213231
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.sessionNotes.jar",
-      "size_bytes": 848765
+      "size_bytes": 847112
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.settings.jar",
-      "size_bytes": 733494
+      "size_bytes": 735500
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.settings.split.jar",
@@ -3661,35 +3737,47 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.workflows.jar",
-      "size_bytes": 767170
+      "size_bytes": 938029
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.shared.worktree.jar",
-      "size_bytes": 1103152
+      "size_bytes": 1114121
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.terminal.threads.jar",
+      "size_bytes": 352306
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.threads.toolwindow.jar",
+      "size_bytes": 1225276
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.vcs.commit.frontend.jar",
-      "size_bytes": 160038
+      "size_bytes": 245933
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.vcs.commit.git.jar",
-      "size_bytes": 52268
+      "size_bytes": 52648
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.vcs.commit.jar",
-      "size_bytes": 1178507
+      "size_bytes": 1137048
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.vcs.merge.jar",
-      "size_bytes": 324278
+      "size_bytes": 324674
+    },
+    {
+      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.air.worktree.jar",
+      "size_bytes": 3737330
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.acp.jar",
-      "size_bytes": 20584
+      "size_bytes": 27669
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.android.ij.platform.jar",
-      "size_bytes": 402652
+      "size_bytes": 356650
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.android.jar",
@@ -3701,11 +3789,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.android.platform.jar",
-      "size_bytes": 273300
+      "size_bytes": 263786
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.api.jar",
-      "size_bytes": 2524574
+      "size_bytes": 2524513
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.chronicles.externalSystem.jar",
@@ -3713,23 +3801,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.chronicles.jar",
-      "size_bytes": 853116
+      "size_bytes": 852020
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.chronicles.testRunner.jar",
       "size_bytes": 13145
     },
     {
-      "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.core.externalSystem.jar",
-      "size_bytes": 10799
-    },
-    {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.core.jar",
-      "size_bytes": 911356
+      "size_bytes": 846102
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.jar",
-      "size_bytes": 410106
+      "size_bytes": 419866
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.java.jar",
@@ -3737,19 +3821,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.mcp.jar",
-      "size_bytes": 25099
+      "size_bytes": 25117
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.junie.rpc.services.jar",
-      "size_bytes": 409707
+      "size_bytes": 409741
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.libraries.air.acp.jvm.jar",
-      "size_bytes": 8978714
+      "size_bytes": 9650574
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.libraries.air.acp.ktor.jar",
-      "size_bytes": 27709
+      "size_bytes": 32818
     },
     {
       "path": "/opt/datagrip/plugins/air-plugin/lib/modules/intellij.libraries.air.ahp.jvm.jar",
@@ -3909,7 +3993,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/database-cloudExplorer-aws/lib/database-cloudExplorer-aws.jar",
-      "size_bytes": 180207
+      "size_bytes": 180851
     },
     {
       "path": "/opt/datagrip/plugins/database-cloudExplorer-aws/lib/intellij.libraries.awssdk.database.jar",
@@ -3917,7 +4001,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/database-cloudExplorer-gcloud/lib/database-cloudExplorer-gcloud.jar",
-      "size_bytes": 173854
+      "size_bytes": 174482
     },
     {
       "path": "/opt/datagrip/plugins/database-cloudExplorer-gcloud/lib/intellij.libraries.google.cloud.database.jar",
@@ -3941,7 +4025,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/datagrip-impl/lib/datagrip-impl.jar",
-      "size_bytes": 10201889
+      "size_bytes": 192193
     },
     {
       "path": "/opt/datagrip/plugins/datagrip-impl/lib/intellij.platform.commercial.verifier.jar",
@@ -3953,7 +4037,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/dev/lib/modules/intellij.dev.core.jar",
-      "size_bytes": 1494651
+      "size_bytes": 1511589
     },
     {
       "path": "/opt/datagrip/plugins/dev/lib/modules/intellij.dev.pluginLoading.jar",
@@ -3969,7 +4053,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/dev/lib/modules/intellij.platform.ide.ui.inspector.jar",
-      "size_bytes": 816529
+      "size_bytes": 816527
     },
     {
       "path": "/opt/datagrip/plugins/dev/lib/modules/intellij.platform.statistics.devkit.backend.jar",
@@ -4017,7 +4101,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/fullLine.jar",
-      "size_bytes": 31645769
+      "size_bytes": 31644784
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/intellij.libraries.clikt.jar",
@@ -4089,7 +4173,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.fullLine.libraries.codeEngine.jar",
-      "size_bytes": 6174952
+      "size_bytes": 6165286
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.fullLine.libraries.mellum.jar",
@@ -4165,7 +4249,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.fullLine.rust.local.jar",
-      "size_bytes": 1781514
+      "size_bytes": 1781565
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.fullLine.sql.jar",
@@ -4313,7 +4397,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.ml.llm.nextEdits.agents.backend.jar",
-      "size_bytes": 3505130
+      "size_bytes": 3504400
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.ml.llm.nextEdits.agents.byok.aia.backend.jar",
@@ -4385,7 +4469,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.ml.llm.rust.completion.jar",
-      "size_bytes": 2246691
+      "size_bytes": 2246742
     },
     {
       "path": "/opt/datagrip/plugins/fullLine/lib/modules/intellij.ml.llm.sql.completion.jar",
@@ -4445,11 +4529,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/grazie.jar",
-      "size_bytes": 84473
+      "size_bytes": 84526
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/intellij.grazie.core.jar",
-      "size_bytes": 55345752
+      "size_bytes": 55342126
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/intellij.libraries.ai.grazie.rule.engine.jar",
@@ -4457,7 +4541,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/intellij.libraries.ai.grazie.spell.gec.engine.local.jar",
-      "size_bytes": 12284228
+      "size_bytes": 12360723
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/intellij.libraries.kotlin.logging.jar",
@@ -4469,7 +4553,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/modules/intellij.grazie.markdown.jar",
-      "size_bytes": 343311
+      "size_bytes": 338923
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/modules/intellij.grazie.properties.jar",
@@ -4481,7 +4565,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/grazie/lib/modules/intellij.libraries.ai.grazie.semantic.engine.jar",
-      "size_bytes": 233414
+      "size_bytes": 236419
     },
     {
       "path": "/opt/datagrip/plugins/grid-loader-json/external-extensions/com.intellij.database/data/loaders/JSON.groovy",
@@ -5149,7 +5233,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/grid-plugin/lib/modules/intellij.grid.core.impl.jar",
-      "size_bytes": 1915575
+      "size_bytes": 1915616
     },
     {
       "path": "/opt/datagrip/plugins/grid-plugin/lib/modules/intellij.grid.csv.core.impl.jar",
@@ -5165,7 +5249,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/grid-plugin/lib/modules/intellij.grid.impl.jar",
-      "size_bytes": 5454639
+      "size_bytes": 5454647
     },
     {
       "path": "/opt/datagrip/plugins/grid-plugin/lib/modules/intellij.grid.jar",
@@ -5289,7 +5373,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/jcef-plugin/jcef/cef_server",
-      "size_bytes": 8099016
+      "size_bytes": 8130936
     },
     {
       "path": "/opt/datagrip/plugins/jcef-plugin/jcef/chrome-sandbox",
@@ -6249,11 +6333,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/jcef-plugin/lib/modules/intellij.libraries.jcef.jar",
-      "size_bytes": 16233843
+      "size_bytes": 16367983
     },
     {
       "path": "/opt/datagrip/plugins/jcef-plugin/lib/modules/intellij.platform.ide.impl.jcef.jar",
-      "size_bytes": 182666
+      "size_bytes": 182246
     },
     {
       "path": "/opt/datagrip/plugins/jcef-plugin/lib/modules/intellij.platform.ide.newUiOnboarding.jcef.jar",
@@ -6265,7 +6349,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/jna-plugin/lib/jna-plugin.jar",
-      "size_bytes": 2379
+      "size_bytes": 2402
     },
     {
       "path": "/opt/datagrip/plugins/jna-plugin/lib/jna/amd64/libjnidispatch.so",
@@ -6293,7 +6377,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/json/lib/modules/intellij.json.backend.jar",
-      "size_bytes": 3231850
+      "size_bytes": 3239398
     },
     {
       "path": "/opt/datagrip/plugins/json/lib/modules/intellij.json.backend.regexp.jar",
@@ -6309,7 +6393,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/json/lib/modules/intellij.json.networknt.wrapper.jar",
-      "size_bytes": 264222
+      "size_bytes": 265011
     },
     {
       "path": "/opt/datagrip/plugins/json/lib/modules/intellij.json.structureView.jar",
@@ -6317,27 +6401,27 @@
     },
     {
       "path": "/opt/datagrip/plugins/localization-ja/lib/localization-ja.jar",
-      "size_bytes": 18710997
+      "size_bytes": 18741607
     },
     {
       "path": "/opt/datagrip/plugins/localization-ko/lib/localization-ko.jar",
-      "size_bytes": 17234371
+      "size_bytes": 17253941
     },
     {
       "path": "/opt/datagrip/plugins/localization-zh/lib/localization-zh.jar",
-      "size_bytes": 15125444
+      "size_bytes": 15138544
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/intellij.markdown.jar",
-      "size_bytes": 6935333
+      "size_bytes": 6942097
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.backend.jar",
-      "size_bytes": 880934
+      "size_bytes": 881247
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.compose.preview.jar",
-      "size_bytes": 97256
+      "size_bytes": 97322
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.fenceInjection.jar",
@@ -6381,11 +6465,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.jcef.jar",
-      "size_bytes": 392163
+      "size_bytes": 392253
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.model.jar",
-      "size_bytes": 359499
+      "size_bytes": 363386
     },
     {
       "path": "/opt/datagrip/plugins/markdown/lib/modules/intellij.markdown.projectView.jar",
@@ -6429,7 +6513,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/intellij.mcpserver.jar",
-      "size_bytes": 2671513
+      "size_bytes": 2680256
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/intellij.mcpserver.stdio.jar",
@@ -6437,15 +6521,19 @@
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/mcpserver-plugin.jar",
-      "size_bytes": 26608
+      "size_bytes": 27643
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.libraries.night.config.toml.jar",
       "size_bytes": 1090924
     },
     {
+      "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.mcpserver.configurables.jar",
+      "size_bytes": 390047
+    },
+    {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.mcpserver.frontend.jar",
-      "size_bytes": 954523
+      "size_bytes": 627691
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.mcpserver.skills.jar",
@@ -6453,7 +6541,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.mcpserver.terminal.frontend.jar",
-      "size_bytes": 140738
+      "size_bytes": 140779
     },
     {
       "path": "/opt/datagrip/plugins/mcpserver-plugin/lib/modules/intellij.mcpserver.terminal.jar",
@@ -6493,7 +6581,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/performanceTesting/lib/intellij.driver.impl.jar",
-      "size_bytes": 63855
+      "size_bytes": 63633
     },
     {
       "path": "/opt/datagrip/plugins/performanceTesting/lib/intellij.driver.model.jar",
@@ -6589,11 +6677,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/performanceTesting/lib/performanceTesting.jar",
-      "size_bytes": 2478565
+      "size_bytes": 2479753
     },
     {
       "path": "/opt/datagrip/plugins/platform-bookmarks-plugin/lib/modules/intellij.platform.bookmarks.jar",
-      "size_bytes": 1122904
+      "size_bytes": 1122735
     },
     {
       "path": "/opt/datagrip/plugins/platform-bookmarks-plugin/lib/modules/intellij.platform.vcs.log.impl.bookmarks.jar",
@@ -6609,15 +6697,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.libraries.compose.foundation.desktop.jar",
-      "size_bytes": 29561933
+      "size_bytes": 31941080
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.libraries.skiko.jar",
-      "size_bytes": 2778329
+      "size_bytes": 2889765
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.compose.jar",
-      "size_bytes": 91587
+      "size_bytes": 91584
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.compose.markdown.jar",
@@ -6625,15 +6713,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.foundation.jar",
-      "size_bytes": 1061179
+      "size_bytes": 1066197
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.ideLafBridge.jar",
-      "size_bytes": 812458
+      "size_bytes": 875241
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.core.jar",
-      "size_bytes": 1627042
+      "size_bytes": 1627269
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.autolink.jar",
@@ -6641,11 +6729,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.frontMatter.jar",
-      "size_bytes": 127743
+      "size_bytes": 127740
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.gfmAlerts.jar",
-      "size_bytes": 162244
+      "size_bytes": 162238
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.gfmStrikethrough.jar",
@@ -6653,47 +6741,47 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.gfmTables.jar",
-      "size_bytes": 170916
+      "size_bytes": 170913
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.extensions.images.jar",
-      "size_bytes": 63472
+      "size_bytes": 64590
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.markdown.ideLafBridgeStyling.jar",
-      "size_bytes": 145505
+      "size_bytes": 155798
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/modules/intellij.platform.jewel.ui.jar",
-      "size_bytes": 7126669
+      "size_bytes": 7133259
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/platform-compose-plugin.jar",
-      "size_bytes": 11844
+      "size_bytes": 11963
     },
     {
       "path": "/opt/datagrip/plugins/platform-compose-plugin/lib/skiko-awt-runtime-all/libskiko-linux-x64.so",
-      "size_bytes": 29625992
+      "size_bytes": 19733536
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/jetbrainsd_linux_x86_64.tar.gz",
-      "size_bytes": 31736748
+      "size_bytes": 103916148
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.libraries.daemon.client.jar",
-      "size_bytes": 7241106
+      "size_bytes": 7036019
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.libraries.toolbox.remote.dev.jar",
-      "size_bytes": 761135
+      "size_bytes": 770478
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.client.jar",
-      "size_bytes": 626869
+      "size_bytes": 659469
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.connection.jar",
-      "size_bytes": 1423248
+      "size_bytes": 1611385
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.connection.ssh.prompts.jar",
@@ -6701,27 +6789,27 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.frontend.split.jar",
-      "size_bytes": 239525
+      "size_bytes": 310700
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.light.jar",
-      "size_bytes": 133484
+      "size_bytes": 128732
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.plugins.jar",
-      "size_bytes": 1196410
+      "size_bytes": 1231524
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.statistics.jar",
-      "size_bytes": 143780
+      "size_bytes": 147682
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/modules/intellij.platform.daemon.workspaces.jar",
-      "size_bytes": 180550
+      "size_bytes": 181543
     },
     {
       "path": "/opt/datagrip/plugins/platform-daemon-plugin/lib/platform-daemon-plugin.jar",
-      "size_bytes": 21233
+      "size_bytes": 22125
     },
     {
       "path": "/opt/datagrip/plugins/platform-execution-serviceView-plugin/lib/modules/intellij.platform.clouds.jar",
@@ -6777,7 +6865,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-navbar-plugin/lib/modules/intellij.platform.navbar.backend.jar",
-      "size_bytes": 149622
+      "size_bytes": 149830
     },
     {
       "path": "/opt/datagrip/plugins/platform-navbar-plugin/lib/modules/intellij.platform.navbar.frontend.jar",
@@ -6797,7 +6885,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.backend.jar",
-      "size_bytes": 181163
+      "size_bytes": 181423
     },
     {
       "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.collector.jar",
@@ -6812,8 +6900,8 @@
       "size_bytes": 231809
     },
     {
-      "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.security.frontend.jar",
-      "size_bytes": 175056
+      "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.security.backend.jar",
+      "size_bytes": 174869
     },
     {
       "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.security.jar",
@@ -6825,11 +6913,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/modules/intellij.platform.problemView.ui.jar",
-      "size_bytes": 448309
+      "size_bytes": 562855
     },
     {
       "path": "/opt/datagrip/plugins/platform-problemView-plugin/lib/platform-problemView-plugin.jar",
-      "size_bytes": 23301
+      "size_bytes": 23470
     },
     {
       "path": "/opt/datagrip/plugins/platform-recentFiles-plugin/lib/modules/intellij.platform.recentFiles.backend.jar",
@@ -6853,11 +6941,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-ssh-plugin/lib/modules/intellij.platform.ijent.ssh.daemon.jar",
-      "size_bytes": 704227
+      "size_bytes": 704221
     },
     {
       "path": "/opt/datagrip/plugins/platform-ssh-plugin/lib/modules/intellij.platform.ijent.ssh.jar",
-      "size_bytes": 359839
+      "size_bytes": 359801
     },
     {
       "path": "/opt/datagrip/plugins/platform-ssh-plugin/lib/modules/intellij.platform.ijent.ssh.ui.jar",
@@ -6873,7 +6961,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-ssh-plugin/lib/modules/intellij.platform.ssh.jar",
-      "size_bytes": 2195861
+      "size_bytes": 2201715
     },
     {
       "path": "/opt/datagrip/plugins/platform-ssh-plugin/lib/modules/intellij.platform.ssh.ui.jar",
@@ -6957,7 +7045,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-todo-plugin/lib/modules/intellij.platform.todo.backend.jar",
-      "size_bytes": 132898
+      "size_bytes": 132923
     },
     {
       "path": "/opt/datagrip/plugins/platform-todo-plugin/lib/modules/intellij.platform.todo.frontend.jar",
@@ -6997,7 +7085,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-vcs-plugin/lib/modules/intellij.platform.vcs.dvcs.impl.jar",
-      "size_bytes": 1123348
+      "size_bytes": 1123524
     },
     {
       "path": "/opt/datagrip/plugins/platform-vcs-plugin/lib/modules/intellij.platform.vcs.dvcs.jar",
@@ -7021,7 +7109,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-vcs-plugin/lib/modules/intellij.platform.vcs.impl.jar",
-      "size_bytes": 15717187
+      "size_bytes": 15717372
     },
     {
       "path": "/opt/datagrip/plugins/platform-vcs-plugin/lib/modules/intellij.platform.vcs.impl.lang.actions.jar",
@@ -7061,11 +7149,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/platform-vcs-plugin/lib/platform-vcs-plugin.jar",
-      "size_bytes": 149640
+      "size_bytes": 149827
     },
     {
       "path": "/opt/datagrip/plugins/plugin-classpath.txt",
-      "size_bytes": 5069198
+      "size_bytes": 5143908
     },
     {
       "path": "/opt/datagrip/plugins/profiler-asyncOne-plugin/lib/async-profiler/aarch64/dbghelp.dll",
@@ -7133,15 +7221,15 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/jre-build.txt",
-      "size_bytes": 15
+      "size_bytes": 16
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/frontend-split/frontend-split.jar",
-      "size_bytes": 15244862
+      "size_bytes": 15298422
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/frontend-split/remote-dev-icons.jar",
-      "size_bytes": 21254
+      "size_bytes": 20746
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.execution.process.elevation.backend.split.jar",
@@ -7177,7 +7265,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.backend.split.jar",
-      "size_bytes": 11418601
+      "size_bytes": 11458536
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.backend.split.jcef.jar",
@@ -7189,7 +7277,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.completion.backend.split.jar",
-      "size_bytes": 716203
+      "size_bytes": 731783
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.completion.common.split.jar",
@@ -7197,7 +7285,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.completion.frontend.split.jar",
-      "size_bytes": 581846
+      "size_bytes": 605384
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.credentialStore.backend.split.jar",
@@ -7217,7 +7305,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.frontend.split.base.jar",
-      "size_bytes": 991520
+      "size_bytes": 989510
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.frontend.split.connection.jar",
@@ -7229,7 +7317,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.frontend.split.jar",
-      "size_bytes": 6830969
+      "size_bytes": 6920505
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.frontend.split.jcef.jar",
@@ -7237,7 +7325,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.frontend.split.startup.jar",
-      "size_bytes": 542771
+      "size_bytes": 542570
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.identifiers.highlighting.frontend.split.jar",
@@ -7281,7 +7369,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.remoteController.backend.jar",
-      "size_bytes": 2093485
+      "size_bytes": 2098707
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.remoteController.cli.jar",
@@ -7313,7 +7401,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.split.jar",
-      "size_bytes": 2309392
+      "size_bytes": 2310120
     },
     {
       "path": "/opt/datagrip/plugins/remdev-plugin/lib/modules/intellij.platform.split.jcef.jar",
@@ -8933,7 +9021,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/searchEverywhereMl/lib/modules/intellij.searchEverywhereMl.ranking.core.jar",
-      "size_bytes": 6331266
+      "size_bytes": 6332278
     },
     {
       "path": "/opt/datagrip/plugins/searchEverywhereMl/lib/modules/intellij.searchEverywhereMl.ranking.ext.jar",
@@ -8953,7 +9041,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/searchEverywhereMl/lib/modules/intellij.searchEverywhereMl.typos.jar",
-      "size_bytes": 716726
+      "size_bytes": 719743
     },
     {
       "path": "/opt/datagrip/plugins/searchEverywhereMl/lib/searchEverywhereMl.jar",
@@ -9009,7 +9097,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/modules/intellij.terminal.backend.jar",
-      "size_bytes": 466805
+      "size_bytes": 469113
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/modules/intellij.terminal.backend.split.jar",
@@ -9021,11 +9109,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/modules/intellij.terminal.emulator.jar",
-      "size_bytes": 450390
+      "size_bytes": 503255
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/modules/intellij.terminal.frontend.jar",
-      "size_bytes": 4539059
+      "size_bytes": 4558448
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/modules/intellij.terminal.frontend.split.jar",
@@ -9041,11 +9129,11 @@
     },
     {
       "path": "/opt/datagrip/plugins/terminal/lib/terminal.jar",
-      "size_bytes": 7374182
+      "size_bytes": 7408739
     },
     {
       "path": "/opt/datagrip/plugins/terminal/libghostty-vt/linux-x86_64/libghostty-vt.so",
-      "size_bytes": 10332840
+      "size_bytes": 12066432
     },
     {
       "path": "/opt/datagrip/plugins/terminal/shell-integrations/bash/bash-fig.bash",
@@ -10325,7 +10413,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/vcs-git/lib/modules/intellij.vcs.git.shared.jar",
-      "size_bytes": 1526751
+      "size_bytes": 1528360
     },
     {
       "path": "/opt/datagrip/plugins/vcs-git/lib/modules/intellij.vcs.git.terminal.jar",
@@ -10333,7 +10421,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/vcs-git/lib/vcs-git.jar",
-      "size_bytes": 16277547
+      "size_bytes": 16416322
     },
     {
       "path": "/opt/datagrip/plugins/xml-plugin/lib/modules/intellij.libraries.isorelax.jar",
@@ -10421,7 +10509,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/xml-plugin/lib/modules/intellij.xml.ui.common.jar",
-      "size_bytes": 594005
+      "size_bytes": 594205
     },
     {
       "path": "/opt/datagrip/plugins/xml-plugin/lib/modules/intellij.xml.vcs.jar",
@@ -10453,7 +10541,7 @@
     },
     {
       "path": "/opt/datagrip/plugins/yaml/lib/modules/intellij.yaml.backend.jar",
-      "size_bytes": 1114866
+      "size_bytes": 1115322
     },
     {
       "path": "/opt/datagrip/plugins/yaml/lib/modules/intellij.yaml.frontend.split.jar",
@@ -10465,7 +10553,7 @@
     },
     {
       "path": "/opt/datagrip/product-info.json",
-      "size_bytes": 355674
+      "size_bytes": 357645
     },
     {
       "path": "/usr/bin/datagrip -> /opt/datagrip/bin/datagrip",
@@ -10481,9 +10569,9 @@
     },
     {
       "path": "/usr/share/pixmaps/datagrip.svg",
-      "size_bytes": 3881
+      "size_bytes": 3627
     }
   ],
-  "filename": "datagrip-2026.3.0.1-1-any.pkg.tar.zst",
-  "sha256": "7465bac7632336eb0d5329baccd0c062fee4533f5b8d449be40f3f3cb3a4579e"
+  "filename": "datagrip-2026.3.1-1-any.pkg.tar.zst",
+  "sha256": "f4ac8b8ca5bfbc6c6ed17344b982b16c2fef15716206e1c4f3b4dffc07bd581f"
 }
