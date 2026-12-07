@@ -20,18 +20,18 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/42302006551/job/128181938746",
-  "version": "1.7.6-1",
-  "last_updated": "2026-11-06T22:08:27Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47804397994/job/146578550854",
+  "version": "1.7.7-1",
+  "last_updated": "2026-12-07T10:55:13Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [],
-  "package_size_bytes": 11747416,
+  "package_size_bytes": 11829656,
   "files": [
     {
       "path": "/usr/bin/nexttrace",
-      "size_bytes": 11747416
+      "size_bytes": 11829656
     }
   ],
-  "filename": "nexttrace-bin-1.7.6-1-x86_64.pkg.tar.zst",
-  "sha256": "0b2a2c0eb0aa8134c4ac99ecfec702468b9511005d64e7b98086465588389131"
+  "filename": "nexttrace-bin-1.7.7-1-x86_64.pkg.tar.zst",
+  "sha256": "3e2b28ab829a8a2ddc6db059f55db331d8ce21885b1ce6d75bcdee05a3b62270"
 }
