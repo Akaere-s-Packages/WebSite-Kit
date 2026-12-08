@@ -14,9 +14,9 @@
     "custom: commercial"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47286731368/job/144885158587",
-  "version": "1.149.0-1",
-  "last_updated": "2026-12-04T07:12:23Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48181514733/job/147885538610",
+  "version": "1.149.1-1",
+  "last_updated": "2026-12-08T23:00:13Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -121,7 +121,7 @@
       "description": "Agent host sandboxing"
     }
   ],
-  "package_size_bytes": 1108720090,
+  "package_size_bytes": 1106110150,
   "files": [
     {
       "path": "/usr/bin/code",
@@ -433,7 +433,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/ThirdPartyNotices.txt",
-      "size_bytes": 9577662
+      "size_bytes": 3821651
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/LICENSE.txt",
@@ -1989,7 +1989,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/dist/extension.js",
-      "size_bytes": 2253673
+      "size_bytes": 2253681
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/dist/serverWorkerMain.js",
@@ -4541,7 +4541,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/terminal-suggest/dist/terminalSuggestMain.js",
-      "size_bytes": 1638430
+      "size_bytes": 1638523
     },
     {
       "path": "/usr/share/code/resources/app/extensions/terminal-suggest/media/icon.png",
@@ -6768,6 +6768,10 @@
       "size_bytes": 724
     },
     {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/080b6db3",
+      "size_bytes": 669108
+    },
+    {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/0b6b60a4",
       "size_bytes": 21932
     },
@@ -6786,6 +6790,10 @@
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/112b9015",
       "size_bytes": 2724
+    },
+    {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/1187e8d9",
+      "size_bytes": 497444
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/14555739",
@@ -6848,10 +6856,6 @@
       "size_bytes": 8036
     },
     {
-      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/29b4500f",
-      "size_bytes": 65260
-    },
-    {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/2c64b35c",
       "size_bytes": 5020
     },
@@ -6894,6 +6898,10 @@
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/3b23791f",
       "size_bytes": 1820
+    },
+    {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/3c58e054",
+      "size_bytes": 67628
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/3d9d8468",
@@ -6962,6 +6970,10 @@
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/511507e0",
       "size_bytes": 7308
+    },
+    {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/52cb49f9",
+      "size_bytes": 65260
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/544de2b1",
@@ -7328,6 +7340,10 @@
       "size_bytes": 9284
     },
     {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/e91b5b7d",
+      "size_bytes": 1910420
+    },
+    {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/eabd4156",
       "size_bytes": 4532
     },
@@ -7593,7 +7609,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/8a5063cf",
-      "size_bytes": 3934996
+      "size_bytes": 3935108
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/8ab1507e",
@@ -7833,7 +7849,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/shared-process/v24.22.3-x64-c7cbf323/949d6957",
-      "size_bytes": 4324884
+      "size_bytes": 4324988
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/shared-process/v24.22.3-x64-c7cbf323/a98f6736",
@@ -11105,7 +11121,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/mainImpl.js",
-      "size_bytes": 1476822
+      "size_bytes": 1476886
     },
     {
       "path": "/usr/share/code/resources/app/out/media/apple-dark.svg",
@@ -11233,7 +11249,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js",
-      "size_bytes": 1641316
+      "size_bytes": 1641380
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/code/node/cliProcessMain.js",
@@ -11469,7 +11485,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/sessions.desktop.main.js",
-      "size_bytes": 26377235
+      "size_bytes": 26377748
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/skills/act-on-feedback/SKILL.md",
@@ -12321,7 +12337,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js",
-      "size_bytes": 26043575
+      "size_bytes": 26044088
     },
     {
       "path": "/usr/share/code/resources/app/out/vscode-dts/vscode.d.ts",
@@ -12406,6 +12422,6 @@
     }
   ],
   "required_by": [],
-  "filename": "visual-studio-code-bin-1.149.0-1-x86_64.pkg.tar.zst",
-  "sha256": "a47f60499356c0b816359eb5ed2a628d5d8c56c607cd490d192be7afd19a0dbe"
+  "filename": "visual-studio-code-bin-1.149.1-1-x86_64.pkg.tar.zst",
+  "sha256": "7d07a696e58560ab2a452ba18995f296d4f2bbf9dc568916fa7f7dfa674fb24c"
 }

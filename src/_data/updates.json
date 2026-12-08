@@ -1,5 +1,10 @@
 [
   {
+    "name": "visual-studio-code-bin",
+    "version": "1.149.1-1",
+    "date": "2026-12-08T23:00:13Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.340-1",
     "date": "2026-12-08T22:54:50Z"
@@ -33,11 +38,6 @@
     "name": "pi",
     "version": "1.8.0-1",
     "date": "2026-12-04T23:06:37Z"
-  },
-  {
-    "name": "visual-studio-code-bin",
-    "version": "1.149.0-1",
-    "date": "2026-12-04T07:12:23Z"
   },
   {
     "name": "sparkle-bin",
