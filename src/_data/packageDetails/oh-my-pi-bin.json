@@ -14,9 +14,9 @@
     "MIT"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47803676544/job/146576089635",
-  "version": "19.4.8-1",
-  "last_updated": "2026-12-07T10:51:20Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48050561074/job/147423012751",
+  "version": "19.4.9-1",
+  "last_updated": "2026-12-08T11:34:20Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -85,11 +85,11 @@
       "description": "compositor-specific backend for Wayland computer tool input"
     }
   ],
-  "package_size_bytes": 317677947,
+  "package_size_bytes": 318853499,
   "files": [
     {
       "path": "/usr/bin/omp",
-      "size_bytes": 317548720
+      "size_bytes": 318724272
     },
     {
       "path": "/usr/share/bash-completion/completions/omp",
@@ -110,19 +110,19 @@
   ],
   "sources": [
     {
-      "name": "LICENSE-19.4.8-1",
-      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.4.8/LICENSE"
+      "name": "LICENSE-19.4.9-1",
+      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.4.9/LICENSE"
     },
     {
-      "name": "omp-19.4.8-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-x64"
+      "name": "omp-19.4.9-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-x64"
     },
     {
-      "name": "omp-19.4.8-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-arm64"
+      "name": "omp-19.4.9-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-arm64"
     }
   ],
   "required_by": [],
-  "filename": "oh-my-pi-bin-19.4.8-1-x86_64.pkg.tar.zst",
-  "sha256": "c55f7eb92e3bc4cbd38dee06415bb1e0933cfc9ca288e4be9b457073a0953051"
+  "filename": "oh-my-pi-bin-19.4.9-1-x86_64.pkg.tar.zst",
+  "sha256": "5e893b9f269a8d2b94e1e6bfe5305afcf2e4b4bfb5aae1daafe649e164db7542"
 }
