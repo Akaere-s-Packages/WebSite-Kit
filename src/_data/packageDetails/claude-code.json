@@ -14,9 +14,9 @@
     "LicenseRef-claude-code"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47693112811/job/146219956369",
-  "version": "2.1.337-1",
-  "last_updated": "2026-12-06T19:46:53Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47951857424/job/147091814603",
+  "version": "2.1.339-1",
+  "last_updated": "2026-12-08T00:16:56Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -67,11 +67,11 @@
       "description": "sandboxing"
     }
   ],
-  "package_size_bytes": 428314172,
+  "package_size_bytes": 294698940,
   "files": [
     {
       "path": "/opt/claude-code/bin/claude",
-      "size_bytes": 428306920
+      "size_bytes": 294691688
     },
     {
       "path": "/usr/bin/claude",
@@ -88,15 +88,15 @@
       "url": "https://code.claude.com/docs/en/legal-and-compliance.md"
     },
     {
-      "name": "claude-2.1.337-x86_64",
-      "url": "https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude"
+      "name": "claude-2.1.339-x86_64",
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.339/linux-x64/claude"
     },
     {
-      "name": "claude-2.1.337-aarch64",
-      "url": "https://downloads.claude.ai/claude-code-releases/2.1.337/linux-arm64/claude"
+      "name": "claude-2.1.339-aarch64",
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.339/linux-arm64/claude"
     }
   ],
   "required_by": [],
-  "filename": "claude-code-2.1.337-1-x86_64.pkg.tar.zst",
-  "sha256": "7f9b19cbd308386d4dafc8c72c031a09460ce53a0e57a50d49ffc565fa7d1503"
+  "filename": "claude-code-2.1.339-1-x86_64.pkg.tar.zst",
+  "sha256": "0e1c16d881a1180ff77fe074d03b38286e601d5cda4bc2569968bf5777987a1a"
 }
