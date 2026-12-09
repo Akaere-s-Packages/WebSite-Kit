@@ -52,10 +52,10 @@
     "pkgbase": "github-copilot-cli",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "1.0.122-1",
+    "version": "1.0.123-1",
     "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.",
     "maintainer": "Dominiquini",
-    "last_updated": "2026-12-08T00:21:27Z",
+    "last_updated": "2026-12-09T07:40:51Z",
     "build_status": "published",
     "detail_url": "/packages/github-copilot-cli/"
   },
