@@ -1,5 +1,10 @@
 [
   {
+    "name": "infisical",
+    "version": "0.45.20-1",
+    "date": "2026-12-09T23:22:06Z"
+  },
+  {
     "name": "google-chrome",
     "version": "159.0.8154.58-1",
     "date": "2026-12-09T23:15:27Z"
@@ -53,11 +58,6 @@
     "name": "sparkle-bin",
     "version": "1.26.11-1",
     "date": "2026-12-04T07:02:34Z"
-  },
-  {
-    "name": "infisical",
-    "version": "0.45.15-1",
-    "date": "2026-11-26T16:46:21Z"
   },
   {
     "name": "1password",
