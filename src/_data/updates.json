@@ -1,5 +1,10 @@
 [
   {
+    "name": "google-chrome",
+    "version": "159.0.8154.58-1",
+    "date": "2026-12-09T23:15:27Z"
+  },
+  {
     "name": "github-copilot-cli",
     "version": "1.0.124-1",
     "date": "2026-12-09T23:10:44Z"
@@ -48,11 +53,6 @@
     "name": "sparkle-bin",
     "version": "1.26.11-1",
     "date": "2026-12-04T07:02:34Z"
-  },
-  {
-    "name": "google-chrome",
-    "version": "158.0.8127.107-1",
-    "date": "2026-12-02T06:36:37Z"
   },
   {
     "name": "infisical",
