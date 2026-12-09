@@ -14,9 +14,9 @@
     "BSD-3-Clause"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47068049177/job/144120125297",
-  "version": "0.84.1-1",
-  "last_updated": "2026-12-03T08:39:35Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48254160803/job/148131741889",
+  "version": "0.85.0-1",
+  "last_updated": "2026-12-09T07:44:53Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -31,7 +31,7 @@
       "description": "Private DNS"
     }
   ],
-  "package_size_bytes": 44537678,
+  "package_size_bytes": 44507438,
   "files": [
     {
       "path": "/etc/default/netbird",
@@ -39,7 +39,7 @@
     },
     {
       "path": "/usr/bin/netbird",
-      "size_bytes": 44501056
+      "size_bytes": 44470816
     },
     {
       "path": "/usr/lib/systemd/system/netbird@.service",
@@ -89,6 +89,6 @@
     }
   ],
   "required_by": [],
-  "filename": "netbird-bin-0.84.1-1-x86_64.pkg.tar.zst",
-  "sha256": "681210eb4f9c154fdc755ec416758a751d40ea7fd6e143e98a6660d46acbfc12"
+  "filename": "netbird-bin-0.85.0-1-x86_64.pkg.tar.zst",
+  "sha256": "bcc7b577444f20540c7f4587f328470802b79a1bfe577f42c59b0997a41905d6"
 }
