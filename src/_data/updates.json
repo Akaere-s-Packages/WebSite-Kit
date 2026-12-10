@@ -1,5 +1,10 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.4.11-1",
+    "date": "2026-12-10T11:05:03Z"
+  },
+  {
     "name": "infisical",
     "version": "0.45.20-1",
     "date": "2026-12-09T23:22:06Z"
@@ -28,11 +33,6 @@
     "name": "visual-studio-code-bin",
     "version": "1.149.1-1",
     "date": "2026-12-08T23:00:13Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.4.9-1",
-    "date": "2026-12-08T11:34:20Z"
   },
   {
     "name": "nexttrace-bin",
