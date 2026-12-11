@@ -14,9 +14,9 @@
     "Apache-2.0"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/47569745184/job/145829635440",
-  "version": "3.2.1-1",
-  "last_updated": "2026-12-05T21:15:20Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48882347779/job/150327046740",
+  "version": "3.2.2-1",
+  "last_updated": "2026-12-11T21:48:59Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -63,19 +63,19 @@
   "package_size_bytes": 1698009,
   "files": [
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.1.dist-info/METADATA",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/METADATA",
       "size_bytes": 2984
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.1.dist-info/RECORD",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/RECORD",
       "size_bytes": 625
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.1.dist-info/WHEEL",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/WHEEL",
       "size_bytes": 108
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.1.dist-info/licenses/LICENSE",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/licenses/LICENSE",
       "size_bytes": 11358
     },
     {
@@ -114,6 +114,6 @@
       "name": "yubico-authenticator"
     }
   ],
-  "filename": "python-zxing-cpp-3.2.1-1-x86_64.pkg.tar.zst",
-  "sha256": "d57e749247916afa6c9b6d27e7dc76ce11832088df0c51537724556cf5f19fba"
+  "filename": "python-zxing-cpp-3.2.2-1-x86_64.pkg.tar.zst",
+  "sha256": "6f5f6a8c26bbecb218378bc8c8e6a9bf1eaee6ba3aa8b639523d301b477c0644"
 }

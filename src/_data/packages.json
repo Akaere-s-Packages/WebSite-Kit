@@ -208,10 +208,10 @@
     "pkgbase": "python-zxing-cpp",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "3.2.1-1",
+    "version": "3.2.2-1",
     "description": "Python bindings for zxing-cpp",
     "maintainer": "yochananmarqos",
-    "last_updated": "2026-12-05T21:15:20Z",
+    "last_updated": "2026-12-11T21:48:59Z",
     "build_status": "published",
     "detail_url": "/packages/python-zxing-cpp/"
   },
