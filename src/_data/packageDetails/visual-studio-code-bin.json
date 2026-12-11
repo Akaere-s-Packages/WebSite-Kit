@@ -14,9 +14,9 @@
     "custom: commercial"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48181514733/job/147885538610",
-  "version": "1.149.1-1",
-  "last_updated": "2026-12-08T23:00:13Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48712613511/job/149739453443",
+  "version": "1.150.0-1",
+  "last_updated": "2026-12-11T04:25:13Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -121,7 +121,7 @@
       "description": "Agent host sandboxing"
     }
   ],
-  "package_size_bytes": 1106110150,
+  "package_size_bytes": 997091557,
   "files": [
     {
       "path": "/usr/bin/code",
@@ -153,7 +153,7 @@
     },
     {
       "path": "/usr/share/code/bin/code-tunnel",
-      "size_bytes": 16801176
+      "size_bytes": 16891288
     },
     {
       "path": "/usr/share/code/bin/copilot-shim/copilot",
@@ -433,7 +433,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/ThirdPartyNotices.txt",
-      "size_bytes": 3821651
+      "size_bytes": 9544456
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/LICENSE.txt",
@@ -441,15 +441,19 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/dist/extension.js",
-      "size_bytes": 261965
+      "size_bytes": 269446
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/docs/non-core-skills-telemetry.md",
+      "size_bytes": 5394
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/docs/project-setup-telemetry.md",
-      "size_bytes": 15047
+      "size_bytes": 16400
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/docs/typescript-update-telemetry.md",
-      "size_bytes": 6716
+      "size_bytes": 8214
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/logo.png",
@@ -457,15 +461,31 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/package.json",
-      "size_bytes": 1997
+      "size_bytes": 3493
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/readme.md",
-      "size_bytes": 4330
+      "size_bytes": 1220
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-build-references/SKILL.md",
+      "size_bytes": 17944
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-publish-types/SKILL.md",
+      "size_bytes": 25022
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-publish-types/consumer-check.md",
+      "size_bytes": 15088
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-setup/SKILL.md",
       "size_bytes": 1256
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-strict/SKILL.md",
+      "size_bytes": 8960
     },
     {
       "path": "/usr/share/code/resources/app/extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-update/4to5.md",
@@ -541,7 +561,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/configuration-editing/dist/configurationEditingMain.js",
-      "size_bytes": 29741
+      "size_bytes": 29767
     },
     {
       "path": "/usr/share/code/resources/app/extensions/configuration-editing/images/icon.png",
@@ -657,7 +677,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/assets/prompts/skills/create-canvas/SKILL.md",
-      "size_bytes": 10640
+      "size_bytes": 12890
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md",
@@ -700,10 +720,6 @@
       "size_bytes": 744087
     },
     {
-      "path": "/usr/share/code/resources/app/extensions/copilot/dist/copilotCLITodoWorker.js",
-      "size_bytes": 1680
-    },
-    {
       "path": "/usr/share/code/resources/app/extensions/copilot/dist/copilotDebugCommand.js",
       "size_bytes": 19518
     },
@@ -713,7 +729,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/dist/extension.js",
-      "size_bytes": 18880603
+      "size_bytes": 18542727
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/dist/external_ingest_utils_bg.wasm",
@@ -784,100 +800,8 @@
       "size_bytes": 128504
     },
     {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/package.json",
-      "size_bytes": 989
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/code-review.agent.yaml",
-      "size_bytes": 4371
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/explore.agent.yaml",
-      "size_bytes": 2670
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/rem-agent.agent.yaml",
-      "size_bytes": 968
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/research.agent.yaml",
-      "size_bytes": 6136
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/rubber-duck.agent.yaml",
-      "size_bytes": 4820
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/security-review.agent.yaml",
-      "size_bytes": 14237
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/cloud-session-search.yaml",
-      "size_bytes": 2009
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/github-context-memory.yaml",
-      "size_bytes": 2064
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/github-context.yaml",
-      "size_bytes": 2200
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/session-search.yaml",
-      "size_bytes": 2089
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/subconscious-agent.yaml",
-      "size_bytes": 2594
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/test-sidekick-persistent.yaml",
-      "size_bytes": 839
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/test-sidekick-restart.yaml",
-      "size_bytes": 809
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/sidekick/test-sidekick-trigger-once.yaml",
-      "size_bytes": 806
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/definitions/task.agent.yaml",
-      "size_bytes": 2074
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/index.js",
-      "size_bytes": 2614881
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/prebuilds/linux-x64/cli-native.node",
-      "size_bytes": 2748280
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/prebuilds/linux-x64/runtime.node",
-      "size_bytes": 112290984
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64/rg",
-      "size_bytes": 5728032
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/sdk/tgrep/bin/linux-x64/tgrep",
-      "size_bytes": 5876448
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/shims.txt",
-      "size_bytes": 26
-    },
-    {
-      "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@github/copilot/tgrep/bin/linux-x64/tgrep",
-      "size_bytes": 5876448
-    },
-    {
       "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@vscode/copilot-typescript-server-plugin/dist/main.js",
-      "size_bytes": 136493
+      "size_bytes": 136600
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/node_modules/@vscode/copilot-typescript-server-plugin/package.json",
@@ -885,7 +809,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/package.json",
-      "size_bytes": 190721
+      "size_bytes": 172545
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/package.nls.cs.json",
@@ -913,7 +837,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/package.nls.json",
-      "size_bytes": 69002
+      "size_bytes": 59298
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/package.nls.ko.json",
@@ -949,7 +873,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/copilot/telemetry.json",
-      "size_bytes": 274732
+      "size_bytes": 273937
     },
     {
       "path": "/usr/share/code/resources/app/extensions/cpp/language-configuration.json",
@@ -1285,7 +1209,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/git/dist/main.js",
-      "size_bytes": 781634
+      "size_bytes": 783054
     },
     {
       "path": "/usr/share/code/resources/app/extensions/git/dist/ssh-askpass-empty.sh",
@@ -1341,7 +1265,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/git/package.json",
-      "size_bytes": 93736
+      "size_bytes": 93711
     },
     {
       "path": "/usr/share/code/resources/app/extensions/git/package.nls.json",
@@ -1433,7 +1357,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/github-authentication/dist/extension.js",
-      "size_bytes": 242312
+      "size_bytes": 245764
     },
     {
       "path": "/usr/share/code/resources/app/extensions/github-authentication/images/icon.png",
@@ -1477,7 +1401,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/github/dist/extension.js",
-      "size_bytes": 193530
+      "size_bytes": 193470
     },
     {
       "path": "/usr/share/code/resources/app/extensions/github/images/icon.png",
@@ -1689,7 +1613,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/ipynb/dist/ipynbMain.node.js",
-      "size_bytes": 170582
+      "size_bytes": 170269
     },
     {
       "path": "/usr/share/code/resources/app/extensions/ipynb/dist/notebookSerializerWorker.js",
@@ -1929,7 +1853,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/log/syntaxes/log.tmLanguage.json",
-      "size_bytes": 3098
+      "size_bytes": 3114
     },
     {
       "path": "/usr/share/code/resources/app/extensions/lua/language-configuration.json",
@@ -1985,11 +1909,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/README.md",
-      "size_bytes": 475
+      "size_bytes": 1556
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/dist/extension.js",
-      "size_bytes": 2253681
+      "size_bytes": 2253853
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/dist/serverWorkerMain.js",
@@ -2244,12 +2168,12 @@
       "size_bytes": 65
     },
     {
-      "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/chunk-B6345K6F.js",
-      "size_bytes": 7558
-    },
-    {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js",
       "size_bytes": 638
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/chunk-PRDPKZX2.js",
+      "size_bytes": 7691
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/codicon-R6HEZFPR.ttf",
@@ -2257,15 +2181,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/editor.css",
-      "size_bytes": 130244
+      "size_bytes": 130297
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/editor.js",
-      "size_bytes": 1186566
+      "size_bytes": 1192357
     },
     {
-      "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/web-editors-L54WVLBL.js",
-      "size_bytes": 190548
+      "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-out/web-editors-J7ITH7L6.js",
+      "size_bytes": 190997
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-src/clipboardMedia.ts",
@@ -2289,7 +2213,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-src/editor.ts",
-      "size_bytes": 43225
+      "size_bytes": 43260
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/markdown-editor-src/editorTextVersions.ts",
@@ -2373,7 +2297,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/package.json",
-      "size_bytes": 54614
+      "size_bytes": 54666
     },
     {
       "path": "/usr/share/code/resources/app/extensions/markdown-language-features/package.nls.json",
@@ -2913,7 +2837,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/mermaid-markdown-features/webview-out/markdown-editor.js",
-      "size_bytes": 153896
+      "size_bytes": 153915
     },
     {
       "path": "/usr/share/code/resources/app/extensions/mermaid-markdown-features/webview-out/markdown-preview.js",
@@ -3049,7 +2973,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/microsoft-authentication/dist/extension.js",
-      "size_bytes": 482252
+      "size_bytes": 482314
     },
     {
       "path": "/usr/share/code/resources/app/extensions/microsoft-authentication/dist/libmsalruntime.so",
@@ -3077,7 +3001,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/microsoft-authentication/package.json",
-      "size_bytes": 3067
+      "size_bytes": 3115
     },
     {
       "path": "/usr/share/code/resources/app/extensions/microsoft-authentication/package.nls.json",
@@ -3969,7 +3893,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/notebook-renderers/renderer-out/index.js",
-      "size_bytes": 29327
+      "size_bytes": 22863
     },
     {
       "path": "/usr/share/code/resources/app/extensions/npm/README.md",
@@ -4621,11 +4545,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-defaults/themes/2026-dark.json",
-      "size_bytes": 16712
+      "size_bytes": 16692
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-defaults/themes/2026-light.json",
-      "size_bytes": 16712
+      "size_bytes": 16692
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-defaults/themes/dark_modern.json",
@@ -4673,11 +4597,983 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/README.md",
-      "size_bytes": 1537
+      "size_bytes": 6684
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/apple.svg",
+      "size_bytes": 844
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/asm.svg",
+      "size_bytes": 1194
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/bsl.svg",
+      "size_bytes": 1204
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/code-climate.svg",
+      "size_bytes": 345
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/coffee-erb.svg",
+      "size_bytes": 3531
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/coffee.svg",
+      "size_bytes": 3531
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/crystal-embedded.svg",
+      "size_bytes": 596
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/crystal.svg",
+      "size_bytes": 471
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/csv.svg",
+      "size_bytes": 1257
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/cu.svg",
+      "size_bytes": 1146
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/d.svg",
+      "size_bytes": 339
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/editorconfig.svg",
+      "size_bytes": 3854
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/ejs.svg",
+      "size_bytes": 699
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/file.svg",
+      "size_bytes": 504
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/font.svg",
+      "size_bytes": 1003
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/frame.svg",
+      "size_bytes": 400
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/github.svg",
+      "size_bytes": 1737
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/gitignore.svg",
+      "size_bytes": 318
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/happenings.svg",
+      "size_bytes": 963
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/hex.svg",
+      "size_bytes": 273
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/ignored.svg",
+      "size_bytes": 1924
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/jinja.svg",
+      "size_bytes": 5840
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/makefile.svg",
+      "size_bytes": 339
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/mustache.svg",
+      "size_bytes": 2108
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/npmignored.svg",
+      "size_bytes": 902
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/odata.svg",
+      "size_bytes": 396
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/pddl.svg",
+      "size_bytes": 2831
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/pipeline.svg",
+      "size_bytes": 884
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/plan.svg",
+      "size_bytes": 175
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/project.svg",
+      "size_bytes": 881
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/purescript.svg",
+      "size_bytes": 634
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/rust.svg",
+      "size_bytes": 8117
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/sbt.svg",
+      "size_bytes": 1278
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/search.svg",
+      "size_bytes": 556
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/settings.svg",
+      "size_bytes": 1099
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/shell.svg",
+      "size_bytes": 4031
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/slim.svg",
+      "size_bytes": 514
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/stylelint.svg",
+      "size_bytes": 1657
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/stylus.svg",
+      "size_bytes": 2462
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/svg.svg",
+      "size_bytes": 1336
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/tex.svg",
+      "size_bytes": 1689
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color-masks/wgt.svg",
+      "size_bytes": 5934
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/apple.svg",
+      "size_bytes": 846
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/argdown.svg",
+      "size_bytes": 223
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/asm.svg",
+      "size_bytes": 1196
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/audio.svg",
+      "size_bytes": 2307
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/babel.svg",
+      "size_bytes": 5620
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/bazel.svg",
+      "size_bytes": 917
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/bicep.svg",
+      "size_bytes": 1411
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/bower.svg",
+      "size_bytes": 1154
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/bsl.svg",
+      "size_bytes": 1208
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/c-sharp.svg",
+      "size_bytes": 1228
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/c.svg",
+      "size_bytes": 715
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/cake.svg",
+      "size_bytes": 1705
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/cakephp.svg",
+      "size_bytes": 1503
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/clojure.svg",
+      "size_bytes": 1702
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/code-climate.svg",
+      "size_bytes": 347
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/coffee-erb.svg",
+      "size_bytes": 3533
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/coffee.svg",
+      "size_bytes": 3533
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/coldfusion.svg",
+      "size_bytes": 2002
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/config.svg",
+      "size_bytes": 1821
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/cpp.svg",
+      "size_bytes": 1217
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/crystal-embedded.svg",
+      "size_bytes": 598
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/crystal.svg",
+      "size_bytes": 473
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/css.svg",
+      "size_bytes": 1788
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/csv.svg",
+      "size_bytes": 1695
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/cu.svg",
+      "size_bytes": 1148
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/d.svg",
+      "size_bytes": 341
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/dart.svg",
+      "size_bytes": 1287
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/db.svg",
+      "size_bytes": 481
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/docker.svg",
+      "size_bytes": 3538
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/editorconfig.svg",
+      "size_bytes": 3856
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ejs.svg",
+      "size_bytes": 703
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/elixir-script.svg",
+      "size_bytes": 3507
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/elixir.svg",
+      "size_bytes": 3344
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/elm.svg",
+      "size_bytes": 561
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/eslint.svg",
+      "size_bytes": 944
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ethereum.svg",
+      "size_bytes": 975
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/favicon.svg",
+      "size_bytes": 457
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/file.svg",
+      "size_bytes": 506
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/firebase.svg",
+      "size_bytes": 1235
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/firefox.svg",
+      "size_bytes": 3660
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/folder-open.svg",
+      "size_bytes": 920
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/folder.svg",
+      "size_bytes": 646
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/font.svg",
+      "size_bytes": 1005
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/frame.svg",
+      "size_bytes": 402
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/fsharp.svg",
+      "size_bytes": 257
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/git-folder.svg",
+      "size_bytes": 1645
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/git.svg",
+      "size_bytes": 2193
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/github.svg",
+      "size_bytes": 1739
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/gitignore.svg",
+      "size_bytes": 2888
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/gitlab.svg",
+      "size_bytes": 1157
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/go2.svg",
+      "size_bytes": 2690
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/go_3.svg",
+      "size_bytes": 7288
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/godot.svg",
+      "size_bytes": 2205
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/gradle.svg",
+      "size_bytes": 1944
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/grails.svg",
+      "size_bytes": 2636
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/graphql.svg",
+      "size_bytes": 3058
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/grunt.svg",
+      "size_bytes": 6441
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/gulp.svg",
+      "size_bytes": 12870
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/hacklang.svg",
+      "size_bytes": 254
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/haml.svg",
+      "size_bytes": 3179
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/happenings.svg",
+      "size_bytes": 975
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/haskell.svg",
+      "size_bytes": 483
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/haxe.svg",
+      "size_bytes": 1532
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/heroku.svg",
+      "size_bytes": 645
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/hex.svg",
+      "size_bytes": 275
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/html.svg",
+      "size_bytes": 885
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/htmlerb.svg",
+      "size_bytes": 885
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ignored.svg",
+      "size_bytes": 1926
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/illustrator.svg",
+      "size_bytes": 2089
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/image.svg",
+      "size_bytes": 698
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/info.svg",
+      "size_bytes": 742
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ionic.svg",
+      "size_bytes": 628
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/jade.svg",
+      "size_bytes": 688
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/java.svg",
+      "size_bytes": 2204
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/javascript.svg",
+      "size_bytes": 2419
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/jenkins.svg",
+      "size_bytes": 8997
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/jinja.svg",
+      "size_bytes": 5842
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/jserb.svg",
+      "size_bytes": 1666
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/json.svg",
+      "size_bytes": 1508
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/julia.svg",
+      "size_bytes": 1581
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/karma.svg",
+      "size_bytes": 269
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/kotlin.svg",
+      "size_bytes": 157
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/less.svg",
+      "size_bytes": 1508
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/license.svg",
+      "size_bytes": 915
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/liquid.svg",
+      "size_bytes": 5403
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/livescript.svg",
+      "size_bytes": 957
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/lock.svg",
+      "size_bytes": 443
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/lua.svg",
+      "size_bytes": 1545
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/makefile.svg",
+      "size_bytes": 341
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/markdown.svg",
+      "size_bytes": 160
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/maven.svg",
+      "size_bytes": 2029
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/mdo.svg",
+      "size_bytes": 800
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/mustache.svg",
+      "size_bytes": 2110
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/nlm.svg",
+      "size_bytes": 1620
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/notebook.svg",
+      "size_bytes": 674
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/npm.svg",
+      "size_bytes": 496
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/npmignored.svg",
+      "size_bytes": 1577
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/nunjucks.svg",
+      "size_bytes": 689
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ocaml.svg",
+      "size_bytes": 3426
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/odata.svg",
+      "size_bytes": 398
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/pddl.svg",
+      "size_bytes": 2833
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/pdf.svg",
+      "size_bytes": 1280
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/perl.svg",
+      "size_bytes": 2331
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/photoshop.svg",
+      "size_bytes": 3510
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/php.svg",
+      "size_bytes": 1769
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/pipeline.svg",
+      "size_bytes": 886
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/plan.svg",
+      "size_bytes": 177
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/platformio.svg",
+      "size_bytes": 3624
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/powershell.svg",
+      "size_bytes": 1124
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/prisma.svg",
+      "size_bytes": 1022
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/project.svg",
+      "size_bytes": 883
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/prolog.svg",
+      "size_bytes": 7019
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/pug.svg",
+      "size_bytes": 5361
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/puppet.svg",
+      "size_bytes": 1075
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/purescript.svg",
+      "size_bytes": 636
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/python.svg",
+      "size_bytes": 951
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/r.svg",
+      "size_bytes": 1868
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/rails.svg",
+      "size_bytes": 2175
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/react.svg",
+      "size_bytes": 4663
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/reasonml.svg",
+      "size_bytes": 320
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/rescript.svg",
+      "size_bytes": 611
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/rollup.svg",
+      "size_bytes": 2150
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/ruby.svg",
+      "size_bytes": 1377
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/rust.svg",
+      "size_bytes": 8119
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/salesforce.svg",
+      "size_bytes": 808
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/sass.svg",
+      "size_bytes": 1851
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/sbt.svg",
+      "size_bytes": 1280
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/scala.svg",
+      "size_bytes": 1083
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/search.svg",
+      "size_bytes": 558
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/settings.svg",
+      "size_bytes": 1101
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/shell.svg",
+      "size_bytes": 4033
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/slim.svg",
+      "size_bytes": 516
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/smarty.svg",
+      "size_bytes": 532
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/spring.svg",
+      "size_bytes": 1062
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/stylelint.svg",
+      "size_bytes": 1659
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/stylus.svg",
+      "size_bytes": 2464
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/sublime.svg",
+      "size_bytes": 738
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/svelte.svg",
+      "size_bytes": 3383
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/svg.svg",
+      "size_bytes": 1710
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/swift.svg",
+      "size_bytes": 3669
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/terraform.svg",
+      "size_bytes": 321
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/tex.svg",
+      "size_bytes": 1691
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/time_cop.svg",
+      "size_bytes": 494
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/todo.svg",
+      "size_bytes": 717
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/tsconfig.svg",
+      "size_bytes": 1971
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/twig.svg",
+      "size_bytes": 9141
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/typescript.svg",
+      "size_bytes": 1439
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/vala.svg",
+      "size_bytes": 3725
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/video.svg",
+      "size_bytes": 420
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/vue.svg",
+      "size_bytes": 237
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/wasm.svg",
+      "size_bytes": 429
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/wat.svg",
+      "size_bytes": 441
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/webpack.svg",
+      "size_bytes": 616
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/wgt.svg",
+      "size_bytes": 5936
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/windows.svg",
+      "size_bytes": 176
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/word.svg",
+      "size_bytes": 668
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/xls.svg",
+      "size_bytes": 990
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/xml.svg",
+      "size_bytes": 700
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/yarn.svg",
+      "size_bytes": 3409
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/yml.svg",
+      "size_bytes": 1642
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/zig.svg",
+      "size_bytes": 423
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images-color/zip.svg",
+      "size_bytes": 872
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/apple.svg",
+      "size_bytes": 851
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/argdown.svg",
+      "size_bytes": 228
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/asm.svg",
+      "size_bytes": 1201
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/audio.svg",
+      "size_bytes": 2312
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/babel.svg",
+      "size_bytes": 5630
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/bazel.svg",
+      "size_bytes": 952
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/bicep.svg",
+      "size_bytes": 1416
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/bower.svg",
+      "size_bytes": 1164
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/bsl.svg",
+      "size_bytes": 1218
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/c-sharp.svg",
+      "size_bytes": 1233
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/c.svg",
+      "size_bytes": 720
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/cake.svg",
+      "size_bytes": 1715
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/cakephp.svg",
+      "size_bytes": 1508
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/clojure.svg",
+      "size_bytes": 1727
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/code-climate.svg",
+      "size_bytes": 352
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/coffee-erb.svg",
+      "size_bytes": 3538
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/coffee.svg",
+      "size_bytes": 3538
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/coldfusion.svg",
+      "size_bytes": 2012
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/config.svg",
+      "size_bytes": 1826
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/cpp.svg",
+      "size_bytes": 1232
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/crystal-embedded.svg",
+      "size_bytes": 603
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/crystal.svg",
+      "size_bytes": 478
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/css.svg",
+      "size_bytes": 2019
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/csv.svg",
+      "size_bytes": 1705
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/cu.svg",
+      "size_bytes": 1153
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/d.svg",
+      "size_bytes": 346
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/dart.svg",
+      "size_bytes": 1312
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/db.svg",
+      "size_bytes": 486
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/docker.svg",
+      "size_bytes": 3543
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/editorconfig.svg",
+      "size_bytes": 3861
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/ejs.svg",
+      "size_bytes": 713
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/elixir-script.svg",
+      "size_bytes": 3532
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/elixir.svg",
+      "size_bytes": 3369
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/elm.svg",
+      "size_bytes": 596
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/eslint.svg",
+      "size_bytes": 954
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/ethereum.svg",
+      "size_bytes": 1005
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/favicon.svg",
+      "size_bytes": 462
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/file.svg",
       "size_bytes": 511
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/firebase.svg",
+      "size_bytes": 1255
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/firefox.svg",
+      "size_bytes": 3695
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/folder-open.svg",
@@ -4688,12 +5584,20 @@
       "size_bytes": 651
     },
     {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/font.svg",
+      "size_bytes": 1010
+    },
+    {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/frame.svg",
       "size_bytes": 407
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/fsharp.svg",
       "size_bytes": 262
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/git-folder.svg",
+      "size_bytes": 1650
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/git.svg",
@@ -4705,7 +5609,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/gitignore.svg",
-      "size_bytes": 2198
+      "size_bytes": 2898
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/gitlab.svg",
@@ -4809,7 +5713,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/javascript.svg",
-      "size_bytes": 1671
+      "size_bytes": 2667
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/jenkins.svg",
@@ -4856,12 +5760,16 @@
       "size_bytes": 962
     },
     {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/lock.svg",
+      "size_bytes": 448
+    },
+    {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/lua.svg",
       "size_bytes": 1550
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/makefile.svg",
-      "size_bytes": 318
+      "size_bytes": 346
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/markdown.svg",
@@ -4985,7 +5893,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/reasonml.svg",
-      "size_bytes": 488
+      "size_bytes": 522
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/rescript.svg",
@@ -5109,7 +6017,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/wasm.svg",
-      "size_bytes": 554
+      "size_bytes": 627
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/wat.svg",
@@ -5125,7 +6033,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/windows.svg",
-      "size_bytes": 370
+      "size_bytes": 181
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/word.svg",
@@ -5144,16 +6052,32 @@
       "size_bytes": 3414
     },
     {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/yml.svg",
+      "size_bytes": 1652
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/zig.svg",
+      "size_bytes": 438
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/images/zip.svg",
+      "size_bytes": 877
+    },
+    {
+      "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/vscode-modern-color-icons-icon-theme.json",
+      "size_bytes": 20221
+    },
+    {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/fileicons/vscode-modern-icons-icon-theme.json",
-      "size_bytes": 12394
+      "size_bytes": 17213
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/package.json",
-      "size_bytes": 425
+      "size_bytes": 551
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-modern-icons/package.nls.json",
-      "size_bytes": 143
+      "size_bytes": 210
     },
     {
       "path": "/usr/share/code/resources/app/extensions/theme-monokai-dimmed/package.json",
@@ -5321,7 +6245,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js",
-      "size_bytes": 484286
+      "size_bytes": 485871
     },
     {
       "path": "/usr/share/code/resources/app/extensions/typescript-language-features/media/icon.png",
@@ -5585,7 +6509,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/1613af98",
-      "size_bytes": 349452
+      "size_bytes": 387132
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/16838007",
@@ -5741,7 +6665,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/3138f126",
-      "size_bytes": 3796
+      "size_bytes": 3476
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/31859a09",
@@ -5817,7 +6741,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/3bb9b010",
-      "size_bytes": 8812
+      "size_bytes": 10244
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/3d9d8468",
@@ -5957,7 +6881,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/518018f7",
-      "size_bytes": 4868
+      "size_bytes": 5260
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/52772d99",
@@ -6101,11 +7025,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/6f3370c6",
-      "size_bytes": 660
+      "size_bytes": 692
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/6f9ef1bf",
-      "size_bytes": 8348
+      "size_bytes": 10748
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/705de573",
@@ -6189,7 +7113,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/88759b95",
-      "size_bytes": 42356
+      "size_bytes": 42508
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/892f934f",
@@ -6281,7 +7205,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/9815558b",
-      "size_bytes": 113132
+      "size_bytes": 116028
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/98715e55",
@@ -6449,7 +7373,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/bfcd8e5c",
-      "size_bytes": 14884316
+      "size_bytes": 15274164
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/c01d3a61",
@@ -6501,7 +7425,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/cfb5c360",
-      "size_bytes": 9172
+      "size_bytes": 9204
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/d0464e24",
@@ -6541,7 +7465,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/d86d9fc4",
-      "size_bytes": 187284
+      "size_bytes": 192708
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/d8d49637",
@@ -6590,10 +7514,6 @@
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/e5ed5673",
       "size_bytes": 9284
-    },
-    {
-      "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/e600b60d",
-      "size_bytes": 6772
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/e82db640",
@@ -6697,7 +7617,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/fa7b2420",
-      "size_bytes": 2004
+      "size_bytes": 2988
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.3-x64-c7cbf323/fa9819ae",
@@ -6797,7 +7717,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/14555739",
-      "size_bytes": 2131524
+      "size_bytes": 2135708
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/17d91df5",
@@ -6901,7 +7821,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/3c58e054",
-      "size_bytes": 67628
+      "size_bytes": 67660
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/3d9d8468",
@@ -6970,10 +7890,6 @@
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/511507e0",
       "size_bytes": 7308
-    },
-    {
-      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/52cb49f9",
-      "size_bytes": 65260
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/544de2b1",
@@ -7061,7 +7977,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/7067386e",
-      "size_bytes": 6512308
+      "size_bytes": 6524996
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/7280e6d5",
@@ -7076,8 +7992,12 @@
       "size_bytes": 5228
     },
     {
+      "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/73712449",
+      "size_bytes": 65260
+    },
+    {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/7548f99a",
-      "size_bytes": 1381564
+      "size_bytes": 1381676
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/75743a7c",
@@ -7241,7 +8161,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/bd3b61cc",
-      "size_bytes": 896356
+      "size_bytes": 920932
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/bd4933af",
@@ -7329,7 +8249,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/e15e7f7f",
-      "size_bytes": 682972
+      "size_bytes": 682668
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/e24922cc",
@@ -7369,7 +8289,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/f09ae13c",
-      "size_bytes": 826948
+      "size_bytes": 841284
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.3-x64-c7cbf323/f13a7fb2",
@@ -7601,7 +8521,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/8305e915",
-      "size_bytes": 4060
+      "size_bytes": 4620
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/84b432dd",
@@ -7609,7 +8529,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/8a5063cf",
-      "size_bytes": 3935108
+      "size_bytes": 3928012
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/main/v24.22.3-x64-c7cbf323/8ab1507e",
@@ -7793,7 +8713,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/pty-host/v24.22.3-x64-c7cbf323/8c5adf4e",
-      "size_bytes": 1013316
+      "size_bytes": 1014388
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/pty-host/v24.22.3-x64-c7cbf323/8c6ae466",
@@ -7849,7 +8769,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/shared-process/v24.22.3-x64-c7cbf323/949d6957",
-      "size_bytes": 4324988
+      "size_bytes": 4370556
     },
     {
       "path": "/usr/share/code/resources/app/node-compile-cache/shared-process/v24.22.3-x64-c7cbf323/a98f6736",
@@ -7877,7 +8797,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar",
-      "size_bytes": 59820488
+      "size_bytes": 61061943
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@devcontainers/cli/LICENSE.txt",
@@ -7893,15 +8813,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@devcontainers/cli/dist/spec-node/devContainersSpecCLI.js",
-      "size_bytes": 1720499
+      "size_bytes": 1747495
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@devcontainers/cli/package.json",
-      "size_bytes": 2318
+      "size_bytes": 2343
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@devcontainers/cli/scripts/updateUID.Dockerfile",
-      "size_bytes": 1463
+      "size_bytes": 1475
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/animations/banner.json.gz",
@@ -7909,7 +8829,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/canvas.d.ts",
-      "size_bytes": 6288
+      "size_bytes": 9907
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/cliVersion.d.ts",
@@ -7917,27 +8837,23 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/client.d.ts",
-      "size_bytes": 24474
+      "size_bytes": 26160
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/copilotRequestHandler.d.ts",
-      "size_bytes": 3815
-    },
-    {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/decisions.d.ts",
-      "size_bytes": 3060
+      "size_bytes": 4315
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/agent-author.md",
-      "size_bytes": 15118
+      "size_bytes": 16009
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/examples.md",
-      "size_bytes": 24976
+      "size_bytes": 26256
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/extensions.md",
-      "size_bytes": 11634
+      "size_bytes": 13494
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/workflows.md",
@@ -7949,11 +8865,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/extension.d.ts",
-      "size_bytes": 4331
+      "size_bytes": 4525
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/extension.js",
-      "size_bytes": 1056750
+      "size_bytes": 1129088
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/ffiRuntimeHost.d.ts",
@@ -7969,23 +8885,23 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/generated/rpc.d.ts",
-      "size_bytes": 1996365
+      "size_bytes": 2125122
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/generated/session-events.d.ts",
-      "size_bytes": 645162
+      "size_bytes": 656200
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/host.d.ts",
-      "size_bytes": 7331
+      "size_bytes": 7528
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/index.d.ts",
-      "size_bytes": 14100
+      "size_bytes": 16128
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/index.js",
-      "size_bytes": 1061544
+      "size_bytes": 1133051
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/installationConfirmation.d.ts",
@@ -7993,7 +8909,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/jsonValue.d.ts",
-      "size_bytes": 607
+      "size_bytes": 783
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/jsonrpcTypes.d.ts",
@@ -8029,7 +8945,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/session.d.ts",
-      "size_bytes": 22640
+      "size_bytes": 22681
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/sessionFsProvider.d.ts",
@@ -8053,7 +8969,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/types.d.ts",
-      "size_bytes": 165461
+      "size_bytes": 170950
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/copilot-sdk/workflow.d.ts",
@@ -8120,16 +9036,8 @@
       "size_bytes": 828
     },
     {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/definitions/task.agent.yaml",
-      "size_bytes": 2131
-    },
-    {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/package.json",
-      "size_bytes": 439
-    },
-    {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/chunk-7NQ54O6N.mjs",
-      "size_bytes": 81496
+      "size_bytes": 470
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/chunk-HT3H7ECD.mjs",
@@ -8140,11 +9048,15 @@
       "size_bytes": 997
     },
     {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/run-XGMNOWGP.mjs",
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/chunk-SN5CGYQQ.mjs",
+      "size_bytes": 81474
+    },
+    {
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/run-2PFX6BY5.mjs",
       "size_bytes": 375669
     },
     {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/sessionHost-2KCAURBX.mjs",
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/autoimprove/extensions/autoimprove/chunks/sessionHost-3MGTA5DN.mjs",
       "size_bytes": 62770
     },
     {
@@ -8201,7 +9113,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/README.md",
-      "size_bytes": 3473
+      "size_bytes": 3465
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/channel.json",
@@ -8209,15 +9121,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/dist/browser-mcp.cjs",
-      "size_bytes": 1144343
+      "size_bytes": 1134157
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/dist/browser-run-worker.cjs",
-      "size_bytes": 1047594
+      "size_bytes": 1036693
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/dist/native-host.cjs",
-      "size_bytes": 367683
+      "size_bytes": 362303
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/hooks/hooks.json",
@@ -8225,15 +9137,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/activate.mjs",
-      "size_bytes": 2123
+      "size_bytes": 2016
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/browserPrerequisites.d.mts",
-      "size_bytes": 1700
+      "size_bytes": 1677
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/browserSessionHook.mjs",
-      "size_bytes": 145434
+      "size_bytes": 145410
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/deactivate.mjs",
@@ -8241,11 +9153,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/doctor.mjs",
-      "size_bytes": 438340
+      "size_bytes": 414929
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/scripts/nativeMessagingRegistration.mjs",
-      "size_bytes": 425828
+      "size_bytes": 401671
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/skills/activate/SKILL.md",
@@ -8253,11 +9165,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/skills/browser-use/BROWSER-RUN.md",
-      "size_bytes": 29350
+      "size_bytes": 31229
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/skills/browser-use/SKILL.md",
-      "size_bytes": 8230
+      "size_bytes": 8763
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/plugins/browser-use/skills/deactivate/SKILL.md",
@@ -8272,16 +9184,20 @@
       "size_bytes": 1995
     },
     {
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-launcher",
+      "size_bytes": 1988248
+    },
+    {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime",
-      "size_bytes": 531448
+      "size_bytes": 531256
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/runtime.node",
-      "size_bytes": 176881480
+      "size_bytes": 190336552
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/preloads/extension_bootstrap.mjs",
-      "size_bytes": 5831
+      "size_bytes": 7044
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/preloads/extension_sdk_resolver.mjs",
@@ -8289,7 +9205,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/restart-supervisor.js",
-      "size_bytes": 58637
+      "size_bytes": 59881
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/ripgrep/bin/linux-x64/rg",
@@ -8297,23 +9213,27 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/schemas/api.schema.json",
-      "size_bytes": 3898222
+      "size_bytes": 4326353
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/schemas/extension-manifest.schema.json",
-      "size_bytes": 8971
+      "size_bytes": 10295
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/schemas/lifecycle-diagnostics.schema.json",
       "size_bytes": 16280
     },
     {
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/schemas/runtime-contracts.schema.json",
+      "size_bytes": 192612
+    },
+    {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/schemas/session-events.schema.json",
-      "size_bytes": 1294839
+      "size_bytes": 1319255
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/tgrep/bin/linux-x64/tgrep",
-      "size_bytes": 17562576
+      "size_bytes": 17914760
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@parcel/watcher/build/Release/watcher.node",
@@ -8324,12 +9244,12 @@
       "size_bytes": 6216
     },
     {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/diff/dist/diff_wasm_bg-DOQYEGe4.wasm",
-      "size_bytes": 131825
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/diff/dist/diff_wasm_bg-uwOYWmIf.wasm",
+      "size_bytes": 103871
     },
     {
-      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/editor-view/dist/editor_view_wasm_bg-Df463CoF.wasm",
-      "size_bytes": 2597058
+      "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/editor-view/dist/editor_view_wasm_bg-8HSKBEL4.wasm",
+      "size_bytes": 2605591
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/native-watchdog/build/Release/watchdog.node",
@@ -8401,11 +9321,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/native-keymap/build/Release/keymapping.node",
-      "size_bytes": 767904
+      "size_bytes": 773208
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/node-pty/build/Release/pty.node",
-      "size_bytes": 723568
+      "size_bytes": 724168
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/node-pty/lib/shared/conout.js",
@@ -8425,7 +9345,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/vscode-textmate/release/wasm/vscode-textmate.wasm",
-      "size_bytes": 761160
+      "size_bytes": 770354
     },
     {
       "path": "/usr/share/code/resources/app/node_modules.asar.unpacked/vsda/build/Release/vsda.node",
@@ -11105,15 +12025,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/bootstrap-fork.js",
-      "size_bytes": 124999
+      "size_bytes": 125113
     },
     {
       "path": "/usr/share/code/resources/app/out/cli.js",
-      "size_bytes": 276654
+      "size_bytes": 279638
     },
     {
       "path": "/usr/share/code/resources/app/out/date",
-      "size_bytes": 20
+      "size_bytes": 25
     },
     {
       "path": "/usr/share/code/resources/app/out/main.js",
@@ -11121,7 +12041,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/mainImpl.js",
-      "size_bytes": 1476886
+      "size_bytes": 1474051
     },
     {
       "path": "/usr/share/code/resources/app/out/media/apple-dark.svg",
@@ -11137,7 +12057,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/media/codicon.ttf",
-      "size_bytes": 157232
+      "size_bytes": 158364
     },
     {
       "path": "/usr/share/code/resources/app/out/media/github.svg",
@@ -11184,6 +12104,18 @@
       "size_bytes": 179
     },
     {
+      "path": "/usr/share/code/resources/app/out/media/model-provider-claude.svg",
+      "size_bytes": 1271
+    },
+    {
+      "path": "/usr/share/code/resources/app/out/media/model-provider-gemini.svg",
+      "size_bytes": 1226
+    },
+    {
+      "path": "/usr/share/code/resources/app/out/media/model-provider-microsoft.svg",
+      "size_bytes": 265
+    },
+    {
       "path": "/usr/share/code/resources/app/out/media/opacity-background.png",
       "size_bytes": 173
     },
@@ -11205,19 +12137,19 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/nls.keys.json",
-      "size_bytes": 1189283
+      "size_bytes": 1216441
     },
     {
       "path": "/usr/share/code/resources/app/out/nls.messages.js",
-      "size_bytes": 1848823
+      "size_bytes": 1891113
     },
     {
       "path": "/usr/share/code/resources/app/out/nls.messages.json",
-      "size_bytes": 1847441
+      "size_bytes": 1889731
     },
     {
       "path": "/usr/share/code/resources/app/out/nls.metadata.json",
-      "size_bytes": 3611745
+      "size_bytes": 3692835
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/base/node/cpuUsage.sh",
@@ -11249,11 +12181,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js",
-      "size_bytes": 1641380
+      "size_bytes": 1660564
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/code/node/cliProcessMain.js",
-      "size_bytes": 798198
+      "size_bytes": 801572
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/editor/common/languages/highlights/css.scm",
@@ -11277,7 +12209,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/editor/common/services/editorWebWorkerMain.js",
-      "size_bytes": 334470
+      "size_bytes": 338504
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/accessibilitySignal/browser/media/break.mp3",
@@ -11413,7 +12345,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js",
-      "size_bytes": 6013950
+      "size_bytes": 6173109
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/agentHost/node/copilot/extensionHost/agentHostExtensionApi.js",
@@ -11425,19 +12357,19 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/agentHost/node/diffWorkerMain.js",
-      "size_bytes": 152062
+      "size_bytes": 152466
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/browserView/electron-browser/preload-browserView.js",
-      "size_bytes": 48916
+      "size_bytes": 49101
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/files/node/watcher/watcherMain.js",
-      "size_bytes": 213162
+      "size_bytes": 215925
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/localTranscription/node/localTranscriptionMain.js",
-      "size_bytes": 175272
+      "size_bytes": 177174
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/profiling/electron-browser/profileAnalysisWorkerMain.js",
@@ -11445,7 +12377,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/platform/terminal/node/ptyHostMain.js",
-      "size_bytes": 405923
+      "size_bytes": 406555
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/contrib/chat/browser/media/letterpress-sessions-dark.svg",
@@ -11481,11 +12413,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/sessions.desktop.main.css",
-      "size_bytes": 2524380
+      "size_bytes": 2590049
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/sessions.desktop.main.js",
-      "size_bytes": 26377748
+      "size_bytes": 26932050
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/skills/act-on-feedback/SKILL.md",
@@ -11529,11 +12461,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/skills/html-preview/SKILL.md",
-      "size_bytes": 5959
+      "size_bytes": 6080
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/skills/merge/SKILL.md",
       "size_bytes": 2291
+    },
+    {
+      "path": "/usr/share/code/resources/app/out/vs/sessions/skills/present-work/SKILL.md",
+      "size_bytes": 8186
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/sessions/skills/sync-upstream/SKILL.md",
@@ -11557,11 +12493,11 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js",
-      "size_bytes": 2425933
+      "size_bytes": 2431435
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/api/worker/extensionHostWorkerMain.js",
-      "size_bytes": 2127526
+      "size_bytes": 2132699
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/browser/media/code-icon.svg",
@@ -12085,7 +13021,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/debug/node/telemetryApp.js",
-      "size_bytes": 235896
+      "size_bytes": 236135
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/extensions/browser/media/language-icon.svg",
@@ -12145,7 +13081,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh",
-      "size_bytes": 14624
+      "size_bytes": 14642
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-env.zsh",
@@ -12161,15 +13097,15 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-rc.zsh",
-      "size_bytes": 10455
+      "size_bytes": 10473
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration.fish",
-      "size_bytes": 7886
+      "size_bytes": 7898
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration.ps1",
-      "size_bytes": 11122
+      "size_bytes": 11336
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/webview/browser/pre/fake.html",
@@ -12181,7 +13117,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/webview/browser/pre/service-worker.js",
-      "size_bytes": 10672
+      "size_bytes": 12073
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/contrib/welcomeGettingStarted/common/media/ai-powered-suggestions.svg",
@@ -12325,7 +13261,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/services/search/worker/localFileSearchMain.js",
-      "size_bytes": 153951
+      "size_bytes": 157145
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/services/textMate/browser/backgroundTokenization/worker/textMateTokenizationWorker.workerMain.js",
@@ -12333,27 +13269,27 @@
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.css",
-      "size_bytes": 2360990
+      "size_bytes": 2397044
     },
     {
       "path": "/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js",
-      "size_bytes": 26044088
+      "size_bytes": 26623443
     },
     {
       "path": "/usr/share/code/resources/app/out/vscode-dts/vscode.d.ts",
-      "size_bytes": 753676
+      "size_bytes": 754225
     },
     {
       "path": "/usr/share/code/resources/app/package.json",
-      "size_bytes": 13983
+      "size_bytes": 14103
     },
     {
       "path": "/usr/share/code/resources/app/policies/policy.json",
-      "size_bytes": 2345
+      "size_bytes": 2386
     },
     {
       "path": "/usr/share/code/resources/app/product.json",
-      "size_bytes": 69962
+      "size_bytes": 70961
     },
     {
       "path": "/usr/share/code/resources/app/resources/linux/code.png",
@@ -12361,7 +13297,7 @@
     },
     {
       "path": "/usr/share/code/resources/app/telemetry-core.json",
-      "size_bytes": 1424475
+      "size_bytes": 1467333
     },
     {
       "path": "/usr/share/code/resources/app/telemetry-extensions.json",
@@ -12422,6 +13358,6 @@
     }
   ],
   "required_by": [],
-  "filename": "visual-studio-code-bin-1.149.1-1-x86_64.pkg.tar.zst",
-  "sha256": "7d07a696e58560ab2a452ba18995f296d4f2bbf9dc568916fa7f7dfa674fb24c"
+  "filename": "visual-studio-code-bin-1.150.0-1-x86_64.pkg.tar.zst",
+  "sha256": "4e2da90ca070bc129864f72c5b8cff00dd39c9ef1ad9517b037d3eefe1f936d9"
 }

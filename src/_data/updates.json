@@ -1,5 +1,10 @@
 [
   {
+    "name": "visual-studio-code-bin",
+    "version": "1.150.0-1",
+    "date": "2026-12-11T04:25:13Z"
+  },
+  {
     "name": "pi",
     "version": "1.9.0-1",
     "date": "2026-12-11T04:20:29Z"
@@ -33,11 +38,6 @@
     "name": "netbird-bin",
     "version": "0.85.0-1",
     "date": "2026-12-09T07:44:53Z"
-  },
-  {
-    "name": "visual-studio-code-bin",
-    "version": "1.149.1-1",
-    "date": "2026-12-08T23:00:13Z"
   },
   {
     "name": "nexttrace-bin",
