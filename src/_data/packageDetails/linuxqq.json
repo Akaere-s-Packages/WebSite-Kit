@@ -66,16 +66,16 @@
       "name": "linuxqq.sh"
     },
     {
-      "name": "linuxqq_3.2.36-55123_amd64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_amd64.deb"
+      "name": "linuxqq_3.2.36-55539_amd64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb"
     },
     {
-      "name": "linuxqq_3.2.36-55123_arm64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_arm64.deb"
+      "name": "linuxqq_3.2.36-55539_arm64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_arm64.deb"
     },
     {
-      "name": "linuxqq_3.2.36-55123_loongarch64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_loongarch64.deb"
+      "name": "linuxqq_3.2.36-55539_loongarch64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_loongarch64.deb"
     }
   ],
   "files": [

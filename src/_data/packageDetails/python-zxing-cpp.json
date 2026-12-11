@@ -105,8 +105,8 @@
   ],
   "sources": [
     {
-      "name": "zxing-cpp-3.2.1.tar.gz",
-      "url": "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.1/zxing-cpp-3.2.1.tar.gz"
+      "name": "zxing-cpp-3.2.2.tar.gz",
+      "url": "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.2/zxing-cpp-3.2.2.tar.gz"
     }
   ],
   "required_by": [

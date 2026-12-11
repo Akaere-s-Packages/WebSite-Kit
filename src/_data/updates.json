@@ -1,5 +1,10 @@
 [
   {
+    "name": "pi",
+    "version": "1.9.0-1",
+    "date": "2026-12-11T04:20:29Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.4.11-1",
     "date": "2026-12-10T11:05:03Z"
@@ -48,11 +53,6 @@
     "name": "python-zxing-cpp",
     "version": "3.2.1-1",
     "date": "2026-12-05T21:15:20Z"
-  },
-  {
-    "name": "pi",
-    "version": "1.8.0-1",
-    "date": "2026-12-04T23:06:37Z"
   },
   {
     "name": "sparkle-bin",
