@@ -87,8 +87,8 @@
   ],
   "sources": [
     {
-      "name": "infisical-0.45.20.tar.gz",
-      "url": "https://github.com/Infisical/cli/archive/refs/tags/v0.45.20.tar.gz"
+      "name": "infisical-0.45.21.tar.gz",
+      "url": "https://github.com/Infisical/cli/archive/refs/tags/v0.45.21.tar.gz"
     }
   ],
   "required_by": [],

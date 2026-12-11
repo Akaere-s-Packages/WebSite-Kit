@@ -13,10 +13,10 @@
   "licenses": [
     "LicenseRef-QQ"
   ],
-  "build_status": "build_failed",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/46478223411/job/142058219629",
-  "version": "5:3.2.35_54395-1",
-  "last_updated": "2026-11-01T05:39:05Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48881342894/job/150323543235",
+  "version": "5:3.2.36_55539-1",
+  "last_updated": "2026-12-11T21:43:50Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/application.asar",
-      "size_bytes": 31189436
+      "size_bytes": 31163228
     },
     {
       "path": "/opt/QQ/resources/app/application.json",
@@ -317,7 +317,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/avsdk/broadcast-core.so",
-      "size_bytes": 480360
+      "size_bytes": 683888
     },
     {
       "path": "/opt/QQ/resources/app/avsdk/bugly/libbugly.so",
@@ -341,7 +341,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/avsdk/libAVSDKPlugin.so",
-      "size_bytes": 33930656
+      "size_bytes": 34053576
     },
     {
       "path": "/opt/QQ/resources/app/avsdk/libcrypto.so.1.1",
@@ -421,7 +421,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/major.node",
-      "size_bytes": 111947856
+      "size_bytes": 116789888
     },
     {
       "path": "/opt/QQ/resources/app/package.json",
@@ -434,6 +434,10 @@
     {
       "path": "/opt/QQ/resources/app/resource/512x512.png",
       "size_bytes": 15756
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/av-speaker-test.wav",
+      "size_bytes": 103330
     },
     {
       "path": "/opt/QQ/resources/app/resource/chuo-lottie/chuayixia_bubble_2001/effect/normal.png",
@@ -1473,7 +1477,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/add_chat_24.svg",
-      "size_bytes": 785
+      "size_bytes": 780
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/add_circle.svg",
@@ -1484,8 +1488,12 @@
       "size_bytes": 277
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/add_doc_24.svg",
+      "size_bytes": 719
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/add_farm_24.svg",
-      "size_bytes": 1111
+      "size_bytes": 1119
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/add_friend_16.svg",
@@ -1508,6 +1516,10 @@
       "size_bytes": 770
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/add_upload_24.svg",
+      "size_bytes": 1078
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/add_web_24.svg",
       "size_bytes": 711
     },
@@ -1521,11 +1533,19 @@
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/agent_16.svg",
-      "size_bytes": 1030
+      "size_bytes": 1489
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/agent_24.svg",
-      "size_bytes": 1029
+      "size_bytes": 1489
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/agent_group_16.svg",
+      "size_bytes": 1881
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/agent_group_24.svg",
+      "size_bytes": 1880
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/ai_ask_16.svg",
@@ -1542,6 +1562,14 @@
     {
       "path": "/opt/QQ/resources/app/resource/icons/ai_ask_color_24.svg",
       "size_bytes": 2415
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/ai_fill_16.svg",
+      "size_bytes": 2860
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/ai_fill_24.svg",
+      "size_bytes": 2803
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/ai_label_16.svg",
@@ -2672,12 +2700,24 @@
       "size_bytes": 1546
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/dice_24.svg",
+      "size_bytes": 406
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/dislike_filled_24.svg",
       "size_bytes": 702
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/dislike_outline_24.svg",
       "size_bytes": 1072
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/doc_16.svg",
+      "size_bytes": 6495
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/doc_24.svg",
+      "size_bytes": 6397
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/document_to_computer_24.svg",
@@ -2877,7 +2917,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/filelook_folder_16.svg",
-      "size_bytes": 1403
+      "size_bytes": 1532
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/filelook_html_16.svg",
@@ -3056,8 +3096,12 @@
       "size_bytes": 1292
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/gift_16.svg",
+      "size_bytes": 1930
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/gift_24.svg",
-      "size_bytes": 2868
+      "size_bytes": 1922
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/gift_named_24.svg",
@@ -3376,6 +3420,14 @@
       "size_bytes": 2308
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/lock_off_16.svg",
+      "size_bytes": 2430
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/lock_off_24.svg",
+      "size_bytes": 2447
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/long_screenshot_16.svg",
       "size_bytes": 1195
     },
@@ -3522,6 +3574,14 @@
     {
       "path": "/opt/QQ/resources/app/resource/icons/message_read_24.svg",
       "size_bytes": 938
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/message_summary_16.svg",
+      "size_bytes": 1893
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/message_summary_24.svg",
+      "size_bytes": 1884
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/message_unread_16.svg",
@@ -5189,11 +5249,19 @@
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/qqagent_16.svg",
-      "size_bytes": 844
+      "size_bytes": 3314
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/qqagent_24.svg",
-      "size_bytes": 865
+      "size_bytes": 3367
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/qqcover_16.svg",
+      "size_bytes": 3616
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/qqcover_24.svg",
+      "size_bytes": 3537
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/qqdocs_16.svg",
@@ -5668,6 +5736,14 @@
       "size_bytes": 806
     },
     {
+      "path": "/opt/QQ/resources/app/resource/icons/switch_account_16.svg",
+      "size_bytes": 827
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/switch_account_24.svg",
+      "size_bytes": 757
+    },
+    {
       "path": "/opt/QQ/resources/app/resource/icons/switch_panel_16.svg",
       "size_bytes": 557
     },
@@ -5738,6 +5814,22 @@
     {
       "path": "/opt/QQ/resources/app/resource/icons/textextract_24.svg",
       "size_bytes": 902
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/textsize_decrease_16.svg",
+      "size_bytes": 699
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/textsize_decrease_24.svg",
+      "size_bytes": 709
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/textsize_increase_16.svg",
+      "size_bytes": 810
+    },
+    {
+      "path": "/opt/QQ/resources/app/resource/icons/textsize_increase_24.svg",
+      "size_bytes": 834
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/tick_16.svg",
@@ -6057,7 +6149,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/yellow_diamond_16.svg",
-      "size_bytes": 872
+      "size_bytes": 849
     },
     {
       "path": "/opt/QQ/resources/app/resource/icons/zoom_in_16.svg",
@@ -6193,7 +6285,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/wrapper.node",
-      "size_bytes": 152431496
+      "size_bytes": 153615760
     },
     {
       "path": "/opt/QQ/snapshot_blob.bin",
@@ -6221,7 +6313,7 @@
     },
     {
       "path": "/usr/share/doc/linuxqq/changelog.gz",
-      "size_bytes": 150
+      "size_bytes": 152
     },
     {
       "path": "/usr/share/icons/hicolor/512x512/apps/qq.png",
@@ -6236,8 +6328,8 @@
       "size_bytes": 15700060
     }
   ],
-  "package_size_bytes": 655980173,
+  "package_size_bytes": 662461987,
   "required_by": [],
-  "filename": null,
-  "sha256": null
+  "filename": "linuxqq-5:3.2.36_55539-1-x86_64.pkg.tar.zst",
+  "sha256": "1c051e930e84242053ac8d0d9993dab16788c6b57aab7bd260301d2f22a0bd06"
 }

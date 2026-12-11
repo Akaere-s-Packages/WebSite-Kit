@@ -88,11 +88,11 @@
     "pkgbase": "linuxqq",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "5:3.2.35_54395-1",
+    "version": "5:3.2.36_55539-1",
     "description": "New Linux QQ based on Electron",
     "maintainer": "Integral",
-    "last_updated": "2026-11-01T05:39:05Z",
-    "build_status": "build_failed",
+    "last_updated": "2026-12-11T21:43:50Z",
+    "build_status": "published",
     "detail_url": "/packages/linuxqq/"
   },
   {
