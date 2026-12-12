@@ -1,5 +1,10 @@
 [
   {
+    "name": "infisical",
+    "version": "0.45.21-1",
+    "date": "2026-12-12T11:55:04Z"
+  },
+  {
     "name": "github-copilot-cli",
     "version": "1.0.125-1",
     "date": "2026-12-12T11:48:03Z"
@@ -33,11 +38,6 @@
     "name": "oh-my-pi-bin",
     "version": "19.4.11-1",
     "date": "2026-12-10T11:05:03Z"
-  },
-  {
-    "name": "infisical",
-    "version": "0.45.20-1",
-    "date": "2026-12-09T23:22:06Z"
   },
   {
     "name": "google-chrome",

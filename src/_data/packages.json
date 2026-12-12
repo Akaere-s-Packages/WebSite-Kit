@@ -76,10 +76,10 @@
     "pkgbase": "infisical",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "0.45.20-1",
+    "version": "0.45.21-1",
     "description": "Fetch and inject secrets into any framework in local development",
     "maintainer": "lucashubner",
-    "last_updated": "2026-12-09T23:22:06Z",
+    "last_updated": "2026-12-12T11:55:04Z",
     "build_status": "published",
     "detail_url": "/packages/infisical/"
   },
