@@ -15,12 +15,12 @@
   ],
   "sources": [
     {
-      "name": "pi-1.9.1.tar.gz",
-      "url": "https://github.com/earendil-works/pi/archive/refs/tags/v1.9.1.tar.gz"
+      "name": "pi-1.10.0.tar.gz",
+      "url": "https://github.com/earendil-works/pi/archive/refs/tags/v1.10.0.tar.gz"
     },
     {
-      "name": "pi-ai-1.9.1.tgz",
-      "url": "https://registry.npmjs.org/@earendil-works/pi-ai/-/pi-ai-1.9.1.tgz"
+      "name": "pi-ai-1.10.0.tgz",
+      "url": "https://registry.npmjs.org/@earendil-works/pi-ai/-/pi-ai-1.10.0.tgz"
     }
   ],
   "build_status": "published",
