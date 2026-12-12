@@ -1,5 +1,10 @@
 [
   {
+    "name": "github-copilot-cli",
+    "version": "1.0.125-1",
+    "date": "2026-12-12T11:48:03Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.346-1",
     "date": "2026-12-12T11:44:14Z"
@@ -38,11 +43,6 @@
     "name": "google-chrome",
     "version": "159.0.8154.58-1",
     "date": "2026-12-09T23:15:27Z"
-  },
-  {
-    "name": "github-copilot-cli",
-    "version": "1.0.124-1",
-    "date": "2026-12-09T23:10:44Z"
   },
   {
     "name": "netbird-bin",
