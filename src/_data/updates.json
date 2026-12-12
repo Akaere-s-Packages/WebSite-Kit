@@ -1,5 +1,10 @@
 [
   {
+    "name": "pi",
+    "version": "1.10.0-1",
+    "date": "2026-12-12T12:03:03Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.5.1-1",
     "date": "2026-12-12T11:58:47Z"
@@ -33,11 +38,6 @@
     "name": "visual-studio-code-bin",
     "version": "1.150.0-1",
     "date": "2026-12-11T04:25:13Z"
-  },
-  {
-    "name": "pi",
-    "version": "1.9.0-1",
-    "date": "2026-12-11T04:20:29Z"
   },
   {
     "name": "google-chrome",
