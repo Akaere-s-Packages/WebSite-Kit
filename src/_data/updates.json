@@ -1,13 +1,13 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.6.0-1",
+    "date": "2026-12-13T03:38:53Z"
+  },
+  {
     "name": "pi",
     "version": "1.10.0-1",
     "date": "2026-12-12T12:03:03Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.5.1-1",
-    "date": "2026-12-12T11:58:47Z"
   },
   {
     "name": "infisical",
