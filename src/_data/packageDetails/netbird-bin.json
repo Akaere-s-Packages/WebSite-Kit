@@ -14,9 +14,9 @@
     "BSD-3-Clause"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48254160803/job/148131741889",
-  "version": "0.85.0-1",
-  "last_updated": "2026-12-09T07:44:53Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49243893579/job/151496972343",
+  "version": "0.85.1-1",
+  "last_updated": "2026-12-14T08:27:57Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -31,7 +31,7 @@
       "description": "Private DNS"
     }
   ],
-  "package_size_bytes": 44507438,
+  "package_size_bytes": 44515630,
   "files": [
     {
       "path": "/etc/default/netbird",
@@ -39,7 +39,7 @@
     },
     {
       "path": "/usr/bin/netbird",
-      "size_bytes": 44470816
+      "size_bytes": 44479008
     },
     {
       "path": "/usr/lib/systemd/system/netbird@.service",
@@ -65,30 +65,30 @@
   "sources": [
     {
       "name": "env",
-      "url": "https://raw.githubusercontent.com/netbirdio/netbird/refs/tags/v0.85.0/release_files/systemd/env"
+      "url": "https://raw.githubusercontent.com/netbirdio/netbird/refs/tags/v0.85.1/release_files/systemd/env"
     },
     {
       "name": "netbird@.service",
-      "url": "https://raw.githubusercontent.com/netbirdio/netbird/refs/tags/v0.85.0/release_files/systemd/netbird@.service"
+      "url": "https://raw.githubusercontent.com/netbirdio/netbird/refs/tags/v0.85.1/release_files/systemd/netbird@.service"
     },
     {
-      "name": "netbird_0.85.0_linux_386.tar.gz",
-      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.0/netbird_0.85.0_linux_386.tar.gz"
+      "name": "netbird_0.85.1_linux_386.tar.gz",
+      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_386.tar.gz"
     },
     {
-      "name": "netbird_0.85.0_linux_amd64.tar.gz",
-      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.0/netbird_0.85.0_linux_amd64.tar.gz"
+      "name": "netbird_0.85.1_linux_amd64.tar.gz",
+      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_amd64.tar.gz"
     },
     {
-      "name": "netbird_0.85.0_linux_arm64.tar.gz",
-      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.0/netbird_0.85.0_linux_arm64.tar.gz"
+      "name": "netbird_0.85.1_linux_arm64.tar.gz",
+      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_arm64.tar.gz"
     },
     {
-      "name": "netbird_0.85.0_linux_armv6.tar.gz",
-      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.0/netbird_0.85.0_linux_armv6.tar.gz"
+      "name": "netbird_0.85.1_linux_armv6.tar.gz",
+      "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_armv6.tar.gz"
     }
   ],
   "required_by": [],
-  "filename": "netbird-bin-0.85.0-1-x86_64.pkg.tar.zst",
-  "sha256": "bcc7b577444f20540c7f4587f328470802b79a1bfe577f42c59b0997a41905d6"
+  "filename": "netbird-bin-0.85.1-1-x86_64.pkg.tar.zst",
+  "sha256": "86b2e33e736806845d4f6db14d0b6f0a27034fa256e7c5cda3f3a1b73b8c22d2"
 }
