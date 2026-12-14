@@ -1,13 +1,13 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.6.1-1",
+    "date": "2026-12-14T08:31:50Z"
+  },
+  {
     "name": "netbird-bin",
     "version": "0.85.1-1",
     "date": "2026-12-14T08:27:57Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.6.0-1",
-    "date": "2026-12-13T03:38:53Z"
   },
   {
     "name": "pi",
