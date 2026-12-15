@@ -123,7 +123,7 @@
   "sources": [
     {
       "name": "yubioath-flutter.git",
-      "url": "https://github.com/Yubico/yubioath-flutter.git#tag=7.5.0?signed"
+      "url": "https://github.com/Yubico/yubioath-flutter.git#tag=7.5.2?signed"
     },
     {
       "name": "yubikey-manager.git",

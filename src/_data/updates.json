@@ -1,5 +1,10 @@
 [
   {
+    "name": "claude-code",
+    "version": "2.1.347-1",
+    "date": "2026-12-15T06:11:51Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.6.1-1",
     "date": "2026-12-14T08:31:50Z"
@@ -23,11 +28,6 @@
     "name": "github-copilot-cli",
     "version": "1.0.125-1",
     "date": "2026-12-12T11:48:03Z"
-  },
-  {
-    "name": "claude-code",
-    "version": "2.1.346-1",
-    "date": "2026-12-12T11:44:14Z"
   },
   {
     "name": "python-zxing-cpp",
