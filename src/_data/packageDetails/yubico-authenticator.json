@@ -14,9 +14,9 @@
     "Apache-2.0"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41743966917/job/126292310696",
-  "version": "7.5.0-1",
-  "last_updated": "2026-11-04T00:16:26Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49477801890/job/152313654267",
+  "version": "7.5.2-1",
+  "last_updated": "2026-12-15T06:27:02Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -118,6 +118,11 @@
       "name": "ninja",
       "type": "makedepends",
       "repo": "extra"
+    },
+    {
+      "name": "patchelf",
+      "type": "makedepends",
+      "repo": "extra"
     }
   ],
   "sources": [
@@ -137,7 +142,7 @@
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/AssetManifest.bin",
-      "size_bytes": 3917
+      "size_bytes": 4022
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/FontManifest.json",
@@ -145,7 +150,7 @@
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/NOTICES.Z",
-      "size_bytes": 114213
+      "size_bytes": 114223
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/NativeAssetsManifest.json",
@@ -189,7 +194,7 @@
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/assets/l10n/status.json",
-      "size_bytes": 1318
+      "size_bytes": 1489
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/assets/licenses/.gitignore",
@@ -197,7 +202,7 @@
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/assets/licenses/helper.txt",
-      "size_bytes": 541365
+      "size_bytes": 526015
     },
     {
       "path": "/opt/yubico-authenticator/data/flutter_assets/assets/licenses/raw/.gitignore",
@@ -300,6 +305,10 @@
       "size_bytes": 2380
     },
     {
+      "path": "/opt/yubico-authenticator/data/flutter_assets/packages/material_ui/shaders/ink_sparkle.frag",
+      "size_bytes": 21856
+    },
+    {
       "path": "/opt/yubico-authenticator/data/flutter_assets/resources/icons/com.yubico.yubioath-1000x1000.png",
       "size_bytes": 553213
     },
@@ -353,11 +362,11 @@
     },
     {
       "path": "/opt/yubico-authenticator/helper/authenticator-helper",
-      "size_bytes": 5587848
+      "size_bytes": 7471272
     },
     {
       "path": "/opt/yubico-authenticator/lib/libapp.so",
-      "size_bytes": 12092392
+      "size_bytes": 12567528
     },
     {
       "path": "/opt/yubico-authenticator/lib/libcnativeapi.so",
@@ -369,7 +378,7 @@
     },
     {
       "path": "/opt/yubico-authenticator/lib/libflutter_linux_gtk.so",
-      "size_bytes": 17256648
+      "size_bytes": 17306232
     },
     {
       "path": "/opt/yubico-authenticator/lib/liblocal_notifier_plugin.so",
@@ -424,8 +433,8 @@
       "size_bytes": 4367
     }
   ],
-  "package_size_bytes": 40261795,
+  "package_size_bytes": 42676731,
   "required_by": [],
-  "filename": "yubico-authenticator-7.5.0-1-x86_64.pkg.tar.zst",
-  "sha256": "01c6df8ca93faff3833548f5ce85511777ca7b5e6476c197c4a5a12a83d0fcba"
+  "filename": "yubico-authenticator-7.5.2-1-x86_64.pkg.tar.zst",
+  "sha256": "f2bc0cfb4f0f5cfb1d414d90462e6a55d6ec8b5f3db630736aea3f991c4fe043"
 }
