@@ -1,5 +1,10 @@
 [
   {
+    "name": "github-copilot-cli",
+    "version": "1.0.126-1",
+    "date": "2026-12-15T06:15:25Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.347-1",
     "date": "2026-12-15T06:11:51Z"
@@ -23,11 +28,6 @@
     "name": "infisical",
     "version": "0.45.21-1",
     "date": "2026-12-12T11:55:04Z"
-  },
-  {
-    "name": "github-copilot-cli",
-    "version": "1.0.125-1",
-    "date": "2026-12-12T11:48:03Z"
   },
   {
     "name": "python-zxing-cpp",
