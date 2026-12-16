@@ -1,5 +1,10 @@
 [
   {
+    "name": "1password",
+    "version": "8.12.50-20",
+    "date": "2026-12-16T01:52:58Z"
+  },
+  {
     "name": "yubico-authenticator",
     "version": "7.5.2-1",
     "date": "2026-12-15T06:27:02Z"
@@ -68,11 +73,6 @@
     "name": "sparkle-bin",
     "version": "1.26.11-1",
     "date": "2026-12-04T07:02:34Z"
-  },
-  {
-    "name": "1password",
-    "version": "8.12.48-25",
-    "date": "2026-11-25T04:49:21Z"
   },
   {
     "name": "zulu-21-bin",
