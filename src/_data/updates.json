@@ -1,5 +1,10 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.7.0-1",
+    "date": "2026-12-16T13:12:42Z"
+  },
+  {
     "name": "infisical",
     "version": "0.45.22-1",
     "date": "2026-12-16T13:08:28Z"
@@ -28,11 +33,6 @@
     "name": "github-copilot-cli",
     "version": "1.0.126-1",
     "date": "2026-12-15T06:15:25Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.6.1-1",
-    "date": "2026-12-14T08:31:50Z"
   },
   {
     "name": "netbird-bin",
