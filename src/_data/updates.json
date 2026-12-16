@@ -1,5 +1,10 @@
 [
   {
+    "name": "github-copilot-cli",
+    "version": "1.0.127-1",
+    "date": "2026-12-16T21:40:04Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.7.0-1",
     "date": "2026-12-16T13:12:42Z"
@@ -28,11 +33,6 @@
     "name": "yubico-authenticator",
     "version": "7.5.2-1",
     "date": "2026-12-15T06:27:02Z"
-  },
-  {
-    "name": "github-copilot-cli",
-    "version": "1.0.126-1",
-    "date": "2026-12-15T06:15:25Z"
   },
   {
     "name": "netbird-bin",

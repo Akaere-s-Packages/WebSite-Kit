@@ -14,9 +14,9 @@
     "LicenseRef-GitHub-Copilot"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49477252937/job/152311833572",
-  "version": "1.0.126-1",
-  "last_updated": "2026-12-15T06:15:25Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49910604515/job/153822598795",
+  "version": "1.0.127-1",
+  "last_updated": "2026-12-16T21:40:04Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -55,7 +55,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 250747639,
+  "package_size_bytes": 249333227,
   "files": [
     {
       "path": "/usr/bin/copilot -> ../lib/node_modules/@github/copilot/npm-loader.js",
@@ -87,7 +87,7 @@
     },
     {
       "path": "/usr/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/copilot",
-      "size_bytes": 249766848
+      "size_bytes": 248346872
     },
     {
       "path": "/usr/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/package.json",
@@ -139,7 +139,7 @@
     },
     {
       "path": "/usr/share/doc/github-copilot-cli/CHANGELOG.md",
-      "size_bytes": 669317
+      "size_bytes": 674881
     },
     {
       "path": "/usr/share/doc/github-copilot-cli/README.md -> /usr/lib/node_modules/@github/copilot/README.md",
@@ -169,6 +169,6 @@
     }
   ],
   "required_by": [],
-  "filename": "github-copilot-cli-1.0.126-1-x86_64.pkg.tar.zst",
-  "sha256": "43100394618f771553e33188862941efa183197c25a875a397f28c6ce66b90ac"
+  "filename": "github-copilot-cli-1.0.127-1-x86_64.pkg.tar.zst",
+  "sha256": "565b7be9c4a83d61642b0be53e84b01eae604e5551863f5b4d0447be66c41af7"
 }
