@@ -1,5 +1,10 @@
 [
   {
+    "name": "infisical",
+    "version": "0.45.22-1",
+    "date": "2026-12-16T13:08:28Z"
+  },
+  {
     "name": "google-chrome",
     "version": "159.0.8154.107-1",
     "date": "2026-12-16T02:02:00Z"
@@ -38,11 +43,6 @@
     "name": "pi",
     "version": "1.10.0-1",
     "date": "2026-12-12T12:03:03Z"
-  },
-  {
-    "name": "infisical",
-    "version": "0.45.21-1",
-    "date": "2026-12-12T11:55:04Z"
   },
   {
     "name": "python-zxing-cpp",
