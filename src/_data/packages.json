@@ -64,10 +64,10 @@
     "pkgbase": "google-chrome",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "159.0.8154.58-1",
+    "version": "159.0.8154.107-1",
     "description": "The popular web browser by Google (Stable Channel)",
     "maintainer": "gromit",
-    "last_updated": "2026-12-09T23:15:27Z",
+    "last_updated": "2026-12-16T02:02:00Z",
     "build_status": "published",
     "detail_url": "/packages/google-chrome/"
   },
