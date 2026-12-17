@@ -1,5 +1,10 @@
 [
   {
+    "name": "claude-code",
+    "version": "2.1.351-1",
+    "date": "2026-12-17T02:04:37Z"
+  },
+  {
     "name": "github-copilot-cli",
     "version": "1.0.127-1",
     "date": "2026-12-16T21:40:04Z"
@@ -18,11 +23,6 @@
     "name": "google-chrome",
     "version": "159.0.8154.107-1",
     "date": "2026-12-16T02:02:00Z"
-  },
-  {
-    "name": "claude-code",
-    "version": "2.1.348-1",
-    "date": "2026-12-16T01:57:05Z"
   },
   {
     "name": "1password",
