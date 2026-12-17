@@ -1,5 +1,10 @@
 [
   {
+    "name": "netbird-bin",
+    "version": "0.85.2-1",
+    "date": "2026-12-17T20:19:04Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.352-1",
     "date": "2026-12-17T20:14:48Z"
@@ -33,11 +38,6 @@
     "name": "yubico-authenticator",
     "version": "7.5.2-1",
     "date": "2026-12-15T06:27:02Z"
-  },
-  {
-    "name": "netbird-bin",
-    "version": "0.85.1-1",
-    "date": "2026-12-14T08:27:57Z"
   },
   {
     "name": "pi",
