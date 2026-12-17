@@ -1,5 +1,10 @@
 [
   {
+    "name": "claude-code",
+    "version": "2.1.352-1",
+    "date": "2026-12-17T20:14:48Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.7.1-1",
     "date": "2026-12-17T08:12:40Z"
@@ -8,11 +13,6 @@
     "name": "github-copilot-cli",
     "version": "1.0.128-1",
     "date": "2026-12-17T02:09:18Z"
-  },
-  {
-    "name": "claude-code",
-    "version": "2.1.351-1",
-    "date": "2026-12-17T02:04:37Z"
   },
   {
     "name": "infisical",
