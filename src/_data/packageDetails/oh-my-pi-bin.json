@@ -13,8 +13,8 @@
   "licenses": [
     "MIT"
   ],
-  "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50007203370/job/154147631893",
+  "build_status": "build_failed",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50238072910/job/154943958869",
   "version": "19.7.1-1",
   "last_updated": "2026-12-17T08:12:40Z",
   "packager": "Lilithya <me@lilithya.su>",
@@ -123,6 +123,6 @@
     }
   ],
   "required_by": [],
-  "filename": "oh-my-pi-bin-19.7.1-1-x86_64.pkg.tar.zst",
-  "sha256": "db8b54e4c5aa17b2384d8a0af0b8bb4006a26c4badb41a87fe714d36fddb133f"
+  "filename": null,
+  "sha256": null
 }
