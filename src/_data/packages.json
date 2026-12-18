@@ -148,11 +148,11 @@
     "pkgbase": "oh-my-pi-bin",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "19.7.1-1",
+    "version": "19.8.2-1",
     "description": "Coding agent with the IDE wired in (release binary)",
     "maintainer": "bjin",
-    "last_updated": "2026-12-17T08:12:40Z",
-    "build_status": "build_failed",
+    "last_updated": "2026-12-18T13:37:19Z",
+    "build_status": "published",
     "detail_url": "/packages/oh-my-pi-bin/"
   },
   {
