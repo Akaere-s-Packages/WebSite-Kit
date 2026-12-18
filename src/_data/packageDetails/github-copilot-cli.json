@@ -14,9 +14,9 @@
     "LicenseRef-GitHub-Copilot"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49956276988/job/153980222039",
-  "version": "1.0.128-1",
-  "last_updated": "2026-12-17T02:09:18Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50403558279/job/155512049960",
+  "version": "1.0.129-1",
+  "last_updated": "2026-12-18T22:44:03Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -55,7 +55,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 249852467,
+  "package_size_bytes": 259300380,
   "files": [
     {
       "path": "/usr/bin/copilot -> ../lib/node_modules/@github/copilot/npm-loader.js",
@@ -87,7 +87,7 @@
     },
     {
       "path": "/usr/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/copilot",
-      "size_bytes": 248864080
+      "size_bytes": 258296096
     },
     {
       "path": "/usr/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/package.json",
@@ -135,11 +135,11 @@
     },
     {
       "path": "/usr/share/bash-completion/completions/copilot",
-      "size_bytes": 88378
+      "size_bytes": 92767
     },
     {
       "path": "/usr/share/doc/github-copilot-cli/CHANGELOG.md",
-      "size_bytes": 676897
+      "size_bytes": 679041
     },
     {
       "path": "/usr/share/doc/github-copilot-cli/README.md -> /usr/lib/node_modules/@github/copilot/README.md",
@@ -147,7 +147,7 @@
     },
     {
       "path": "/usr/share/fish/vendor_completions.d/copilot.fish",
-      "size_bytes": 87678
+      "size_bytes": 92382
     },
     {
       "path": "/usr/share/licenses/github-copilot-cli/LICENSE -> /usr/lib/node_modules/@github/copilot/LICENSE.md",
@@ -155,7 +155,7 @@
     },
     {
       "path": "/usr/share/zsh/site-functions/_copilot",
-      "size_bytes": 87205
+      "size_bytes": 91865
     }
   ],
   "sources": [
@@ -169,6 +169,6 @@
     }
   ],
   "required_by": [],
-  "filename": "github-copilot-cli-1.0.128-1-x86_64.pkg.tar.zst",
-  "sha256": "f4b0782a3b70240868aff890086df94409dede1d56fff7c0a318a6957ccc1fae"
+  "filename": "github-copilot-cli-1.0.129-1-x86_64.pkg.tar.zst",
+  "sha256": "4f55266fb26f7fe6e52aae3542ad0d5fc2cbfb82f74de1c67983bdcf2b3566d7"
 }
