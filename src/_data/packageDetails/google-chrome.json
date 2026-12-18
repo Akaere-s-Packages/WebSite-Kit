@@ -14,9 +14,9 @@
     "custom:chrome"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/49697346545/job/153085924093",
-  "version": "159.0.8154.107-1",
-  "last_updated": "2026-12-16T02:02:00Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50189913722/job/154784519465",
+  "version": "159.0.8154.112-1",
+  "last_updated": "2026-12-18T00:15:22Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -84,7 +84,7 @@
       "description": "for storing passwords in KWallet"
     }
   ],
-  "package_size_bytes": 477895313,
+  "package_size_bytes": 480762308,
   "files": [
     {
       "path": "/opt/google/chrome/CHROME_VERSION_EXTRA",
@@ -116,11 +116,11 @@
     },
     {
       "path": "/opt/google/chrome/chrome",
-      "size_bytes": 311565640
+      "size_bytes": 311631176
     },
     {
       "path": "/opt/google/chrome/chrome-management-service",
-      "size_bytes": 9975840
+      "size_bytes": 10967104
     },
     {
       "path": "/opt/google/chrome/chrome-sandbox",
@@ -156,7 +156,7 @@
     },
     {
       "path": "/opt/google/chrome/liboptimization_guide_internal.so",
-      "size_bytes": 22693032
+      "size_bytes": 24503496
     },
     {
       "path": "/opt/google/chrome/libqt5_shim.so",
@@ -168,11 +168,11 @@
     },
     {
       "path": "/opt/google/chrome/libvk_swiftshader.so",
-      "size_bytes": 4582696
+      "size_bytes": 4582616
     },
     {
       "path": "/opt/google/chrome/libvulkan.so.1",
-      "size_bytes": 618808
+      "size_bytes": 618728
     },
     {
       "path": "/opt/google/chrome/locales/af.pak",
@@ -304,7 +304,7 @@
     },
     {
       "path": "/opt/google/chrome/locales/de.pak",
-      "size_bytes": 739945
+      "size_bytes": 739939
     },
     {
       "path": "/opt/google/chrome/locales/de_FEMININE.pak",
@@ -560,7 +560,7 @@
     },
     {
       "path": "/opt/google/chrome/locales/id.pak",
-      "size_bytes": 647507
+      "size_bytes": 647496
     },
     {
       "path": "/opt/google/chrome/locales/id_FEMININE.pak",
@@ -1040,7 +1040,7 @@
     },
     {
       "path": "/opt/google/chrome/locales/zh-TW.pak",
-      "size_bytes": 598698
+      "size_bytes": 598730
     },
     {
       "path": "/opt/google/chrome/locales/zh-TW_FEMININE.pak",
@@ -1056,7 +1056,7 @@
     },
     {
       "path": "/opt/google/chrome/resources.pak",
-      "size_bytes": 27091201
+      "size_bytes": 27091077
     },
     {
       "path": "/opt/google/chrome/v8_context_snapshot.bin",
@@ -1152,6 +1152,6 @@
     }
   ],
   "required_by": [],
-  "filename": "google-chrome-159.0.8154.107-1-x86_64.pkg.tar.zst",
-  "sha256": "bd46f9593e0d66abb076853dbc3ca151839220c88c1770631d69fdbc40e19b52"
+  "filename": "google-chrome-159.0.8154.112-1-x86_64.pkg.tar.zst",
+  "sha256": "2bf93247213d043375cc984d4c93225ef913b98aad39a389fe76515943531204"
 }
