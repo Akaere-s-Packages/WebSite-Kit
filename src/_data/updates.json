@@ -1,5 +1,10 @@
 [
   {
+    "name": "datagrip",
+    "version": "2026.3.2-1",
+    "date": "2026-12-18T00:13:15Z"
+  },
+  {
     "name": "netbird-bin",
     "version": "0.85.2-1",
     "date": "2026-12-17T20:19:04Z"
@@ -63,11 +68,6 @@
     "name": "nexttrace-bin",
     "version": "1.7.7-1",
     "date": "2026-12-07T10:55:13Z"
-  },
-  {
-    "name": "datagrip",
-    "version": "2026.3.1-1",
-    "date": "2026-12-06T19:54:32Z"
   },
   {
     "name": "sparkle-bin",
