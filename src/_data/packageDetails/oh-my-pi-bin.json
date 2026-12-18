@@ -110,16 +110,16 @@
   ],
   "sources": [
     {
-      "name": "LICENSE-19.7.1-1",
-      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.7.1/LICENSE"
+      "name": "LICENSE-19.8.1-1",
+      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.1/LICENSE"
     },
     {
-      "name": "omp-19.7.1-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-linux-x64"
+      "name": "omp-19.8.1-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.1/omp-linux-x64"
     },
     {
-      "name": "omp-19.7.1-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-linux-arm64"
+      "name": "omp-19.8.1-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.1/omp-linux-arm64"
     }
   ],
   "required_by": [],

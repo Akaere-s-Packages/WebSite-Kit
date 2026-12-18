@@ -14,9 +14,9 @@
     "LicenseRef-QQ"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48881342894/job/150323543235",
-  "version": "5:3.2.36_55539-1",
-  "last_updated": "2026-12-11T21:43:50Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50237201674/job/154941142303",
+  "version": "5:3.2.36_55723-1",
+  "last_updated": "2026-12-18T06:10:47Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -66,16 +66,16 @@
       "name": "linuxqq.sh"
     },
     {
-      "name": "linuxqq_3.2.36-55539_amd64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb"
+      "name": "linuxqq_3.2.36-55723_amd64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_amd64.deb"
     },
     {
-      "name": "linuxqq_3.2.36-55539_arm64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_arm64.deb"
+      "name": "linuxqq_3.2.36-55723_arm64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_arm64.deb"
     },
     {
-      "name": "linuxqq_3.2.36-55539_loongarch64.deb",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_loongarch64.deb"
+      "name": "linuxqq_3.2.36-55723_loongarch64.deb",
+      "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_loongarch64.deb"
     }
   ],
   "files": [
@@ -421,7 +421,7 @@
     },
     {
       "path": "/opt/QQ/resources/app/major.node",
-      "size_bytes": 116789888
+      "size_bytes": 116792992
     },
     {
       "path": "/opt/QQ/resources/app/package.json",
@@ -6313,7 +6313,7 @@
     },
     {
       "path": "/usr/share/doc/linuxqq/changelog.gz",
-      "size_bytes": 152
+      "size_bytes": 151
     },
     {
       "path": "/usr/share/icons/hicolor/512x512/apps/qq.png",
@@ -6328,8 +6328,8 @@
       "size_bytes": 15700060
     }
   ],
-  "package_size_bytes": 662461987,
+  "package_size_bytes": 662465090,
   "required_by": [],
-  "filename": "linuxqq-5:3.2.36_55539-1-x86_64.pkg.tar.zst",
-  "sha256": "1c051e930e84242053ac8d0d9993dab16788c6b57aab7bd260301d2f22a0bd06"
+  "filename": "linuxqq-5:3.2.36_55723-1-x86_64.pkg.tar.zst",
+  "sha256": "0285cd80dc97a037ac3d45db450aba1213dd7954c3c3cb481b2f01964ed8af8d"
 }
