@@ -1,5 +1,10 @@
 [
   {
+    "name": "visual-studio-code-bin",
+    "version": "1.151.1-1",
+    "date": "2026-12-19T13:55:01Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.8.4-1",
     "date": "2026-12-19T13:49:24Z"
@@ -58,11 +63,6 @@
     "name": "python-zxing-cpp",
     "version": "3.2.2-1",
     "date": "2026-12-11T21:48:59Z"
-  },
-  {
-    "name": "visual-studio-code-bin",
-    "version": "1.150.0-1",
-    "date": "2026-12-11T04:25:13Z"
   },
   {
     "name": "nexttrace-bin",
