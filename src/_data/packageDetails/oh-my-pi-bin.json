@@ -14,9 +14,9 @@
     "MIT"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50458844012/job/155693634011",
-  "version": "19.8.3-1",
-  "last_updated": "2026-12-19T07:20:26Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50494784898/job/155805138026",
+  "version": "19.8.4-1",
+  "last_updated": "2026-12-19T13:49:24Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -85,19 +85,19 @@
       "description": "compositor-specific backend for Wayland computer tool input"
     }
   ],
-  "package_size_bytes": 332758260,
+  "package_size_bytes": 331741863,
   "files": [
     {
       "path": "/usr/bin/omp",
-      "size_bytes": 332622000
+      "size_bytes": 331606192
     },
     {
       "path": "/usr/share/bash-completion/completions/omp",
-      "size_bytes": 28793
+      "size_bytes": 28603
     },
     {
       "path": "/usr/share/fish/vendor_completions.d/omp.fish",
-      "size_bytes": 61320
+      "size_bytes": 61125
     },
     {
       "path": "/usr/share/licenses/oh-my-pi-bin/LICENSE",
@@ -105,24 +105,24 @@
     },
     {
       "path": "/usr/share/zsh/site-functions/_omp",
-      "size_bytes": 45003
+      "size_bytes": 44799
     }
   ],
   "sources": [
     {
-      "name": "LICENSE-19.8.3-1",
-      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.3/LICENSE"
+      "name": "LICENSE-19.8.4-1",
+      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.4/LICENSE"
     },
     {
-      "name": "omp-19.8.3-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-linux-x64"
+      "name": "omp-19.8.4-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-x64"
     },
     {
-      "name": "omp-19.8.3-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-linux-arm64"
+      "name": "omp-19.8.4-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-arm64"
     }
   ],
   "required_by": [],
-  "filename": "oh-my-pi-bin-19.8.3-1-x86_64.pkg.tar.zst",
-  "sha256": "774539b221a15405abe5a25ada155fd06c7d51671f4190397165b49fbbe1c17f"
+  "filename": "oh-my-pi-bin-19.8.4-1-x86_64.pkg.tar.zst",
+  "sha256": "37c7a2efdccb67f06993e86d7ad7a97b4e121871f5117a7dfb427cefc4b840bf"
 }
