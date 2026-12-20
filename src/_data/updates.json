@@ -1,13 +1,13 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.8.6-1",
+    "date": "2026-12-20T08:58:49Z"
+  },
+  {
     "name": "visual-studio-code-bin",
     "version": "1.151.1-1",
     "date": "2026-12-19T13:55:01Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.8.4-1",
-    "date": "2026-12-19T13:49:24Z"
   },
   {
     "name": "github-copilot-cli",
