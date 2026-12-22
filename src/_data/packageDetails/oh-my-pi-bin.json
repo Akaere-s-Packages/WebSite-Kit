@@ -14,9 +14,9 @@
     "MIT"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51009410624/job/157481897159",
-  "version": "19.8.9-1",
-  "last_updated": "2026-12-22T08:24:17Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51179188067/job/158069075934",
+  "version": "19.8.10-1",
+  "last_updated": "2026-12-22T21:55:03Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -85,11 +85,11 @@
       "description": "compositor-specific backend for Wayland computer tool input"
     }
   ],
-  "package_size_bytes": 387462672,
+  "package_size_bytes": 388130320,
   "files": [
     {
       "path": "/usr/bin/omp",
-      "size_bytes": 387324432
+      "size_bytes": 387992080
     },
     {
       "path": "/usr/share/bash-completion/completions/omp",
@@ -123,6 +123,6 @@
     }
   ],
   "required_by": [],
-  "filename": "oh-my-pi-bin-19.8.9-1-x86_64.pkg.tar.zst",
-  "sha256": "86d816e76702c014ca9dafbf313b93c3f5af0fcd6beb60680b0e3d865c70490a"
+  "filename": "oh-my-pi-bin-19.8.10-1-x86_64.pkg.tar.zst",
+  "sha256": "93296056a56a14b156f71ca6ab3731d23d7703646f34e263ed94142a9919ae6c"
 }
