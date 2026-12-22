@@ -1,13 +1,13 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.8.9-1",
+    "date": "2026-12-22T08:24:17Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.355-1",
     "date": "2026-12-22T08:19:24Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.8.8-1",
-    "date": "2026-12-22T01:17:00Z"
   },
   {
     "name": "visual-studio-code-bin",
