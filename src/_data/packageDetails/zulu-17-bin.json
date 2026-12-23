@@ -14,9 +14,9 @@
     "custom"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/42473504737/job/128709612573",
-  "version": "17.0.21.0.3-1",
-  "last_updated": "2026-11-08T10:59:12Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51377942847/job/158740236432",
+  "version": "17.0.21.1-1",
+  "last_updated": "2026-12-23T16:15:56Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -35,7 +35,7 @@
       "repo": "core"
     }
   ],
-  "package_size_bytes": 337589484,
+  "package_size_bytes": 337633487,
   "files": [
     {
       "path": "/etc/zulu-17/logging.properties",
@@ -67,7 +67,7 @@
     },
     {
       "path": "/etc/zulu-17/security/java.security",
-      "size_bytes": 68727
+      "size_bytes": 70381
     },
     {
       "path": "/etc/zulu-17/security/policy/README.txt",
@@ -227,7 +227,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/CodePointIM/CodePointIM.jar",
-      "size_bytes": 15652
+      "size_bytes": 15649
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/CodePointIM/README.html",
@@ -247,7 +247,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/FileChooserDemo/FileChooserDemo.jar",
-      "size_bytes": 22175
+      "size_bytes": 22173
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/FileChooserDemo/README.txt",
@@ -263,7 +263,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Font2DTest/Font2DTest.jar",
-      "size_bytes": 54236
+      "size_bytes": 54231
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Font2DTest/README.txt",
@@ -275,7 +275,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/J2Ddemo/J2Ddemo.jar",
-      "size_bytes": 954345
+      "size_bytes": 954343
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/J2Ddemo/README.txt",
@@ -287,7 +287,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Metalworks/Metalworks.jar",
-      "size_bytes": 48671
+      "size_bytes": 48669
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Metalworks/README.txt",
@@ -299,7 +299,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Notepad/Notepad.jar",
-      "size_bytes": 44107
+      "size_bytes": 44102
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Notepad/README.txt",
@@ -315,7 +315,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/SampleTree/SampleTree.jar",
-      "size_bytes": 22382
+      "size_bytes": 22378
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/SampleTree/src.zip",
@@ -327,7 +327,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Stylepad/Stylepad.jar",
-      "size_bytes": 119292
+      "size_bytes": 119289
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/Stylepad/src.zip",
@@ -343,7 +343,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/SwingSet2/SwingSet2.jar",
-      "size_bytes": 1649151
+      "size_bytes": 1649149
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/SwingSet2/src.zip",
@@ -355,7 +355,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/TableExample/TableExample.jar",
-      "size_bytes": 30746
+      "size_bytes": 30743
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/TableExample/src.zip",
@@ -367,7 +367,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/TransparentRuler/TransparentRuler.jar",
-      "size_bytes": 8529
+      "size_bytes": 8525
     },
     {
       "path": "/usr/lib/jvm/zulu-17/demo/jfc/TransparentRuler/src.zip",
@@ -727,7 +727,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.base.jmod",
-      "size_bytes": 21825124
+      "size_bytes": 21826242
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.compiler.jmod",
@@ -735,27 +735,27 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.datatransfer.jmod",
-      "size_bytes": 59008
+      "size_bytes": 59007
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.desktop.jmod",
-      "size_bytes": 14176254
+      "size_bytes": 14183515
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.instrument.jmod",
-      "size_bytes": 46558
+      "size_bytes": 46556
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.logging.jmod",
-      "size_bytes": 128181
+      "size_bytes": 128180
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.management.jmod",
-      "size_bytes": 902693
+      "size_bytes": 902692
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.management.rmi.jmod",
-      "size_bytes": 99522
+      "size_bytes": 101595
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.naming.jmod",
@@ -767,31 +767,31 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.prefs.jmod",
-      "size_bytes": 69691
+      "size_bytes": 69693
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.rmi.jmod",
-      "size_bytes": 273398
+      "size_bytes": 273395
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.scripting.jmod",
-      "size_bytes": 48260
+      "size_bytes": 48262
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.se.jmod",
-      "size_bytes": 9861
+      "size_bytes": 9860
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.security.jgss.jmod",
-      "size_bytes": 618851
+      "size_bytes": 620585
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.security.sasl.jmod",
-      "size_bytes": 89535
+      "size_bytes": 89536
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.smartcardio.jmod",
-      "size_bytes": 63459
+      "size_bytes": 63461
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.sql.jmod",
@@ -799,15 +799,15 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.sql.rowset.jmod",
-      "size_bytes": 227156
+      "size_bytes": 227155
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.transaction.xa.jmod",
-      "size_bytes": 11689
+      "size_bytes": 11688
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.xml.crypto.jmod",
-      "size_bytes": 706479
+      "size_bytes": 706480
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/java.xml.jmod",
@@ -815,11 +815,11 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.accessibility.jmod",
-      "size_bytes": 58052
+      "size_bytes": 58053
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.attach.jmod",
-      "size_bytes": 38724
+      "size_bytes": 38722
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.charsets.jmod",
@@ -827,19 +827,19 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.compiler.jmod",
-      "size_bytes": 9257181
+      "size_bytes": 9257180
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.crypto.cryptoki.jmod",
-      "size_bytes": 389315
+      "size_bytes": 389313
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.crypto.ec.jmod",
-      "size_bytes": 139864
+      "size_bytes": 139865
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.dynalink.jmod",
-      "size_bytes": 166028
+      "size_bytes": 166027
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.editpad.jmod",
@@ -847,19 +847,19 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.hotspot.agent.jmod",
-      "size_bytes": 2336039
+      "size_bytes": 2336035
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.httpserver.jmod",
-      "size_bytes": 118786
+      "size_bytes": 118785
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.incubator.foreign.jmod",
-      "size_bytes": 326188
+      "size_bytes": 326186
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.incubator.vector.jmod",
-      "size_bytes": 1070788
+      "size_bytes": 1071028
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.internal.ed.jmod",
@@ -867,7 +867,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.internal.jvmstat.jmod",
-      "size_bytes": 102508
+      "size_bytes": 102502
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.internal.le.jmod",
@@ -883,31 +883,31 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.internal.vm.compiler.jmod",
-      "size_bytes": 9649
+      "size_bytes": 9648
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.internal.vm.compiler.management.jmod",
-      "size_bytes": 9656
+      "size_bytes": 9654
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jartool.jmod",
-      "size_bytes": 272863
+      "size_bytes": 272865
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.javadoc.jmod",
-      "size_bytes": 1385392
+      "size_bytes": 1385390
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jcmd.jmod",
-      "size_bytes": 140331
+      "size_bytes": 140328
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jconsole.jmod",
-      "size_bytes": 478120
+      "size_bytes": 478111
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jdeps.jmod",
-      "size_bytes": 747254
+      "size_bytes": 747238
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jdi.jmod",
@@ -915,35 +915,35 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jdwp.agent.jmod",
-      "size_bytes": 150737
+      "size_bytes": 150739
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jfr.jmod",
-      "size_bytes": 648681
+      "size_bytes": 648746
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jlink.jmod",
-      "size_bytes": 424487
+      "size_bytes": 424482
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jpackage.jmod",
-      "size_bytes": 716554
+      "size_bytes": 716551
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jshell.jmod",
-      "size_bytes": 689289
+      "size_bytes": 689287
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jsobject.jmod",
-      "size_bytes": 10752
+      "size_bytes": 10753
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.jstatd.jmod",
-      "size_bytes": 38319
+      "size_bytes": 38322
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.localedata.jmod",
-      "size_bytes": 10257126
+      "size_bytes": 10257121
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.management.agent.jmod",
@@ -955,27 +955,27 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.management.jmod",
-      "size_bytes": 77735
+      "size_bytes": 77736
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.naming.dns.jmod",
-      "size_bytes": 69883
+      "size_bytes": 69881
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.naming.rmi.jmod",
-      "size_bytes": 30998
+      "size_bytes": 30995
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.net.jmod",
-      "size_bytes": 31513
+      "size_bytes": 31515
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.nio.mapmode.jmod",
-      "size_bytes": 10223
+      "size_bytes": 10225
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.random.jmod",
-      "size_bytes": 29531
+      "size_bytes": 29530
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.sctp.jmod",
@@ -983,7 +983,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.security.auth.jmod",
-      "size_bytes": 75461
+      "size_bytes": 75462
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.security.jgss.jmod",
@@ -999,11 +999,11 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.xml.dom.jmod",
-      "size_bytes": 49991
+      "size_bytes": 49992
     },
     {
       "path": "/usr/lib/jvm/zulu-17/jmods/jdk.zipfs.jmod",
-      "size_bytes": 113433
+      "size_bytes": 113432
     },
     {
       "path": "/usr/lib/jvm/zulu-17/legal -> /usr/share/licenses/zulu-17",
@@ -1031,7 +1031,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/jrt-fs.jar",
-      "size_bytes": 110520
+      "size_bytes": 110517
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/jspawnhelper",
@@ -1071,7 +1071,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/libfreetype.so",
-      "size_bytes": 792944
+      "size_bytes": 806400
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/libinstrument.so",
@@ -1191,7 +1191,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/modules",
-      "size_bytes": 130580941
+      "size_bytes": 130590437
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/psfont.properties.ja",
@@ -1219,7 +1219,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/server/classes.jsa",
-      "size_bytes": 13565952
+      "size_bytes": 13570048
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/server/classes_nocoops.jsa",
@@ -1235,11 +1235,11 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/src.zip",
-      "size_bytes": 52143054
+      "size_bytes": 52145817
     },
     {
       "path": "/usr/lib/jvm/zulu-17/lib/tzdb.dat",
-      "size_bytes": 103876
+      "size_bytes": 103988
     },
     {
       "path": "/usr/lib/jvm/zulu-17/man -> /usr/share/man",
@@ -1251,7 +1251,7 @@
     },
     {
       "path": "/usr/lib/jvm/zulu-17/release",
-      "size_bytes": 1294
+      "size_bytes": 1290
     },
     {
       "path": "/usr/share/licenses/zulu-17/java.base/ADDITIONAL_LICENSE_INFO",
@@ -1363,7 +1363,7 @@
     },
     {
       "path": "/usr/share/licenses/zulu-17/java.desktop/libpng.md",
-      "size_bytes": 7519
+      "size_bytes": 7556
     },
     {
       "path": "/usr/share/licenses/zulu-17/java.desktop/mesa3d.md",
@@ -2357,6 +2357,6 @@
     }
   ],
   "required_by": [],
-  "filename": "zulu-17-bin-17.0.21.0.3-1-x86_64.pkg.tar.zst",
-  "sha256": "077d0537ff0c3fc11ed5759bc9eb9cdb95e37bdca640bff0841e39da48f6b315"
+  "filename": "zulu-17-bin-17.0.21.1-1-x86_64.pkg.tar.zst",
+  "sha256": "edf13169cb5f87a4dda909bdeb19c4cfa1cfaa8fba919c223c3f9c1a06f8f0d1"
 }

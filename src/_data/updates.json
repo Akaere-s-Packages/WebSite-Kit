@@ -1,5 +1,10 @@
 [
   {
+    "name": "zulu-17-bin",
+    "version": "17.0.21.1-1",
+    "date": "2026-12-23T16:15:56Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.8.11-1",
     "date": "2026-12-23T08:14:16Z"
@@ -88,11 +93,6 @@
     "name": "opencode-bin",
     "version": "1.19.6-1",
     "date": "2026-11-17T14:08:32Z"
-  },
-  {
-    "name": "zulu-17-bin",
-    "version": "17.0.21.0.3-1",
-    "date": "2026-11-08T10:59:12Z"
   },
   {
     "name": "supergfxctl",
