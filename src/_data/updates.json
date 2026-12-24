@@ -1,5 +1,10 @@
 [
   {
+    "name": "infisical",
+    "version": "0.46.4-1",
+    "date": "2026-12-24T17:11:02Z"
+  },
+  {
     "name": "ddns-go-bin",
     "version": "6.18.4-1",
     "date": "2026-12-24T17:05:31Z"
@@ -92,11 +97,6 @@
   {
     "name": "mbw",
     "version": "2.0-1",
-    "date": "2026-12-24T12:10:59Z"
-  },
-  {
-    "name": "ladybird-bin",
-    "version": "2026.52.0-1",
     "date": "2026-12-24T12:10:59Z"
   }
 ]
