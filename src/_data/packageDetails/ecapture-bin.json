@@ -6,7 +6,7 @@
   "maintainer": "Glucy2",
   "submitter": "Glucy2",
   "votes": 1,
-  "popularity": 0.000006,
+  "popularity": 0.000005,
   "first_submitted": "2024-09-17T10:35:53Z",
   "description": "Capturing SSL/TLS plaintext without a CA certificate using eBPF. (Binary package from GitHub Releases)",
   "url": "https://ecapture.cc/",

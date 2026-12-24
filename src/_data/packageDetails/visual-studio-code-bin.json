@@ -14,9 +14,9 @@
     "custom: commercial"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/50495203487/job/155806426524",
-  "version": "1.151.1-1",
-  "last_updated": "2026-12-19T13:55:01Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51672967874/job/159729733706",
+  "version": "1.151.1-2",
+  "last_updated": "2026-12-24T21:54:32Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -45,7 +45,12 @@
       "repo": "core"
     },
     {
-      "name": "gcc-libs",
+      "name": "libgcc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libstdc++",
       "type": "depends",
       "repo": "core"
     },
@@ -13666,6 +13671,6 @@
     }
   ],
   "required_by": [],
-  "filename": "visual-studio-code-bin-1.151.1-1-x86_64.pkg.tar.zst",
-  "sha256": "ceafd31f1f9445e966c229805d7ffa1a0ccfc0fe98f719e663fa09804feba06c"
+  "filename": "visual-studio-code-bin-1.151.1-2-x86_64.pkg.tar.zst",
+  "sha256": "86a56bbee1b4c7b35da5d4bae69690a9f1212f735443562a3a2a3f72b89b0cc2"
 }
