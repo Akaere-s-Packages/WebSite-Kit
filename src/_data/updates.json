@@ -1,5 +1,10 @@
 [
   {
+    "name": "claude-code",
+    "version": "2.1.358-1",
+    "date": "2026-12-24T09:46:27Z"
+  },
+  {
     "name": "oh-my-pi-bin",
     "version": "19.8.12-1",
     "date": "2026-12-23T21:49:20Z"
@@ -8,11 +13,6 @@
     "name": "zulu-17-bin",
     "version": "17.0.21.1-1",
     "date": "2026-12-23T16:15:56Z"
-  },
-  {
-    "name": "claude-code",
-    "version": "2.1.357-1",
-    "date": "2026-12-23T08:09:11Z"
   },
   {
     "name": "pi",
