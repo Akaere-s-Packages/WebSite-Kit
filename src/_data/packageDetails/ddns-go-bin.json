@@ -21,54 +21,54 @@
       "name": "ddns-go.install"
     },
     {
-      "name": "ddns-go_6.18.3_linux_x86_64.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_x86_64.tar.gz"
+      "name": "ddns-go_6.18.4_linux_x86_64.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_x86_64.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_i386.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_i386.tar.gz"
+      "name": "ddns-go_6.18.4_linux_i386.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_i386.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_arm64.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_arm64.tar.gz"
+      "name": "ddns-go_6.18.4_linux_arm64.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_arm64.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_armv7.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_armv7.tar.gz"
+      "name": "ddns-go_6.18.4_linux_armv7.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_armv7.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_armv6.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_armv6.tar.gz"
+      "name": "ddns-go_6.18.4_linux_armv6.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_armv6.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_armv5.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_armv5.tar.gz"
+      "name": "ddns-go_6.18.4_linux_armv5.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_armv5.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_mips_hardfloat.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_mips_hardfloat.tar.gz"
+      "name": "ddns-go_6.18.4_linux_mips_hardfloat.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_mips_hardfloat.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_mipsle_hardfloat.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_mipsle_hardfloat.tar.gz"
+      "name": "ddns-go_6.18.4_linux_mipsle_hardfloat.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_mipsle_hardfloat.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_mips64_hardfloat.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_mips64_hardfloat.tar.gz"
+      "name": "ddns-go_6.18.4_linux_mips64_hardfloat.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_mips64_hardfloat.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_mips64le_hardfloat.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_mips64le_hardfloat.tar.gz"
+      "name": "ddns-go_6.18.4_linux_mips64le_hardfloat.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_mips64le_hardfloat.tar.gz"
     },
     {
-      "name": "ddns-go_6.18.3_linux_riscv64.tar.gz",
-      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.3/ddns-go_6.18.3_linux_riscv64.tar.gz"
+      "name": "ddns-go_6.18.4_linux_riscv64.tar.gz",
+      "url": "https://github.com/jeessy2/ddns-go/releases/download/v6.18.4/ddns-go_6.18.4_linux_riscv64.tar.gz"
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936349",
-  "version": "6.18.3-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51630232476/job/159587591514",
+  "version": "6.18.4-1",
+  "last_updated": "2026-12-24T17:05:31Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [],
   "package_size_bytes": 11709031,
@@ -86,6 +86,6 @@
       "size_bytes": 1062
     }
   ],
-  "filename": "ddns-go-bin-6.18.3-1-x86_64.pkg.tar.zst",
-  "sha256": "c0adf35683240e8135c0da2f211a4edfdc3e7c51e65d153431175e86aaef644f"
+  "filename": "ddns-go-bin-6.18.4-1-x86_64.pkg.tar.zst",
+  "sha256": "66312b9eff8be336db1ffb6b462c464479776be18ca882bd3c29cf4547164035"
 }

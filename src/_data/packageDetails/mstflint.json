@@ -11,8 +11,8 @@
   "description": "Open source version of MFT (Mellanox Firmware Tools)",
   "url": "https://github.com/Mellanox/mstflint",
   "licenses": [
-    "GPL2",
-    "custom:\"OpenIB.org BSD\""
+    "custom:\"OpenIB.org BSD\"",
+    "GPL2"
   ],
   "sources": [
     {

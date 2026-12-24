@@ -1,5 +1,10 @@
 [
   {
+    "name": "ddns-go-bin",
+    "version": "6.18.4-1",
+    "date": "2026-12-24T17:05:31Z"
+  },
+  {
     "name": "zensmu-bin",
     "version": "0.13.17-1",
     "date": "2026-12-24T12:10:59Z"
@@ -92,11 +97,6 @@
   {
     "name": "ladybird-bin",
     "version": "2026.52.0-1",
-    "date": "2026-12-24T12:10:59Z"
-  },
-  {
-    "name": "kimi-code",
-    "version": "2.6.2-1",
     "date": "2026-12-24T12:10:59Z"
   }
 ]
