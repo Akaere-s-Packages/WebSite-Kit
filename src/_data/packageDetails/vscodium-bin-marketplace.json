@@ -1,0 +1,54 @@
+{
+  "name": "vscodium-bin-marketplace",
+  "pkgbase": "vscodium-bin-marketplace",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Icelk",
+  "submitter": null,
+  "votes": 59,
+  "popularity": 1.461595,
+  "first_submitted": "2020-12-04T13:48:48Z",
+  "description": "Enable vscode marketplace in vscodium-bin",
+  "url": "https://marketplace.visualstudio.com/vscode",
+  "licenses": [
+    "unknown"
+  ],
+  "sources": [
+    {
+      "name": "vscodium-bin-marketplace.hook"
+    },
+    {
+      "name": "patch.py"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159422852179",
+  "version": "1.76.0-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "vscodium-bin",
+      "type": "depends",
+      "repo": "aur"
+    },
+    {
+      "name": "python",
+      "type": "depends",
+      "repo": "core"
+    }
+  ],
+  "package_size_bytes": 1380,
+  "files": [
+    {
+      "path": "/opt/vscodium-bin/resources/app/patch.py",
+      "size_bytes": 1146
+    },
+    {
+      "path": "/usr/share/libalpm/hooks/vscodium-bin-marketplace.hook",
+      "size_bytes": 234
+    }
+  ],
+  "filename": "vscodium-bin-marketplace-1.76.0-1-any.pkg.tar.zst",
+  "sha256": "88b6b3183e97119888cd80f7a2dfef17f0f661c25da263e6f410757646684524"
+}

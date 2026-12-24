@@ -1,0 +1,168 @@
+{
+  "name": "qtscrcpy",
+  "pkgbase": "qtscrcpy",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "xiota",
+  "submitter": "yochananmarqos",
+  "votes": 16,
+  "popularity": 0.05793,
+  "first_submitted": "2021-03-07T15:32:17Z",
+  "description": "Android real-time screencast control tool",
+  "url": "https://github.com/barry-ran/QtScrcpy",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "sources": [
+    {
+      "name": "qtscrcpy",
+      "url": "https://github.com/barry-ran/QtScrcpy.git#tag=v4.2.1"
+    },
+    {
+      "name": "qtscrcpycore",
+      "url": "https://github.com/barry-ran/QtScrcpyCore.git"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936586",
+  "version": "4.2.1-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "android-tools",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "qt6-multimedia",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "cmake",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "git",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "ninja",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "qt6-tools",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 14178296,
+  "files": [
+    {
+      "path": "/etc/qtscrcpy/config.ini",
+      "size_bytes": 983
+    },
+    {
+      "path": "/usr/bin/qtscrcpy",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/bin/sndcpy.sh -> /usr/lib/qtscrcpy/sndcpy.sh",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/QtScrcpy",
+      "size_bytes": 4108856
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/keymap/FRAG.json",
+      "size_bytes": 1969
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/keymap/gameforpeace.json",
+      "size_bytes": 4884
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/keymap/identityv.json",
+      "size_bytes": 3645
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/keymap/test.json",
+      "size_bytes": 522
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/keymap/tiktok.json",
+      "size_bytes": 907
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/scrcpy-server",
+      "size_bytes": 733706
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/sndcpy.apk",
+      "size_bytes": 95591
+    },
+    {
+      "path": "/usr/lib/qtscrcpy/sndcpy.sh",
+      "size_bytes": 1041
+    },
+    {
+      "path": "/usr/share/applications/qtscrcpy.desktop",
+      "size_bytes": 225
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/APPLE_SILICON_VIDEOTOOLBOX.md",
+      "size_bytes": 17165
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/DEVELOP.md",
+      "size_bytes": 12880
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/FAQ.md",
+      "size_bytes": 2426
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/KeyMapDes.md",
+      "size_bytes": 6001
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/KeyMapDes_zh.md",
+      "size_bytes": 5128
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/TODO.md",
+      "size_bytes": 1747
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/image/USB调试(安全设置).jpg",
+      "size_bytes": 145140
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/image/debug-keymap-pos.png",
+      "size_bytes": 798675
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/image/group-control.gif",
+      "size_bytes": 6374749
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/image/quickmirror.png",
+      "size_bytes": 1671487
+    },
+    {
+      "path": "/usr/share/doc/qtscrcpy/image/显示指针位置.jpg",
+      "size_bytes": 178547
+    },
+    {
+      "path": "/usr/share/pixmaps/qtscrcpy.png",
+      "size_bytes": 11965
+    }
+  ],
+  "filename": "qtscrcpy-4.2.1-1-x86_64.pkg.tar.zst",
+  "sha256": "d0c6358b865a27f1236f026da9547bfadec5603cd800b0decfe98b13c59125ee"
+}

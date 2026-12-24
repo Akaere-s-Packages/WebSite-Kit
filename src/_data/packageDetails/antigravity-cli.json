@@ -1,0 +1,60 @@
+{
+  "name": "antigravity-cli",
+  "pkgbase": "antigravity-cli",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "viridivn",
+  "submitter": "viridivn",
+  "votes": 41,
+  "popularity": 7.303172,
+  "first_submitted": "2026-05-19T21:02:28Z",
+  "description": "Google's agentic development platform (CLI companion)",
+  "url": "https://antigravity.google/product/antigravity-cli",
+  "licenses": [
+    "custom:proprietary"
+  ],
+  "sources": [
+    {
+      "name": "LICENSE"
+    },
+    {
+      "name": "antigravity-cli-1.6.4_4620199824064512-x86_64.tar.gz",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz"
+    },
+    {
+      "name": "antigravity-cli-1.6.4_4620199824064512-aarch64.tar.gz",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936275",
+  "version": "1.6.4_4620199824064512-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "antigravity",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "to authenticate and share session state from the desktop application"
+    }
+  ],
+  "package_size_bytes": 377485475,
+  "files": [
+    {
+      "path": "/usr/bin/agy",
+      "size_bytes": 377484264
+    },
+    {
+      "path": "/usr/share/licenses/antigravity-cli/LICENSE",
+      "size_bytes": 1211
+    }
+  ],
+  "filename": "antigravity-cli-1.6.4_4620199824064512-1-x86_64.pkg.tar.zst",
+  "sha256": "ed7c8198f98618e15dbeaedc3fb5a1b33ee483ea91ee235ef9b24f4eb3445446"
+}

@@ -1,0 +1,154 @@
+{
+  "name": "rayburst",
+  "pkgbase": "rayburst",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "lmartinez-dev",
+  "submitter": "lmartinez-dev",
+  "votes": 4,
+  "popularity": 0.079594,
+  "first_submitted": "2026-09-24T21:08:10Z",
+  "description": "A full-featured download manager rebuilt with Tauri 2, Vue 3, and Rust",
+  "url": "https://github.com/AnInsomniacy/rayburst",
+  "licenses": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "rayburst-4.1.4.tar.gz",
+      "url": "https://github.com/AnInsomniacy/rayburst/archive/v4.1.4.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936473",
+  "version": "4.1.4-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "cairo",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "gdk-pixbuf2",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "gtk3",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "hicolor-icon-theme",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libappindicator-gtk3",
+      "type": "depends",
+      "repo": "aur"
+    },
+    {
+      "name": "libsoup3",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "webkit2gtk-4.1",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "cargo",
+      "type": "makedepends",
+      "repo": "aur"
+    },
+    {
+      "name": "nodejs",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "pnpm",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "openssl",
+      "type": "makedepends",
+      "repo": "core"
+    },
+    {
+      "name": "appmenu-gtk-module",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 63085843,
+  "files": [
+    {
+      "path": "/usr/bin/aria2-next",
+      "size_bytes": 19248760
+    },
+    {
+      "path": "/usr/bin/rayburst",
+      "size_bytes": 34413264
+    },
+    {
+      "path": "/usr/bin/rayburst-browser-launcher",
+      "size_bytes": 522392
+    },
+    {
+      "path": "/usr/lib/Rayburst/data/bt-peer-blocklist.txt",
+      "size_bytes": 264185
+    },
+    {
+      "path": "/usr/lib/Rayburst/data/dbip-country-lite.mmdb",
+      "size_bytes": 8409235
+    },
+    {
+      "path": "/usr/lib/Rayburst/data/ed2k-bootstrap/nodes.dat",
+      "size_bytes": 6132
+    },
+    {
+      "path": "/usr/lib/Rayburst/data/ed2k-bootstrap/server.met",
+      "size_bytes": 1260
+    },
+    {
+      "path": "/usr/lib/Rayburst/gstreamer-1.0/libgsttauriasset.so",
+      "size_bytes": 194800
+    },
+    {
+      "path": "/usr/lib/Rayburst/native-messaging/manifests/chromium.json",
+      "size_bytes": 304
+    },
+    {
+      "path": "/usr/lib/Rayburst/native-messaging/manifests/firefox.json",
+      "size_bytes": 228
+    },
+    {
+      "path": "/usr/share/applications/Rayburst.desktop",
+      "size_bytes": 1990
+    },
+    {
+      "path": "/usr/share/icons/hicolor/128x128/apps/rayburst.png",
+      "size_bytes": 6843
+    },
+    {
+      "path": "/usr/share/icons/hicolor/256x256@2/apps/rayburst.png",
+      "size_bytes": 13960
+    },
+    {
+      "path": "/usr/share/icons/hicolor/32x32/apps/rayburst.png",
+      "size_bytes": 1413
+    },
+    {
+      "path": "/usr/share/licenses/rayburst/LICENSE",
+      "size_bytes": 1077
+    }
+  ],
+  "filename": "rayburst-4.1.4-1-x86_64.pkg.tar.zst",
+  "sha256": "2d89227031cd8e92050551a20e1bb3134e1a3f91cda98d7071f90326f6008af4"
+}

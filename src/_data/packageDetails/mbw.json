@@ -1,0 +1,43 @@
+{
+  "name": "mbw",
+  "pkgbase": "mbw",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "XNicON",
+  "submitter": "XNicON",
+  "votes": 2,
+  "popularity": 0.043471,
+  "first_submitted": "2024-01-19T09:10:10Z",
+  "description": "MBW determines the copy memory bandwidth available to userspace programs. Its simplistic approach models that of real applications. It is not tuned to extremes and it is not aware of hardware architecture, just like your average software package.",
+  "url": "https://github.com/raas/mbw",
+  "licenses": [
+    "GPLv3"
+  ],
+  "sources": [
+    {
+      "name": "v2.0.tar.gz",
+      "url": "https://github.com/raas/mbw/archive/refs/tags/v2.0.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936369",
+  "version": "2.0-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "make",
+      "type": "makedepends",
+      "repo": "core"
+    }
+  ],
+  "package_size_bytes": 14416,
+  "files": [
+    {
+      "path": "/usr/bin/mbw",
+      "size_bytes": 14416
+    }
+  ],
+  "filename": "mbw-2.0-1-x86_64.pkg.tar.zst",
+  "sha256": "f1c9a3af23a2f09b956f86b5a83733ee75807a352e2c43718b3cbd21fb3342d4"
+}

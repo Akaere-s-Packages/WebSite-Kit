@@ -1,0 +1,185 @@
+{
+  "name": "zensmu-bin",
+  "pkgbase": "zensmu-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "brauliobo",
+  "submitter": "brauliobo",
+  "votes": 0,
+  "popularity": 0,
+  "first_submitted": "2026-11-26T22:15:04Z",
+  "description": "Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry (prebuilt binary)",
+  "url": "https://github.com/brauliobo/zensmu",
+  "licenses": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "zensmu-bin-0.13.17-x86_64.tar.gz",
+      "url": "https://github.com/brauliobo/zensmu/releases/download/v0.13.17/zensmu-v0.13.17-x86_64-unknown-linux-gnu.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936669",
+  "version": "0.13.17-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "polkit",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "gcc-libs",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "dkms",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "automatically build and install bundled ryzen_smu kernel driver on package install/upgrade"
+    },
+    {
+      "name": "ryzen_smu-dkms-git",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "standalone AUR DKMS package for ryzen_smu (auto-detected and left untouched if installed)"
+    },
+    {
+      "name": "libglvnd",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "OpenGL support for zensmu-gui"
+    },
+    {
+      "name": "libxkbcommon",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "keyboard support for zensmu-gui on Wayland/X11"
+    },
+    {
+      "name": "wayland",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "native Wayland windowing for zensmu-gui"
+    },
+    {
+      "name": "libxcb",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "X11 windowing for zensmu-gui"
+    }
+  ],
+  "package_size_bytes": 24680597,
+  "files": [
+    {
+      "path": "/usr/bin/zensmu",
+      "size_bytes": 7780616
+    },
+    {
+      "path": "/usr/bin/zensmu-gui",
+      "size_bytes": 15778808
+    },
+    {
+      "path": "/usr/lib/systemd/system-sleep/zensmu-resume",
+      "size_bytes": 1144
+    },
+    {
+      "path": "/usr/lib/systemd/system/zensmu-apply.service",
+      "size_bytes": 2318
+    },
+    {
+      "path": "/usr/lib/systemd/system/zensmu-enforce.service",
+      "size_bytes": 1130
+    },
+    {
+      "path": "/usr/lib/systemd/user/zensmu-exporter.service",
+      "size_bytes": 386
+    },
+    {
+      "path": "/usr/lib/systemd/user/zensmu-record.service",
+      "size_bytes": 370
+    },
+    {
+      "path": "/usr/share/applications/zensmu-gui.desktop",
+      "size_bytes": 382
+    },
+    {
+      "path": "/usr/share/bash-completion/completions/zensmu",
+      "size_bytes": 273510
+    },
+    {
+      "path": "/usr/share/doc/zensmu-bin/README.md",
+      "size_bytes": 19395
+    },
+    {
+      "path": "/usr/share/fish/vendor_completions.d/zensmu.fish",
+      "size_bytes": 386596
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/zensmu.svg",
+      "size_bytes": 4125
+    },
+    {
+      "path": "/usr/share/licenses/zensmu-bin/LICENSE",
+      "size_bytes": 1073
+    },
+    {
+      "path": "/usr/share/man/man1/zensmu.1.gz",
+      "size_bytes": 2210
+    },
+    {
+      "path": "/usr/share/polkit-1/actions/org.zensmu.policy",
+      "size_bytes": 805
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/LICENSE",
+      "size_bytes": 18091
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/Makefile",
+      "size_bytes": 2247
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/VERSION",
+      "size_bytes": 6
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/dkms.conf",
+      "size_bytes": 199
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/drv.c",
+      "size_bytes": 32851
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/ryzen_smu_ioctl.h",
+      "size_bytes": 1156
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/smu.c",
+      "size_bytes": 22009
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/smu.h",
+      "size_bytes": 6604
+    },
+    {
+      "path": "/usr/share/zensmu/ryzen_smu-dkms/smu_platforms.h",
+      "size_bytes": 12153
+    },
+    {
+      "path": "/usr/share/zsh/site-functions/_zensmu",
+      "size_bytes": 332413
+    }
+  ],
+  "filename": "zensmu-bin-0.13.17-1-x86_64.pkg.tar.zst",
+  "sha256": "a84d35313c07bf518fb28e3c67eb67de641a54edb816ed5646cab02c095cec44"
+}

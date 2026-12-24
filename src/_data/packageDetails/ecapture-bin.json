@@ -1,0 +1,49 @@
+{
+  "name": "ecapture-bin",
+  "pkgbase": "ecapture-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Glucy2",
+  "submitter": "Glucy2",
+  "votes": 1,
+  "popularity": 0.000006,
+  "first_submitted": "2024-09-17T10:35:53Z",
+  "description": "Capturing SSL/TLS plaintext without a CA certificate using eBPF. (Binary package from GitHub Releases)",
+  "url": "https://ecapture.cc/",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "sources": [
+    {
+      "name": "ecapture-v2.12.2-linux-amd64.tar.gz",
+      "url": "https://github.com/gojue/ecapture/releases/download/v2.12.2/ecapture-v2.12.2-linux-amd64.tar.gz"
+    },
+    {
+      "name": "ecapture-v2.12.2-linux-arm64.tar.gz",
+      "url": "https://github.com/gojue/ecapture/releases/download/v2.12.2/ecapture-v2.12.2-linux-arm64.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936278",
+  "version": "2.12.2-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [],
+  "package_size_bytes": 26734954,
+  "files": [
+    {
+      "path": "/usr/bin/ecapture",
+      "size_bytes": 26704440
+    },
+    {
+      "path": "/usr/share/doc/ecapture/README.md",
+      "size_bytes": 19166
+    },
+    {
+      "path": "/usr/share/licenses/ecapture/LICENSE",
+      "size_bytes": 11348
+    }
+  ],
+  "filename": "ecapture-bin-2.12.2-1-x86_64.pkg.tar.zst",
+  "sha256": "b9b3a5f3c126dd627eac5ba6d092d8ad1aa30cf4b7697c8eafb77018ecbe1d65"
+}

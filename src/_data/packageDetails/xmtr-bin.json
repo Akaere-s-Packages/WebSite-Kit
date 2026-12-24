@@ -1,0 +1,101 @@
+{
+  "name": "xmtr-bin",
+  "pkgbase": "xmtr-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Glucy2",
+  "submitter": "Glucy2",
+  "votes": 0,
+  "popularity": 0,
+  "first_submitted": "2026-10-30T12:54:29Z",
+  "description": "Concurrent traceroute built on trippy that publishes routes, trace several targets at once and see every hop on a map.",
+  "url": "https://github.com/Alice39s/xmtr",
+  "licenses": [
+    "Apache-2.0",
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "xmtr-0.4.4-x86_64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-i686.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-i686-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-aarch64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-armv7h.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-armv7-unknown-linux-gnueabihf.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-armv6h.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-arm-unknown-linux-gnueabihf.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-riscv64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-riscv64gc-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-ppc64le.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-powerpc64le-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-ppc64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-powerpc64-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-s390x.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-s390x-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-sparc64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-sparc64-unknown-linux-gnu.tar.gz"
+    },
+    {
+      "name": "xmtr-0.4.4-loongarch64.tar.gz",
+      "url": "https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-loongarch64-unknown-linux-gnu.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936509",
+  "version": "0.4.4-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libcap",
+      "type": "makedepends",
+      "repo": "core"
+    }
+  ],
+  "package_size_bytes": 8367863,
+  "files": [
+    {
+      "path": "/usr/bin/xmtr",
+      "size_bytes": 8321288
+    },
+    {
+      "path": "/usr/share/doc/xmtr/README.md",
+      "size_bytes": 35787
+    },
+    {
+      "path": "/usr/share/licenses/xmtr-bin/LICENSE-APACHE",
+      "size_bytes": 9723
+    },
+    {
+      "path": "/usr/share/licenses/xmtr-bin/LICENSE-MIT",
+      "size_bytes": 1065
+    }
+  ],
+  "filename": "xmtr-bin-0.4.4-1-x86_64.pkg.tar.zst",
+  "sha256": "edcac73bd25391f1f6d26c2f81575d3d777ec83112a560973a60852a67872777"
+}

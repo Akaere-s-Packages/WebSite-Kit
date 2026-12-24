@@ -1,0 +1,4108 @@
+{
+  "name": "kimi-code",
+  "pkgbase": "kimi-code",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "alissonlauffer",
+  "submitter": "alissonlauffer",
+  "votes": 4,
+  "popularity": 0.390756,
+  "first_submitted": "2026-06-06T01:21:13Z",
+  "description": "The Starting Point for Next-Gen Agents",
+  "url": "https://github.com/MoonshotAI/kimi-code",
+  "licenses": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "kimi-code-2.6.2.tgz",
+      "url": "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-2.6.2.tgz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936293",
+  "version": "2.6.2-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "nodejs",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "npm",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 56397987,
+  "files": [
+    {
+      "path": "/usr/bin/kimi -> ../lib/node_modules/@moonshot-ai/kimi-code/dist/main.mjs",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/LICENSE",
+      "size_bytes": 1068
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/README.md",
+      "size_bytes": 3371
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/CodeBlockNode-dD2mr5Ou.js",
+      "size_bytes": 56909
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+      "size_bytes": 28076
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+      "size_bytes": 33516
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+      "size_bytes": 63632
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+      "size_bytes": 12368
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+      "size_bytes": 7716
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+      "size_bytes": 6912
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+      "size_bytes": 7656
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+      "size_bytes": 6908
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+      "size_bytes": 12344
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+      "size_bytes": 19584
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+      "size_bytes": 13296
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+      "size_bytes": 11348
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+      "size_bytes": 19572
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+      "size_bytes": 11316
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+      "size_bytes": 13208
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+      "size_bytes": 25324
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+      "size_bytes": 29912
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+      "size_bytes": 51336
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+      "size_bytes": 16780
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+      "size_bytes": 32968
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+      "size_bytes": 19412
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+      "size_bytes": 33580
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+      "size_bytes": 19676
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+      "size_bytes": 16988
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "size_bytes": 26272
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+      "size_bytes": 30772
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+      "size_bytes": 53580
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+      "size_bytes": 31196
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+      "size_bytes": 16400
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+      "size_bytes": 18668
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+      "size_bytes": 18748
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+      "size_bytes": 31308
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "size_bytes": 16440
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+      "size_bytes": 24504
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+      "size_bytes": 12216
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+      "size_bytes": 14408
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+      "size_bytes": 12028
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+      "size_bytes": 14112
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+      "size_bytes": 22364
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+      "size_bytes": 19436
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+      "size_bytes": 12316
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+      "size_bytes": 10344
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+      "size_bytes": 16648
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+      "size_bytes": 9644
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Script-Regular-D5yQViql.woff",
+      "size_bytes": 10588
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size1-Regular-C195tn64.woff",
+      "size_bytes": 6496
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+      "size_bytes": 12228
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "size_bytes": 5468
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+      "size_bytes": 11508
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+      "size_bytes": 5208
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+      "size_bytes": 6188
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+      "size_bytes": 4420
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+      "size_bytes": 7588
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+      "size_bytes": 5980
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+      "size_bytes": 10364
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+      "size_bytes": 4928
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+      "size_bytes": 16028
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+      "size_bytes": 13568
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+      "size_bytes": 27556
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/PreCodeBlock-CncuAyD7.js",
+      "size_bytes": 20593
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/Tooltip-Dsh71W5b.js",
+      "size_bytes": 4157
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/abap-BdImnpbu.js",
+      "size_bytes": 15852
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/abnfDiagram-VRR7QNED-CJZC9dED.js",
+      "size_bytes": 1789
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/abnfDiagram-VRR7QNED-DwcqZrYW.js",
+      "size_bytes": 1809
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/actionscript-3-CoDkCxhg.js",
+      "size_bytes": 15205
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ada-bCR0ucgS.js",
+      "size_bytes": 48082
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/addon-fit-DOCEibfw.js",
+      "size_bytes": 1575
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/andromeeda-C4gqWexZ.js",
+      "size_bytes": 9015
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/angular-html-DA-rfuFy.js",
+      "size_bytes": 24287
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/angular-ts-BrjP3tb8.js",
+      "size_bytes": 183820
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/apache-Pmp26Uib.js",
+      "size_bytes": 12456
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/apex-Dqspr-GT.js",
+      "size_bytes": 47774
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/apl-CORt7UWP.js",
+      "size_bytes": 24039
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/applescript-Co6uUVPk.js",
+      "size_bytes": 29571
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ara-BRHolxvo.js",
+      "size_bytes": 6362
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/arc-BIrIdfqr.js",
+      "size_bytes": 3426
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/arc-Bh_RIraT.js",
+      "size_bytes": 3447
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/architectureDiagram-ZJ3FMSHR-CjznQp2V.js",
+      "size_bytes": 151359
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/architectureDiagram-ZJ3FMSHR-Dmu6U5j9.js",
+      "size_bytes": 151328
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/asciidoc-Ve4PFQV2.js",
+      "size_bytes": 131527
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/asm-D_Q5rh1f.js",
+      "size_bytes": 40717
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/astro-HNnZUWAn.js",
+      "size_bytes": 24008
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/aurora-x-D-2ljcwZ.js",
+      "size_bytes": 13659
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/awk-DMzUqQB5.js",
+      "size_bytes": 5461
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ayu-dark-DYE7WIF3.js",
+      "size_bytes": 20081
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ayu-light-BA47KaF1.js",
+      "size_bytes": 20152
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ayu-mirage-32ctXXKs.js",
+      "size_bytes": 20085
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ballerina-BFfxhgS-.js",
+      "size_bytes": 58693
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/bat-BkioyH1T.js",
+      "size_bytes": 12888
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/beancount-k_qm7-4y.js",
+      "size_bytes": 10373
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/berry-uYugtg8r.js",
+      "size_bytes": 3005
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/bibtex-CHM0blh-.js",
+      "size_bytes": 4795
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/bicep-Bmn6On1c.js",
+      "size_bytes": 5382
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/bird2-BIv1doCn.js",
+      "size_bytes": 22943
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/blade-2xfisSek.js",
+      "size_bytes": 104981
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/blockDiagram-677ZJIJ3-COOJd_Qw.js",
+      "size_bytes": 73740
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/blockDiagram-677ZJIJ3-Ocw2VvH0.js",
+      "size_bytes": 73763
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/bsl-BO_Y6i37.js",
+      "size_bytes": 33867
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/c-BIGW1oBm.js",
+      "size_bytes": 72113
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/c3-MRO5bC_T.js",
+      "size_bytes": 26976
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/c4Diagram-LMCZKHZV-BBbSgEmy.js",
+      "size_bytes": 69920
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/c4Diagram-LMCZKHZV-D9dIBJCg.js",
+      "size_bytes": 69940
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cadence-Bv_4Rxtq.js",
+      "size_bytes": 23669
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cairo-KRGpt6FW.js",
+      "size_bytes": 2936
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/catppuccin-frappe-DFWUc33u.js",
+      "size_bytes": 47258
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/catppuccin-latte-C9dUb6Cb.js",
+      "size_bytes": 47256
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/catppuccin-macchiato-DQyhUUbL.js",
+      "size_bytes": 47263
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/catppuccin-mocha-D87Tk5Gz.js",
+      "size_bytes": 47255
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/channel-Bfb8nFlj.js",
+      "size_bytes": 113
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/channel-CaU-3qXj.js",
+      "size_bytes": 123
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-2Q5K7J3B-DzU6gBth.js",
+      "size_bytes": 203
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-2Q5K7J3B-HpVzXVHt.js",
+      "size_bytes": 195
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-32BRIVSS-Dvm33eUZ.js",
+      "size_bytes": 1891
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-32BRIVSS-epXLLL4f.js",
+      "size_bytes": 1883
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-5VM5RSS4-DEDpbqeP.js",
+      "size_bytes": 366
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-5VM5RSS4-D_-fS_fu.js",
+      "size_bytes": 374
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-EX3LRPZG-8FB3nzxX.js",
+      "size_bytes": 38134
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-EX3LRPZG-BkihZWyS.js",
+      "size_bytes": 38128
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-JWPE2WC7-K16PVern.js",
+      "size_bytes": 235
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-JWPE2WC7-NlXXN-BM.js",
+      "size_bytes": 227
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-MOJQB5TN-Dk056XM2.js",
+      "size_bytes": 15741
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-MOJQB5TN-P-UWw1xZ.js",
+      "size_bytes": 15733
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-RYQCIY6F-BQRhK4dT.js",
+      "size_bytes": 7089
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-RYQCIY6F-CG2Rkh0F.js",
+      "size_bytes": 7081
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-V7JOEXUC-CVsP5iSt.js",
+      "size_bytes": 49179
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-V7JOEXUC-Hvv4JzpK.js",
+      "size_bytes": 49185
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-VR4S4FIN-BMsdepdX.js",
+      "size_bytes": 506
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-VR4S4FIN-DyQqumpX.js",
+      "size_bytes": 514
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-XXDRQBXY-DD7tLgO5.js",
+      "size_bytes": 235
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/chunk-XXDRQBXY-DIG3diJW.js",
+      "size_bytes": 243
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/clarity-D53aC0YG.js",
+      "size_bytes": 14275
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/classDiagram-OUVF2IWQ-Bm5fzWHk.js",
+      "size_bytes": 467
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/classDiagram-OUVF2IWQ-M3sHTXov.js",
+      "size_bytes": 447
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/classDiagram-v2-EOCWNBFH-Bm5fzWHk.js",
+      "size_bytes": 467
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/classDiagram-v2-EOCWNBFH-M3sHTXov.js",
+      "size_bytes": 447
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/clojure-P80f7IUj.js",
+      "size_bytes": 6413
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cmake-D1j8_8rp.js",
+      "size_bytes": 9855
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cobol-nBiQ_Alo.js",
+      "size_bytes": 39129
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/codeowners-Bp6g37R7.js",
+      "size_bytes": 547
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/codeql-DsOJ9woJ.js",
+      "size_bytes": 26883
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/coffee-Ch7k5sss.js",
+      "size_bytes": 27422
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/common-lisp-Cg-RD9OK.js",
+      "size_bytes": 22581
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/coq-DkFqJrB1.js",
+      "size_bytes": 5526
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cose-bilkent-JH36ORCC-DnquxXxx.js",
+      "size_bytes": 81697
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cose-bilkent-JH36ORCC-DtaWDLTi.js",
+      "size_bytes": 81671
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cpp-UfJy6YNI.js",
+      "size_bytes": 626081
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/crystal-DGywbUpC.js",
+      "size_bytes": 29388
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/csharp-DSvCPggb.js",
+      "size_bytes": 90189
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/css-CLj8gQPS.js",
+      "size_bytes": 49041
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/csv-fuZLfV_i.js",
+      "size_bytes": 1143
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cue-D82EKSYY.js",
+      "size_bytes": 16204
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cynefin-VYW2F7L2-C-EfYT07.js",
+      "size_bytes": 685887
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cynefin-VYW2F7L2-DwFKh0-J.js",
+      "size_bytes": 687996
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cynefinDiagram-TSTJHNR4-BQ71O6Hg.js",
+      "size_bytes": 10077
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cynefinDiagram-TSTJHNR4-BepDd5XP.js",
+      "size_bytes": 10097
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cypher-COkxafJQ.js",
+      "size_bytes": 5956
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/cytoscape.esm-OyMbaexL.js",
+      "size_bytes": 443688
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/d-85-TOEBH.js",
+      "size_bytes": 43795
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/d2_markstream-vue-yoD6TSFD.js",
+      "size_bytes": 33
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dagre-VKFMJZFB-DkhizOKY.js",
+      "size_bytes": 8576
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dagre-VKFMJZFB-pOy47zTo.js",
+      "size_bytes": 8596
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dark-plus-C3mMm8J8.js",
+      "size_bytes": 9097
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dart-bE4Kk8sk.js",
+      "size_bytes": 8623
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dax-CEL-wOlO.js",
+      "size_bytes": 5365
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/defaultLocale-CCNgq9ws.js",
+      "size_bytes": 4686
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/defaultLocale-DX6XiGOO.js",
+      "size_bytes": 4688
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/desktop-BmXAJ9_W.js",
+      "size_bytes": 1833
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-FQU43EPY-B-gwgIvJ.js",
+      "size_bytes": 10718
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-FQU43EPY-COODQLla.js",
+      "size_bytes": 10738
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-G47NLZAW-CidsKRjR.js",
+      "size_bytes": 15955
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-G47NLZAW-CvD1s5f3.js",
+      "size_bytes": 15933
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-NH7WQ7WH-B-uTfbAu.js",
+      "size_bytes": 4213
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-NH7WQ7WH-CDCGorvP.js",
+      "size_bytes": 4193
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-OA4YK3LP-BdAbVrin.js",
+      "size_bytes": 8309
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-OA4YK3LP-DIihsF5s.js",
+      "size_bytes": 8334
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-WEI45ONY-DPhEU-_C.js",
+      "size_bytes": 5925
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diagram-WEI45ONY-fzoSDldI.js",
+      "size_bytes": 5910
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/diff-D97Zzqfu.js",
+      "size_bytes": 2569
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/docker-BcOcwvcX.js",
+      "size_bytes": 1741
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dotenv-Da5cRb03.js",
+      "size_bytes": 1422
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dracula-BzJJZx-M.js",
+      "size_bytes": 21066
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dracula-soft-BXkSAIEj.js",
+      "size_bytes": 21076
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/dream-maker-BtqSS_iP.js",
+      "size_bytes": 10469
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ebnfDiagram-CCIWWBDH-B7l5T4Mx.js",
+      "size_bytes": 2005
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ebnfDiagram-CCIWWBDH-COHiNk9f.js",
+      "size_bytes": 1985
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/edge-FbVlp4U3.js",
+      "size_bytes": 2363
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/elixir-CkH2-t6x.js",
+      "size_bytes": 16321
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/elm-DbKCFpqz.js",
+      "size_bytes": 10968
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/emacs-lisp-CXvaQtF9.js",
+      "size_bytes": 779880
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/erDiagram-Q63AITRT-BQudPMEJ.js",
+      "size_bytes": 27096
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/erDiagram-Q63AITRT-BSjlDjqv.js",
+      "size_bytes": 27076
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/erb-Dm6A9KJ5.js",
+      "size_bytes": 2607
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/erlang-DsQrWhSR.js",
+      "size_bytes": 37480
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/everforest-dark-BgDCqdQA.js",
+      "size_bytes": 53745
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/everforest-light-C8M2exoo.js",
+      "size_bytes": 53748
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/extended-p72mFE2C.js",
+      "size_bytes": 21094
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fennel-BYunw83y.js",
+      "size_bytes": 4768
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fish-BvzEVeQv.js",
+      "size_bytes": 13038
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/floating-ui.dom-xGUaHE3m.js",
+      "size_bytes": 22112
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/flowDiagram-23GEKE2U-59O3RlhF.js",
+      "size_bytes": 60712
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/flowDiagram-23GEKE2U-DXiygPDp.js",
+      "size_bytes": 60654
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fluent-C4IJs8-o.js",
+      "size_bytes": 3610
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fortran-fixed-form-CkoXwp7k.js",
+      "size_bytes": 1665
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fortran-free-form-BxgE0vQu.js",
+      "size_bytes": 88969
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/fsharp-CXgrBDvD.js",
+      "size_bytes": 25305
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ganttDiagram-NO4QXBWP-BIUgGX1M.js",
+      "size_bytes": 69629
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ganttDiagram-NO4QXBWP-htKY6_kz.js",
+      "size_bytes": 69691
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gdresource-BOOCDP_w.js",
+      "size_bytes": 5285
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gdscript-C5YyOfLZ.js",
+      "size_bytes": 18992
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gdshader-DkwncUOv.js",
+      "size_bytes": 6326
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/genie-D0YGMca9.js",
+      "size_bytes": 3356
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gherkin-DyxjwDmM.js",
+      "size_bytes": 11946
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/git-commit-F4YmCXRG.js",
+      "size_bytes": 1230
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/git-rebase-r7XF79zn.js",
+      "size_bytes": 983
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gitGraphDiagram-IHSO6WYX-CSxhzmKP.js",
+      "size_bytes": 29397
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gitGraphDiagram-IHSO6WYX-DZQTMosn.js",
+      "size_bytes": 29417
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-dark-DHJKELXO.js",
+      "size_bytes": 11405
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-dark-default-Cuk6v7N8.js",
+      "size_bytes": 14435
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-dark-dimmed-DH5Ifo-i.js",
+      "size_bytes": 14433
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-dark-high-contrast-E3gJ1_iC.js",
+      "size_bytes": 14595
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-light-DAi9KRSo.js",
+      "size_bytes": 11184
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-light-default-D7oLnXFd.js",
+      "size_bytes": 14156
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/github-light-high-contrast-BfjtVDDH.js",
+      "size_bytes": 14275
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gleam-BspZqrRM.js",
+      "size_bytes": 2577
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/glimmer-js-ByusRIyA.js",
+      "size_bytes": 20071
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/glimmer-ts-BfAWNZQY.js",
+      "size_bytes": 20071
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/glsl-DplSGwfg.js",
+      "size_bytes": 3634
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gn-n2N0HUVH.js",
+      "size_bytes": 4002
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gnuplot-DdkO51Og.js",
+      "size_bytes": 14783
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/go-C27-OAKa.js",
+      "size_bytes": 46818
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/graph-CAUpWmoK.js",
+      "size_bytes": 23924
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/graph-DOmOIIwC.js",
+      "size_bytes": 23924
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/graphql-ChdNCCLP.js",
+      "size_bytes": 18002
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/groovy-gcz8RCvz.js",
+      "size_bytes": 19179
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-dark-hard-CFHQjOhq.js",
+      "size_bytes": 22633
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-dark-medium-GsRaNv29.js",
+      "size_bytes": 22637
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-dark-soft-CVdnzihN.js",
+      "size_bytes": 22633
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-light-hard-CH1njM8p.js",
+      "size_bytes": 22636
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-light-medium-DRw_LuNl.js",
+      "size_bytes": 22640
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/gruvbox-light-soft-hJgmCMqR.js",
+      "size_bytes": 22636
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hack-DbPARsA_.js",
+      "size_bytes": 81109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/haml-D5jkg6IW.js",
+      "size_bytes": 8263
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/handlebars-BpdQsYii.js",
+      "size_bytes": 12150
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/haskell-Df6bDoY_.js",
+      "size_bytes": 41490
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/haxe-CzTSHFRz.js",
+      "size_bytes": 35164
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hcl-BWvSN4gD.js",
+      "size_bytes": 10053
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hjson-D5-asLiD.js",
+      "size_bytes": 12053
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hlsl-D3lLCCz7.js",
+      "size_bytes": 7264
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/horizon-BUw7H-hv.js",
+      "size_bytes": 8780
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/horizon-bright-CUuTKBJd.js",
+      "size_bytes": 8787
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/houston-DnULxvSX.js",
+      "size_bytes": 35422
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/html-derivative-DlHx6ybY.js",
+      "size_bytes": 900
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/html-pp8916En.js",
+      "size_bytes": 57247
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/http-jrhK8wxY.js",
+      "size_bytes": 4549
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hurl-irOxFIW8.js",
+      "size_bytes": 3652
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hxml-Bvhsp5Yf.js",
+      "size_bytes": 1743
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/hy-DFXneXwc.js",
+      "size_bytes": 2648
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/imba-DGztddWO.js",
+      "size_bytes": 49930
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index-BNG6LZmM.js",
+      "size_bytes": 4129110
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index-C5NCbjuz.js",
+      "size_bytes": 159254
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index-Cc7TWn-_.js",
+      "size_bytes": 356728
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index-DTeGWdC0.css",
+      "size_bytes": 690280
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index10-C1mvOdFe.js",
+      "size_bytes": 40706
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index5-HRiK6xvT.js",
+      "size_bytes": 5602
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index6-B1JdBKbl.js",
+      "size_bytes": 3632
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index8-nEDAaFzj.js",
+      "size_bytes": 27255
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/index9-aONqlpjR.js",
+      "size_bytes": 14005
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/infoDiagram-FWYZ7A6U-Be6mAZmL.js",
+      "size_bytes": 587
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/infoDiagram-FWYZ7A6U-CWo8K1xi.js",
+      "size_bytes": 567
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ini-BEwlwnbL.js",
+      "size_bytes": 1525
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/init-Gi6I4Gst.js",
+      "size_bytes": 147
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ishikawaDiagram-FXEZZL3T-CDU07xJY.js",
+      "size_bytes": 17448
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ishikawaDiagram-FXEZZL3T-DKm3H0T4.js",
+      "size_bytes": 17469
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/java-CylS5w8V.js",
+      "size_bytes": 27219
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/javascript-wDzz0qaB.js",
+      "size_bytes": 174827
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-cyrillic-wght-italic-CfQkWpeR.woff2",
+      "size_bytes": 13352
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+      "size_bytes": 12108
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-greek-wght-italic-Dmq-fBVQ.woff2",
+      "size_bytes": 9548
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+      "size_bytes": 9004
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-latin-ext-wght-italic-BrDczivE.woff2",
+      "size_bytes": 16520
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+      "size_bytes": 15196
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-latin-wght-italic-B2M6KQje.woff2",
+      "size_bytes": 42964
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "size_bytes": 40404
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-vietnamese-wght-italic-Dcombn6O.woff2",
+      "size_bytes": 8056
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
+      "size_bytes": 7504
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jinja-f2NsQr07.js",
+      "size_bytes": 5685
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jison-wvAkD_A8.js",
+      "size_bytes": 9690
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/journeyDiagram-5HDEW3XC-2Lme1wxE.js",
+      "size_bytes": 23570
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/journeyDiagram-5HDEW3XC-3dD9Ti8S.js",
+      "size_bytes": 23550
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/json-Cp-IABpG.js",
+      "size_bytes": 2824
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/json5-C9tS-k6U.js",
+      "size_bytes": 3254
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jsonc-Des-eS-w.js",
+      "size_bytes": 3109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jsonl-DcaNXYhu.js",
+      "size_bytes": 3011
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jsonnet-DFQXde-d.js",
+      "size_bytes": 3618
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jssm-C2t-YnRu.js",
+      "size_bytes": 2238
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/jsx-g9-lgVsj.js",
+      "size_bytes": 177792
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/julia-D7OTSIA_.js",
+      "size_bytes": 31076
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/just-CUsbIsdP.js",
+      "size_bytes": 11210
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kanagawa-dragon-CkXjmgJE.js",
+      "size_bytes": 17127
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kanagawa-lotus-CfQXZHmo.js",
+      "size_bytes": 17126
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kanagawa-wave-DWedfzmr.js",
+      "size_bytes": 17123
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kanban-definition-HUTT4EX6-C6jIGqYx.js",
+      "size_bytes": 20271
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kanban-definition-HUTT4EX6-C8JOdZEg.js",
+      "size_bytes": 20295
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/katex-DnlPpQZa.js",
+      "size_bytes": 260006
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/katex-HP8lGamR.js",
+      "size_bytes": 261313
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/katexRenderer.worker-CO_gEm4q.js",
+      "size_bytes": 294149
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kdl-DV7GczEv.js",
+      "size_bytes": 3629
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kotlin-BdnUsdx6.js",
+      "size_bytes": 8785
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/kusto-wEQ09or8.js",
+      "size_bytes": 15173
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/laserwave-DUszq2jm.js",
+      "size_bytes": 11499
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/latex-CaSxy8MP.js",
+      "size_bytes": 72902
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/layout-CvP6o9AK.js",
+      "size_bytes": 30997
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/layout-D-LzfAck.js",
+      "size_bytes": 30997
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/layout-DcalC1b9.js",
+      "size_bytes": 47929
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/lean-BZvkOJ9d.js",
+      "size_bytes": 5784
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/less-B1dDrJ26.js",
+      "size_bytes": 97633
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/light-plus-B7mTdjB0.js",
+      "size_bytes": 9941
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/linear-BkPlNeGM.js",
+      "size_bytes": 5661
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/linear-XyiJKSm3.js",
+      "size_bytes": 5669
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/liquid-C0sCDyMI.js",
+      "size_bytes": 18089
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/llvm-DjAJT7YJ.js",
+      "size_bytes": 5050
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/log-2UxHyX5q.js",
+      "size_bytes": 2852
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/logo-BtOb2qkB.js",
+      "size_bytes": 3127
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/lua-BaeVxFsk.js",
+      "size_bytes": 15535
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/luau-KW6xsasC.js",
+      "size_bytes": 15628
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/make-CHLpvVh8.js",
+      "size_bytes": 8961
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/map-CWKZqZjr.js",
+      "size_bytes": 5070
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/map-DxJ2ADlA.js",
+      "size_bytes": 5070
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/markdown-Cvjx9yec.js",
+      "size_bytes": 59335
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/marko-DjSrsDqO.js",
+      "size_bytes": 25479
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/markstream-DhxZ3X6H.js",
+      "size_bytes": 28805
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/material-theme-D5KoaKCx.js",
+      "size_bytes": 18615
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/material-theme-darker-BfHTSMKl.js",
+      "size_bytes": 18629
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/material-theme-lighter-B0m2ddpp.js",
+      "size_bytes": 18634
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/material-theme-ocean-CyktbL80.js",
+      "size_bytes": 18629
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/material-theme-palenight-Csfq5Kiy.js",
+      "size_bytes": 18635
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/matlab-D7o27uSR.js",
+      "size_bytes": 16086
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mdc-DTYItulj.js",
+      "size_bytes": 19632
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mdx-Cmh6b_Ma.js",
+      "size_bytes": 136114
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mermaid-mWjccvbQ.js",
+      "size_bytes": 29511
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mermaid.core-De-k0tHu.js",
+      "size_bytes": 621884
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mermaidParser.worker-BFSlSHEW.js",
+      "size_bytes": 618968
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mhchem-DtR62fUK.js",
+      "size_bytes": 33275
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/min-dark-CafNBF8u.js",
+      "size_bytes": 6291
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/min-light-CTRr51gU.js",
+      "size_bytes": 6969
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mindmap-definition-LN4V7U3C-BbJ0WC6D.js",
+      "size_bytes": 22573
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mindmap-definition-LN4V7U3C-HVS3CO3N.js",
+      "size_bytes": 23154
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mipsasm-CKIfxQSi.js",
+      "size_bytes": 3259
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/mojo-rZm6bMo-.js",
+      "size_bytes": 69799
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/monokai-D4h5O-jR.js",
+      "size_bytes": 7884
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/moonbit-_H4v1dQx.js",
+      "size_bytes": 5900
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/move-IF9eRakj.js",
+      "size_bytes": 17505
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/narrat-DRg8JJMk.js",
+      "size_bytes": 3672
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nextflow-C-mBbutL.js",
+      "size_bytes": 4510
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nextflow-groovy-vE_lwT2v.js",
+      "size_bytes": 10438
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nginx-BpAMiNFr.js",
+      "size_bytes": 35374
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/night-owl-C39BiMTA.js",
+      "size_bytes": 28913
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/night-owl-light-CMTm3GFP.js",
+      "size_bytes": 25902
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nim-BIad80T-.js",
+      "size_bytes": 22460
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nix-CwoSXNpI.js",
+      "size_bytes": 15511
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nord-Ddv68eIx.js",
+      "size_bytes": 26723
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-100-wght-normal-DluiXYzi.woff2",
+      "size_bytes": 64376
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-101-wght-normal-CPkZHnw0.woff2",
+      "size_bytes": 58028
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-102-wght-normal-gzIulUH6.woff2",
+      "size_bytes": 60516
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-103-wght-normal-CJfSBxFo.woff2",
+      "size_bytes": 63732
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-104-wght-normal-B3QMglgE.woff2",
+      "size_bytes": 61404
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-105-wght-normal-xXh_OMfk.woff2",
+      "size_bytes": 61612
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-106-wght-normal-B9n3jMjP.woff2",
+      "size_bytes": 62444
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-107-wght-normal-D7fvVprN.woff2",
+      "size_bytes": 60828
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-108-wght-normal-J0_LhxVo.woff2",
+      "size_bytes": 64340
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-109-wght-normal-Dsp-De_0.woff2",
+      "size_bytes": 60208
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-110-wght-normal-DE_6NUrb.woff2",
+      "size_bytes": 61188
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-111-wght-normal-C4S-TlTn.woff2",
+      "size_bytes": 62400
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-112-wght-normal-BcFuP3w6.woff2",
+      "size_bytes": 57460
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-113-wght-normal-Dk932kmj.woff2",
+      "size_bytes": 58428
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-114-wght-normal-CO_5Xo-i.woff2",
+      "size_bytes": 57740
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-115-wght-normal-BWy07H14.woff2",
+      "size_bytes": 56264
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-116-wght-normal-B4HVAfHo.woff2",
+      "size_bytes": 52796
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-117-wght-normal-siZzFqgK.woff2",
+      "size_bytes": 52228
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-118-wght-normal-xhBB7f6V.woff2",
+      "size_bytes": 45992
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-119-wght-normal-Ck_g2FGz.woff2",
+      "size_bytes": 76324
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-21-wght-normal-D0x9-yBt.woff2",
+      "size_bytes": 11276
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-22-wght-normal-BBUVTShg.woff2",
+      "size_bytes": 65220
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-23-wght-normal-Du1oYWkE.woff2",
+      "size_bytes": 56700
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-24-wght-normal-CmWjJ0gt.woff2",
+      "size_bytes": 62552
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-25-wght-normal-BFHiqilg.woff2",
+      "size_bytes": 58224
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-26-wght-normal-C0sF2Z2f.woff2",
+      "size_bytes": 50744
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-27-wght-normal-COFdrquJ.woff2",
+      "size_bytes": 47324
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-28-wght-normal-DMgdNu1o.woff2",
+      "size_bytes": 50016
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-29-wght-normal-Cmq8em30.woff2",
+      "size_bytes": 53848
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-30-wght-normal-CZWqZ3yU.woff2",
+      "size_bytes": 54416
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-31-wght-normal-Wfi_lutW.woff2",
+      "size_bytes": 47084
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-32-wght-normal-BRJQ4PY5.woff2",
+      "size_bytes": 52368
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-33-wght-normal-CUVQXNAJ.woff2",
+      "size_bytes": 47332
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-34-wght-normal-Bspba0wC.woff2",
+      "size_bytes": 46748
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-35-wght-normal-K8fX_YPG.woff2",
+      "size_bytes": 50464
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-36-wght-normal-CkITyjoT.woff2",
+      "size_bytes": 41692
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-37-wght-normal-WCZ2zfEe.woff2",
+      "size_bytes": 53356
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-38-wght-normal-DeM7CUce.woff2",
+      "size_bytes": 54424
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-39-wght-normal-BMZNLWQU.woff2",
+      "size_bytes": 51616
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-40-wght-normal-BQ5xpS5j.woff2",
+      "size_bytes": 46432
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-41-wght-normal-Hthm7FFi.woff2",
+      "size_bytes": 36284
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-42-wght-normal-eaS2gKds.woff2",
+      "size_bytes": 45432
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-43-wght-normal-o-T53XXV.woff2",
+      "size_bytes": 46488
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-44-wght-normal-BJH5J4Ez.woff2",
+      "size_bytes": 54096
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-45-wght-normal-BKuxSCOJ.woff2",
+      "size_bytes": 67436
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-46-wght-normal-BR_5Mu6e.woff2",
+      "size_bytes": 57520
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-47-wght-normal-CyY7gKNX.woff2",
+      "size_bytes": 55972
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-48-wght-normal-BNMfTR6k.woff2",
+      "size_bytes": 50616
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-49-wght-normal-DX-0y7wg.woff2",
+      "size_bytes": 52768
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-5-wght-normal-CfWugllB.woff2",
+      "size_bytes": 20044
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-50-wght-normal-DAOGW-Dr.woff2",
+      "size_bytes": 45724
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-51-wght-normal-BlFLOjcP.woff2",
+      "size_bytes": 41476
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-52-wght-normal-OZjrybnw.woff2",
+      "size_bytes": 51772
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-53-wght-normal-CwyWNT6x.woff2",
+      "size_bytes": 43284
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-54-wght-normal-DM0nRe18.woff2",
+      "size_bytes": 51816
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-55-wght-normal-DBK2wUOR.woff2",
+      "size_bytes": 47948
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-56-wght-normal-C-VKK1LS.woff2",
+      "size_bytes": 53332
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-57-wght-normal-Cdbfh5kq.woff2",
+      "size_bytes": 55348
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-58-wght-normal-CflMKARZ.woff2",
+      "size_bytes": 57468
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-59-wght-normal-BS4Kwzxx.woff2",
+      "size_bytes": 47504
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-6-wght-normal-ChnZIQfQ.woff2",
+      "size_bytes": 11388
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-60-wght-normal-B7QOYsXJ.woff2",
+      "size_bytes": 41300
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-61-wght-normal-C8JjQS7w.woff2",
+      "size_bytes": 45096
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-62-wght-normal-bS4wq1Gg.woff2",
+      "size_bytes": 58956
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-63-wght-normal-BJr8P-OB.woff2",
+      "size_bytes": 49052
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-64-wght-normal-DVB11t7j.woff2",
+      "size_bytes": 41408
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-65-wght-normal-DMPCXBvK.woff2",
+      "size_bytes": 41392
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-66-wght-normal-BobaG10V.woff2",
+      "size_bytes": 52620
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-67-wght-normal-Dzk7WhCR.woff2",
+      "size_bytes": 52464
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-68-wght-normal-DGbCD9xu.woff2",
+      "size_bytes": 41380
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-69-wght-normal-Ctrv1EqA.woff2",
+      "size_bytes": 55520
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-70-wght-normal-RgTO941D.woff2",
+      "size_bytes": 42080
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-71-wght-normal-D9sG-CWv.woff2",
+      "size_bytes": 47768
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-72-wght-normal-C4oWy3ul.woff2",
+      "size_bytes": 46916
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-73-wght-normal-B1ZoOTgM.woff2",
+      "size_bytes": 39096
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-74-wght-normal-F7dH_rZJ.woff2",
+      "size_bytes": 56260
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-75-wght-normal-Cp2wp4si.woff2",
+      "size_bytes": 43824
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-76-wght-normal-B494D7xS.woff2",
+      "size_bytes": 48240
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-77-wght-normal-B3MVY9Ax.woff2",
+      "size_bytes": 36664
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-78-wght-normal-5jX7iNMC.woff2",
+      "size_bytes": 48916
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-79-wght-normal-BIoZy8fr.woff2",
+      "size_bytes": 41064
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-80-wght-normal-Bje1Fxy1.woff2",
+      "size_bytes": 32448
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-81-wght-normal-B2NN7Qi3.woff2",
+      "size_bytes": 47504
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-82-wght-normal-CUggNZi4.woff2",
+      "size_bytes": 46008
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-83-wght-normal-99rD8YO-.woff2",
+      "size_bytes": 43356
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-84-wght-normal-zMBmUocm.woff2",
+      "size_bytes": 32516
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-85-wght-normal-CjI3qdxG.woff2",
+      "size_bytes": 26768
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-86-wght-normal-BHY8TVEH.woff2",
+      "size_bytes": 33428
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-87-wght-normal-DioZSHnU.woff2",
+      "size_bytes": 7956
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-88-wght-normal-BXYxwf2t.woff2",
+      "size_bytes": 7228
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-89-wght-normal-ClMFrFaL.woff2",
+      "size_bytes": 10792
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-90-wght-normal-BnOlPreP.woff2",
+      "size_bytes": 9224
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-91-wght-normal-DTr9RQcS.woff2",
+      "size_bytes": 8616
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-99-wght-normal-BI6XPoxp.woff2",
+      "size_bytes": 9696
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-cyrillic-wght-normal-BGmsQlw-.woff2",
+      "size_bytes": 9896
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-latin-ext-wght-normal-DuJTpTg_.woff2",
+      "size_bytes": 8128
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-latin-wght-normal-DDW8mKAR.woff2",
+      "size_bytes": 24880
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/noto-sans-sc-vietnamese-wght-normal-Bi3ATJ76.woff2",
+      "size_bytes": 8976
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/nushell-Cz2AlsmD.js",
+      "size_bytes": 20413
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/objective-c-DXmwc3jG.js",
+      "size_bytes": 105413
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/objective-cpp-CLxacb5B.js",
+      "size_bytes": 171972
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ocaml-C0hk2d4L.js",
+      "size_bytes": 62449
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/odin-BBf5iR-q.js",
+      "size_bytes": 16513
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/one-dark-pro-DVMEJ2y_.js",
+      "size_bytes": 33787
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/one-light-C3Wv6jpd.js",
+      "size_bytes": 25300
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/openscad-C4EeE6gA.js",
+      "size_bytes": 2824
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ordinal-Cboi1Yqb.js",
+      "size_bytes": 1189
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pascal-D93ZcfNL.js",
+      "size_bytes": 4150
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pegDiagram-2B236MQR-BCQiPTr1.js",
+      "size_bytes": 1936
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pegDiagram-2B236MQR-iyCAdUu6.js",
+      "size_bytes": 1956
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/perl-B9cMNwum.js",
+      "size_bytes": 43156
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/php-Csjmro_R.js",
+      "size_bytes": 113090
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pieDiagram-ENE6RG2P-Cj4sb9K4.js",
+      "size_bytes": 6286
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pieDiagram-ENE6RG2P-qCws41bm.js",
+      "size_bytes": 6305
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-dark-CyvmCCZW.js",
+      "size_bytes": 30549
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-dark-protanopia-deuteranopia-Rgc0TwpF.js",
+      "size_bytes": 30599
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-dark-soft-BHGpRqa4.js",
+      "size_bytes": 30559
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-dark-tritanopia-Beq2gCRQ.js",
+      "size_bytes": 30571
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-dark-vibrant-BWBVywrn.js",
+      "size_bytes": 44761
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-light-480U9XYS.js",
+      "size_bytes": 30552
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-light-protanopia-deuteranopia-CaVOBURG.js",
+      "size_bytes": 30602
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-light-soft-CVdyfjmI.js",
+      "size_bytes": 30562
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-light-tritanopia-B4_gpKOM.js",
+      "size_bytes": 30574
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pierre-light-vibrant-DdTDNdfJ.js",
+      "size_bytes": 44764
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pkl-u5AG7uiY.js",
+      "size_bytes": 10372
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/plastic-3e1v2bzS.js",
+      "size_bytes": 9295
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/plsql-ChMvpjG-.js",
+      "size_bytes": 8512
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/po-BTJTHyun.js",
+      "size_bytes": 3239
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/poimandres-CS3Unz2-.js",
+      "size_bytes": 33494
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/polar-C0HS_06l.js",
+      "size_bytes": 4671
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/postcss-CXtECtnM.js",
+      "size_bytes": 6417
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/powerquery-CEu0bR-o.js",
+      "size_bytes": 5903
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/powershell-Dpen1YoG.js",
+      "size_bytes": 20151
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/preCodeDiffMetrics-CMO2XhRi.js",
+      "size_bytes": 1092
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/prisma-Dd19v3D-.js",
+      "size_bytes": 6330
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/prolog-CbFg5uaA.js",
+      "size_bytes": 11356
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/proto-C7zT0LnQ.js",
+      "size_bytes": 6548
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/pug-DKIMFp6K.js",
+      "size_bytes": 13842
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/puppet-BMWR74SV.js",
+      "size_bytes": 11437
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/purescript-CklMAg4u.js",
+      "size_bytes": 24686
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/python-B6aJPvgy.js",
+      "size_bytes": 69952
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/qml-3beO22l8.js",
+      "size_bytes": 5336
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/qmldir-C8lEn-DE.js",
+      "size_bytes": 1002
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/qss-IeuSbFQv.js",
+      "size_bytes": 7472
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/quadrantDiagram-ABIIQ3AL-DD5whqbp.js",
+      "size_bytes": 34010
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/quadrantDiagram-ABIIQ3AL-DRVW4Sbs.js",
+      "size_bytes": 33990
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/r-Dspwwk_N.js",
+      "size_bytes": 6541
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/racket-BqYA7rlc.js",
+      "size_bytes": 92389
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/railroadDiagram-RFXS5EU6-BaaUURia.js",
+      "size_bytes": 1586
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/railroadDiagram-RFXS5EU6-DljHjdvJ.js",
+      "size_bytes": 1606
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/raku-DXvB9xmW.js",
+      "size_bytes": 10472
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/razor-BjBPvh-w.js",
+      "size_bytes": 27510
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/red-bN70gL4F.js",
+      "size_bytes": 6262
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/reg-C-SQnVFl.js",
+      "size_bytes": 2345
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/regexp-CDVJQ6XC.js",
+      "size_bytes": 7988
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rel-C3B-1QV4.js",
+      "size_bytes": 3368
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/requirementDiagram-TGXJPOKE-C2Hb6BZ3.js",
+      "size_bytes": 30998
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/requirementDiagram-TGXJPOKE-DJoTD0yz.js",
+      "size_bytes": 30978
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/riscv-BM1_JUlF.js",
+      "size_bytes": 6914
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ron-D8l8udqQ.js",
+      "size_bytes": 3914
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rose-pine-dawn-DHQR4-dF.js",
+      "size_bytes": 21754
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rose-pine-moon-D4_iv3hh.js",
+      "size_bytes": 21753
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rose-pine-qdsjHGoJ.js",
+      "size_bytes": 21743
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rosmsg-BJDFO7_C.js",
+      "size_bytes": 4523
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rst-CpCqk9r5.js",
+      "size_bytes": 10673
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ruby-DyJCeAvU.js",
+      "size_bytes": 46719
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/rust-B1yitclQ.js",
+      "size_bytes": 15069
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/safeRaf-DGuzXxDK.js",
+      "size_bytes": 409
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sankeyDiagram-HTMAVEWB-BoC_-mLy.js",
+      "size_bytes": 23207
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sankeyDiagram-HTMAVEWB-DzUJ62wj.js",
+      "size_bytes": 23184
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sas-DEy46yEz.js",
+      "size_bytes": 9062
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sass-Cj5Yp3dK.js",
+      "size_bytes": 9289
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/scala-C151Ov-r.js",
+      "size_bytes": 28884
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/scheme-C98Dy4si.js",
+      "size_bytes": 7169
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/schibsted-grotesk-latin-ext-wght-italic-DXGbHdV-.woff2",
+      "size_bytes": 22128
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2",
+      "size_bytes": 20924
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/schibsted-grotesk-latin-wght-italic-DtRJvQ1U.woff2",
+      "size_bytes": 50300
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2",
+      "size_bytes": 46752
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/scss-D5BDwBP9.js",
+      "size_bytes": 27204
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sdbl-DVxCFoDh.js",
+      "size_bytes": 4702
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sequenceDiagram-DBY2YBRQ-cX7ufaI_.js",
+      "size_bytes": 116965
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sequenceDiagram-DBY2YBRQ-mu76CmfO.js",
+      "size_bytes": 116940
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/shaderlab-Dg9Lc6iA.js",
+      "size_bytes": 5922
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/shellscript-Yzrsuije.js",
+      "size_bytes": 41479
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/shellsession-BADoaaVG.js",
+      "size_bytes": 711
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sizeCapture-X5ZJPWSS-CH_tSsWe.js",
+      "size_bytes": 916
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sizeCapture-X5ZJPWSS-CRIGpPMM.js",
+      "size_bytes": 936
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/slack-dark-BthQWCQV.js",
+      "size_bytes": 9117
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/slack-ochin-DqwNpetd.js",
+      "size_bytes": 9431
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/smalltalk-BERRCDM3.js",
+      "size_bytes": 6587
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/snazzy-light-Bw305WKR.js",
+      "size_bytes": 20773
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/solarized-dark-DXbdFlpD.js",
+      "size_bytes": 6846
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/solarized-light-L9t79GZl.js",
+      "size_bytes": 6480
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/solidity-rGO070M0.js",
+      "size_bytes": 16074
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/soy-8wufbnw4.js",
+      "size_bytes": 6981
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sparql-rVzFXLq3.js",
+      "size_bytes": 1480
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/splunk-BtCnVYZw.js",
+      "size_bytes": 3436
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/sql-CRqJ_cUM.js",
+      "size_bytes": 23428
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ssh-config-_ykCGR6B.js",
+      "size_bytes": 3617
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stata-DI20mbqo.js",
+      "size_bytes": 56991
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stateDiagram-2N3HPSRC-WKYH23Ho.js",
+      "size_bytes": 10423
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stateDiagram-2N3HPSRC-oSEYKuRN.js",
+      "size_bytes": 10400
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stateDiagram-v2-6OUMAXLB-CrqRLofi.js",
+      "size_bytes": 428
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stateDiagram-v2-6OUMAXLB-T_lEs_r7.js",
+      "size_bytes": 408
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/stylus-BEDo0Tqx.js",
+      "size_bytes": 31074
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/surrealql-Bq5Q-fJD.js",
+      "size_bytes": 22583
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/svelte-Cy7k_4gC.js",
+      "size_bytes": 18242
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/swift-D82vCrfD.js",
+      "size_bytes": 86687
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/swimlanes-5IMT3BWC-3CbPPwRU.js",
+      "size_bytes": 118819
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/swimlanes-5IMT3BWC-BbjMxBXe.js",
+      "size_bytes": 118475
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/swimlanesDiagram-G3AALYLV-DggTuzsw.js",
+      "size_bytes": 548
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/swimlanesDiagram-G3AALYLV-QS3_uIun.js",
+      "size_bytes": 528
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/synthwave-84-CbfX1IO0.js",
+      "size_bytes": 14036
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/system-verilog-CnnmHF94.js",
+      "size_bytes": 26203
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/systemd-4A_iFExJ.js",
+      "size_bytes": 7869
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/talonscript-CkByrt1z.js",
+      "size_bytes": 6757
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tasl-QIJgUcNo.js",
+      "size_bytes": 3288
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tcl-dwOrl1Do.js",
+      "size_bytes": 4429
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/templ-DhtptRzy.js",
+      "size_bytes": 24064
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/terraform-BETggiCN.js",
+      "size_bytes": 11389
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tex-idrVyKtj.js",
+      "size_bytes": 9669
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/timeline-definition-FHXFAJF6-CHrctaTh.js",
+      "size_bytes": 30809
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/timeline-definition-FHXFAJF6-De4Z-0nb.js",
+      "size_bytes": 30835
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tokyo-night-hegEt444.js",
+      "size_bytes": 35665
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/toml-vGWfd6FD.js",
+      "size_bytes": 6426
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/ts-tags-D351s5mN.js",
+      "size_bytes": 16571
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tsv-B_m7g4N7.js",
+      "size_bytes": 739
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/tsx-COt5Ahok.js",
+      "size_bytes": 175536
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/turnDiff.worker-BzeNtFko.js",
+      "size_bytes": 3814
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/turtle-BsS91CYL.js",
+      "size_bytes": 3700
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/twig-CW1WmMYd.js",
+      "size_bytes": 21364
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/typescript-BPQ3VLAy.js",
+      "size_bytes": 181080
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/typespec-CAFt9gP4.js",
+      "size_bytes": 25045
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/typst-DHCkPAjA.js",
+      "size_bytes": 8387
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/v-BcVCzyr7.js",
+      "size_bytes": 13214
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vala-CsfeWuGM.js",
+      "size_bytes": 3370
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vb-D17OF-Vu.js",
+      "size_bytes": 6093
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vennDiagram-L72KCM5P-BUahhZGh.js",
+      "size_bytes": 41964
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vennDiagram-L72KCM5P-DnsTO62d.js",
+      "size_bytes": 41941
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/verilog-BQ8w6xss.js",
+      "size_bytes": 5931
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vesper-DRje8inN.js",
+      "size_bytes": 12733
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vhdl-CeAyd5Ju.js",
+      "size_bytes": 24264
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/viml-CJc9bBzg.js",
+      "size_bytes": 20365
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vitesse-black-Bkuqu6BP.js",
+      "size_bytes": 13677
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vitesse-dark-D0r3Knsf.js",
+      "size_bytes": 13759
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vitesse-light-CVO1_9PV.js",
+      "size_bytes": 13616
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vue-D2xRrEX4.js",
+      "size_bytes": 24484
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vue-html-AaS7Mt5G.js",
+      "size_bytes": 8472
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vue-vine-BoDAl6tE.js",
+      "size_bytes": 190051
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vue.runtime.esm-bundler-D8FsHv1P.js",
+      "size_bytes": 4787
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/vyper-CDx5xZoG.js",
+      "size_bytes": 74648
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wardleyDiagram-EHGQE667-C5qSVFPr.js",
+      "size_bytes": 25501
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wardleyDiagram-EHGQE667-COTbmHpt.js",
+      "size_bytes": 25481
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wasm-CG6Dc4jp.js",
+      "size_bytes": 622336
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wasm-MzD3tlZU.js",
+      "size_bytes": 12007
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wenyan-BV7otONQ.js",
+      "size_bytes": 2157
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wght-BFlYNOnv.css",
+      "size_bytes": 4596
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wght-DRIKPOmy.css",
+      "size_bytes": 108066
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wght-Dc-8N5RZ.css",
+      "size_bytes": 767
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wght-italic-BhdTVvef.css",
+      "size_bytes": 4800
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wght-italic-D5SN4cuO.css",
+      "size_bytes": 767
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wgsl-Dx-B1_4e.js",
+      "size_bytes": 5144
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wikitext-BhOHFoWU.js",
+      "size_bytes": 55885
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wit-5i3qLPDT.js",
+      "size_bytes": 21467
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/wolfram-lXgVvXCa.js",
+      "size_bytes": 262391
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/xml-sdJ4AIDG.js",
+      "size_bytes": 5384
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/xsl-CtQFsRM5.js",
+      "size_bytes": 1385
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/xterm-Bb8UKAlD.js",
+      "size_bytes": 329682
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/xychartDiagram-FW5EYKEG-Bwa99x6U.js",
+      "size_bytes": 41885
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/xychartDiagram-FW5EYKEG-DWxqQGX4.js",
+      "size_bytes": 41906
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/yaml-Buea-lGh.js",
+      "size_bytes": 10506
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/zenscript-DVFEvuxE.js",
+      "size_bytes": 3912
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/assets/zig-VOosw3JB.js",
+      "size_bytes": 5340
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/boot.js",
+      "size_bytes": 4219
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/favicon.ico",
+      "size_bytes": 3461
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist-web/index.html",
+      "size_bytes": 1187
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist/main.mjs",
+      "size_bytes": 23723783
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/dist/search-worker.mjs",
+      "size_bytes": 470697
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/darwin/prebuilds/darwin-arm64/darwin-platform.node",
+      "size_bytes": 52024
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/darwin/prebuilds/darwin-x64/darwin-platform.node",
+      "size_bytes": 22784
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/linux/prebuilds/linux-arm64/linux-platform-x11.node",
+      "size_bytes": 67240
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/linux/prebuilds/linux-x64/linux-platform-x11.node",
+      "size_bytes": 18008
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/win32/prebuilds/win32-arm64/win32-platform.node",
+      "size_bytes": 9216
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/native/win32/prebuilds/win32-x64/win32-platform.node",
+      "size_bytes": 8704
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/.bin/qrcode -> ../qrcode/bin/qrcode",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard-linux-x64-gnu/README.md",
+      "size_bytes": 121
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard-linux-x64-gnu/clipboard.linux-x64-gnu.node",
+      "size_bytes": 1378264
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard-linux-x64-gnu/package.json",
+      "size_bytes": 410
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/.yarnrc.yml",
+      "size_bytes": 24
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/Cargo.toml",
+      "size_bytes": 1757
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/README.md",
+      "size_bytes": 2307
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/build.rs",
+      "size_bytes": 63
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/exp.ts",
+      "size_bytes": 241
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/index.d.ts",
+      "size_bytes": 1102
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/index.js",
+      "size_bytes": 25986
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/package.json",
+      "size_bytes": 1606
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/common.rs",
+      "size_bytes": 8231
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/mod.rs",
+      "size_bytes": 3370
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/ios.rs",
+      "size_bytes": 8715
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/macos.rs",
+      "size_bytes": 15657
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/mod.rs",
+      "size_bytes": 6245
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/wayland.rs",
+      "size_bytes": 13314
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/win.rs",
+      "size_bytes": 24038
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/clipboard_rs/platform/x11.rs",
+      "size_bytes": 25143
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/@mariozechner/clipboard/src/lib.rs",
+      "size_bytes": 4756
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-regex/index.d.ts",
+      "size_bytes": 744
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-regex/index.js",
+      "size_bytes": 350
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-regex/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-regex/package.json",
+      "size_bytes": 841
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-regex/readme.md",
+      "size_bytes": 2565
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-styles/index.d.ts",
+      "size_bytes": 6349
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-styles/index.js",
+      "size_bytes": 4139
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-styles/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-styles/package.json",
+      "size_bytes": 1054
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ansi-styles/readme.md",
+      "size_bytes": 4327
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/camelcase/index.d.ts",
+      "size_bytes": 1280
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/camelcase/index.js",
+      "size_bytes": 2098
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/camelcase/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/camelcase/package.json",
+      "size_bytes": 746
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/camelcase/readme.md",
+      "size_bytes": 2214
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/LICENSE",
+      "size_bytes": 1124
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/README.md",
+      "size_bytes": 13126
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/esm/handler.d.ts",
+      "size_bytes": 3883
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/esm/handler.js",
+      "size_bytes": 24734
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/esm/index.d.ts",
+      "size_bytes": 8062
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/esm/index.js",
+      "size_bytes": 29229
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/esm/package.json",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/handler.d.ts",
+      "size_bytes": 3883
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/handler.js",
+      "size_bytes": 25231
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/index.d.ts",
+      "size_bytes": 8062
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/index.js",
+      "size_bytes": 29865
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/chokidar/package.json",
+      "size_bytes": 1517
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/cliui/CHANGELOG.md",
+      "size_bytes": 2134
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/cliui/LICENSE.txt",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/cliui/README.md",
+      "size_bytes": 2656
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/cliui/index.js",
+      "size_bytes": 8160
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/cliui/package.json",
+      "size_bytes": 1192
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/CHANGELOG.md",
+      "size_bytes": 1417
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/LICENSE",
+      "size_bytes": 1087
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/README.md",
+      "size_bytes": 2853
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/conversions.js",
+      "size_bytes": 17040
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/index.js",
+      "size_bytes": 1708
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/package.json",
+      "size_bytes": 827
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-convert/route.js",
+      "size_bytes": 2257
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-name/LICENSE",
+      "size_bytes": 1085
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-name/README.md",
+      "size_bytes": 384
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-name/index.js",
+      "size_bytes": 4617
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/color-name/package.json",
+      "size_bytes": 607
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/decamelize/index.js",
+      "size_bytes": 323
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/decamelize/license",
+      "size_bytes": 1119
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/decamelize/package.json",
+      "size_bytes": 717
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/decamelize/readme.md",
+      "size_bytes": 781
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/.travis.yml",
+      "size_bytes": 52
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/CONTRIBUTING.md",
+      "size_bytes": 248
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/LICENSE.md",
+      "size_bytes": 714
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/README.md",
+      "size_bytes": 391
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/dijkstra.js",
+      "size_bytes": 5206
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/package.json",
+      "size_bytes": 1268
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/dijkstrajs/test/dijkstra.test.js",
+      "size_bytes": 2919
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/LICENSE-MIT.txt",
+      "size_bytes": 1077
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/README.md",
+      "size_bytes": 2691
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/es2015/index.js",
+      "size_bytes": 11104
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/es2015/text.js",
+      "size_bytes": 11105
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/index.d.ts",
+      "size_bytes": 427
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/index.js",
+      "size_bytes": 10286
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/package.json",
+      "size_bytes": 1278
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/emoji-regex/text.js",
+      "size_bytes": 10287
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/find-up/index.d.ts",
+      "size_bytes": 3676
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/find-up/index.js",
+      "size_bytes": 1940
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/find-up/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/find-up/package.json",
+      "size_bytes": 851
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/find-up/readme.md",
+      "size_bytes": 4035
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/LICENSE.md",
+      "size_bytes": 745
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/README.md",
+      "size_bytes": 1068
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/index.d.ts",
+      "size_bytes": 71
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/index.js",
+      "size_bytes": 1108
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/index.js.map",
+      "size_bytes": 773
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/get-caller-file/package.json",
+      "size_bytes": 954
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/is-fullwidth-code-point/index.d.ts",
+      "size_bytes": 549
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/is-fullwidth-code-point/index.js",
+      "size_bytes": 1756
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/is-fullwidth-code-point/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/is-fullwidth-code-point/package.json",
+      "size_bytes": 737
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/is-fullwidth-code-point/readme.md",
+      "size_bytes": 843
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/locate-path/index.d.ts",
+      "size_bytes": 1577
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/locate-path/index.js",
+      "size_bytes": 1336
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/locate-path/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/locate-path/package.json",
+      "size_bytes": 720
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/locate-path/readme.md",
+      "size_bytes": 1842
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-limit/index.d.ts",
+      "size_bytes": 1349
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-limit/index.js",
+      "size_bytes": 1114
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-limit/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-limit/package.json",
+      "size_bytes": 924
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-limit/readme.md",
+      "size_bytes": 2894
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-locate/index.d.ts",
+      "size_bytes": 1868
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-locate/index.js",
+      "size_bytes": 1239
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-locate/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-locate/package.json",
+      "size_bytes": 876
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-locate/readme.md",
+      "size_bytes": 2193
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-try/index.d.ts",
+      "size_bytes": 1082
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-try/index.js",
+      "size_bytes": 211
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-try/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-try/package.json",
+      "size_bytes": 636
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/p-try/readme.md",
+      "size_bytes": 1333
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/path-exists/index.d.ts",
+      "size_bytes": 429
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/path-exists/index.js",
+      "size_bytes": 347
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/path-exists/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/path-exists/package.json",
+      "size_bytes": 607
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/path-exists/readme.md",
+      "size_bytes": 1427
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/.eslintignore",
+      "size_bytes": 31
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/.eslintrc.json",
+      "size_bytes": 320
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/.prettierignore",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/LICENSE",
+      "size_bytes": 1151
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/README.md",
+      "size_bytes": 13396
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/browser.js",
+      "size_bytes": 480994
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/base.css",
+      "size_bytes": 5462
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/bitmapper.js.html",
+      "size_bytes": 35272
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/bitpacker.js.html",
+      "size_bytes": 26997
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/block-navigation.js",
+      "size_bytes": 2122
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/chunkstream.js.html",
+      "size_bytes": 25531
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/constants.js.html",
+      "size_bytes": 6490
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/crc.js.html",
+      "size_bytes": 7347
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/favicon.png",
+      "size_bytes": 540
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/filter-pack.js.html",
+      "size_bytes": 23736
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/filter-parse-async.js.html",
+      "size_bytes": 5587
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/filter-parse-sync.js.html",
+      "size_bytes": 5250
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/filter-parse.js.html",
+      "size_bytes": 24004
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/format-normaliser.js.html",
+      "size_bytes": 13759
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/index.html",
+      "size_bytes": 18773
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/interlace.js.html",
+      "size_bytes": 13499
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/packer-async.js.html",
+      "size_bytes": 8610
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/packer-sync.js.html",
+      "size_bytes": 10369
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/packer.js.html",
+      "size_bytes": 19095
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/paeth-predictor.js.html",
+      "size_bytes": 4716
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/parser-async.js.html",
+      "size_bytes": 23205
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/parser-sync.js.html",
+      "size_bytes": 15603
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/parser.js.html",
+      "size_bytes": 38742
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/png-sync.js.html",
+      "size_bytes": 4309
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/png.js.html",
+      "size_bytes": 28551
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/prettify.css",
+      "size_bytes": 1060
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/prettify.js",
+      "size_bytes": 27207
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/sort-arrow-sprite.png",
+      "size_bytes": 209
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/sorter.js",
+      "size_bytes": 4495
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/sync-inflate.js.html",
+      "size_bytes": 24234
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov-report/sync-reader.js.html",
+      "size_bytes": 8436
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/coverage/lcov.info",
+      "size_bytes": 28336
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/bitmapper.js",
+      "size_bytes": 6477
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/bitpacker.js",
+      "size_bytes": 4670
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/chunkstream.js",
+      "size_bytes": 4249
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/constants.js",
+      "size_bytes": 662
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/crc.js",
+      "size_bytes": 853
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/filter-pack.js",
+      "size_bytes": 4279
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/filter-parse-async.js",
+      "size_bytes": 558
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/filter-parse-sync.js",
+      "size_bytes": 483
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/filter-parse.js",
+      "size_bytes": 4798
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/format-normaliser.js",
+      "size_bytes": 2329
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/interlace.js",
+      "size_bytes": 2004
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/packer-async.js",
+      "size_bytes": 1162
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/packer-sync.js",
+      "size_bytes": 1193
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/packer.js",
+      "size_bytes": 3723
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/paeth-predictor.js",
+      "size_bytes": 372
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/parser-async.js",
+      "size_bytes": 4317
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/parser-sync.js",
+      "size_bytes": 2543
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/parser.js",
+      "size_bytes": 7720
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/png-sync.js",
+      "size_bytes": 252
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/png.js",
+      "size_bytes": 4418
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/sync-inflate.js",
+      "size_bytes": 3751
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/lib/sync-reader.js",
+      "size_bytes": 1116
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/pngjs/package.json",
+      "size_bytes": 1805
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/README.md",
+      "size_bytes": 22372
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/bin/qrcode",
+      "size_bytes": 3640
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/helper/to-sjis-browser.js",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/helper/to-sjis.js",
+      "size_bytes": 22178
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/browser.js",
+      "size_bytes": 1886
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/can-promise.js",
+      "size_bytes": 275
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/alignment-pattern.js",
+      "size_bytes": 2996
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/alphanumeric-data.js",
+      "size_bytes": 1822
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/bit-buffer.js",
+      "size_bytes": 719
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/bit-matrix.js",
+      "size_bytes": 1501
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/byte-data.js",
+      "size_bytes": 675
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/error-correction-code.js",
+      "size_bytes": 3415
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/error-correction-level.js",
+      "size_bytes": 893
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/finder-pattern.js",
+      "size_bytes": 599
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/format-info.js",
+      "size_bytes": 1126
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/galois-field.js",
+      "size_bytes": 1899
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/kanji-data.js",
+      "size_bytes": 1584
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/mask-pattern.js",
+      "size_bytes": 6101
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/mode.js",
+      "size_bytes": 3983
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/numeric-data.js",
+      "size_bytes": 1211
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/polynomial.js",
+      "size_bytes": 1589
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/qrcode.js",
+      "size_bytes": 15128
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/reed-solomon-encoder.js",
+      "size_bytes": 1625
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/regex.js",
+      "size_bytes": 1084
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/segments.js",
+      "size_bytes": 9331
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/utils.js",
+      "size_bytes": 1621
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/version-check.js",
+      "size_bytes": 268
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/core/version.js",
+      "size_bytes": 4928
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/index.js",
+      "size_bytes": 303
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/canvas.js",
+      "size_bytes": 1501
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/png.js",
+      "size_bytes": 1776
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/svg-tag.js",
+      "size_bytes": 1971
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/svg.js",
+      "size_bytes": 532
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/terminal.js",
+      "size_bytes": 271
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/terminal/terminal-small.js",
+      "size_bytes": 2398
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/terminal/terminal.js",
+      "size_bytes": 1220
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/utf8.js",
+      "size_bytes": 1579
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/renderer/utils.js",
+      "size_bytes": 2894
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/lib/server.js",
+      "size_bytes": 3571
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/license",
+      "size_bytes": 1076
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/qrcode/package.json",
+      "size_bytes": 1766
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/LICENSE",
+      "size_bytes": 1114
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/README.md",
+      "size_bytes": 6423
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/esm/index.d.ts",
+      "size_bytes": 3683
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/esm/index.js",
+      "size_bytes": 9554
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/esm/package.json",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/index.d.ts",
+      "size_bytes": 3683
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/index.js",
+      "size_bytes": 9967
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/readdirp/package.json",
+      "size_bytes": 1660
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/.jshintrc",
+      "size_bytes": 1853
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/.npmignore",
+      "size_bytes": 8
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/.travis.yml",
+      "size_bytes": 36
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/LICENSE",
+      "size_bytes": 1099
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/README.markdown",
+      "size_bytes": 5175
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/index.js",
+      "size_bytes": 2867
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-directory/package.json",
+      "size_bytes": 1033
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-main-filename/CHANGELOG.md",
+      "size_bytes": 852
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-main-filename/LICENSE.txt",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-main-filename/README.md",
+      "size_bytes": 1064
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-main-filename/index.js",
+      "size_bytes": 427
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/require-main-filename/package.json",
+      "size_bytes": 854
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/set-blocking/CHANGELOG.md",
+      "size_bytes": 718
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/set-blocking/LICENSE.txt",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/set-blocking/README.md",
+      "size_bytes": 1538
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/set-blocking/index.js",
+      "size_bytes": 252
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/set-blocking/package.json",
+      "size_bytes": 985
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/string-width/index.d.ts",
+      "size_bytes": 792
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/string-width/index.js",
+      "size_bytes": 923
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/string-width/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/string-width/package.json",
+      "size_bytes": 941
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/string-width/readme.md",
+      "size_bytes": 1396
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/strip-ansi/index.d.ts",
+      "size_bytes": 369
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/strip-ansi/index.js",
+      "size_bytes": 154
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/strip-ansi/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/strip-ansi/package.json",
+      "size_bytes": 798
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/strip-ansi/readme.md",
+      "size_bytes": 1599
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/which-module/LICENSE",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/which-module/README.md",
+      "size_bytes": 2140
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/which-module/index.js",
+      "size_bytes": 248
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/which-module/package.json",
+      "size_bytes": 917
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/wrap-ansi/index.js",
+      "size_bytes": 4686
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/wrap-ansi/license",
+      "size_bytes": 1109
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/wrap-ansi/package.json",
+      "size_bytes": 945
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/wrap-ansi/readme.md",
+      "size_bytes": 2760
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/LICENSE",
+      "size_bytes": 1183
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/README.md",
+      "size_bytes": 15322
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/browser.js",
+      "size_bytes": 176
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/index.js",
+      "size_bytes": 796
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/buffer-util.js",
+      "size_bytes": 4591
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/constants.js",
+      "size_bytes": 503
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/event-target.js",
+      "size_bytes": 7321
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/extension.js",
+      "size_bytes": 6183
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/limiter.js",
+      "size_bytes": 1034
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/permessage-deflate.js",
+      "size_bytes": 15827
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/receiver.js",
+      "size_bytes": 19481
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/sender.js",
+      "size_bytes": 16962
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/stream.js",
+      "size_bytes": 4204
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/subprotocol.js",
+      "size_bytes": 1498
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/validation.js",
+      "size_bytes": 3902
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/websocket-server.js",
+      "size_bytes": 17264
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/lib/websocket.js",
+      "size_bytes": 39986
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/package.json",
+      "size_bytes": 1829
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/ws/wrapper.mjs",
+      "size_bytes": 554
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/y18n/CHANGELOG.md",
+      "size_bytes": 1250
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/y18n/LICENSE",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/y18n/README.md",
+      "size_bytes": 2848
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/y18n/index.js",
+      "size_bytes": 5273
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/y18n/package.json",
+      "size_bytes": 889
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/CHANGELOG.md",
+      "size_bytes": 24865
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/LICENSE.txt",
+      "size_bytes": 731
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/README.md",
+      "size_bytes": 10308
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/index.js",
+      "size_bytes": 33760
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/lib/tokenize-arg-string.js",
+      "size_bytes": 856
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs-parser/package.json",
+      "size_bytes": 962
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/CHANGELOG.md",
+      "size_bytes": 24871
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/LICENSE",
+      "size_bytes": 1146
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/README.md",
+      "size_bytes": 3906
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/apply-extends.d.ts",
+      "size_bytes": 152
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/apply-extends.js",
+      "size_bytes": 2488
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/argsert.d.ts",
+      "size_bytes": 178
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/argsert.js",
+      "size_bytes": 2751
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/command.d.ts",
+      "size_bytes": 3146
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/command.js",
+      "size_bytes": 18037
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/common-types.d.ts",
+      "size_bytes": 1209
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/common-types.js",
+      "size_bytes": 774
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/completion-templates.d.ts",
+      "size_bytes": 1462
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/completion-templates.js",
+      "size_bytes": 1530
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/completion.d.ts",
+      "size_bytes": 994
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/completion.js",
+      "size_bytes": 6184
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/is-promise.d.ts",
+      "size_bytes": 96
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/is-promise.js",
+      "size_bytes": 284
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/levenshtein.d.ts",
+      "size_bytes": 67
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/levenshtein.js",
+      "size_bytes": 2354
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/middleware.d.ts",
+      "size_bytes": 764
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/middleware.js",
+      "size_bytes": 2518
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/obj-filter.d.ts",
+      "size_bytes": 119
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/obj-filter.js",
+      "size_bytes": 438
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/parse-command.d.ts",
+      "size_bytes": 309
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/parse-command.js",
+      "size_bytes": 1195
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/process-argv.d.ts",
+      "size_bytes": 115
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/process-argv.js",
+      "size_bytes": 1382
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/usage.d.ts",
+      "size_bytes": 2100
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/usage.js",
+      "size_bytes": 20418
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/validation.d.ts",
+      "size_bytes": 1746
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/validation.js",
+      "size_bytes": 13441
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/yargs.d.ts",
+      "size_bytes": 12433
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/yargs.js",
+      "size_bytes": 48661
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/yerror.d.ts",
+      "size_bytes": 102
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/build/lib/yerror.js",
+      "size_bytes": 301
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/index.js",
+      "size_bytes": 1093
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/be.json",
+      "size_bytes": 2602
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/de.json",
+      "size_bytes": 1805
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/en.json",
+      "size_bytes": 1917
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/es.json",
+      "size_bytes": 1885
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/fi.json",
+      "size_bytes": 2113
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/fr.json",
+      "size_bytes": 2117
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/hi.json",
+      "size_bytes": 3074
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/hu.json",
+      "size_bytes": 1883
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/id.json",
+      "size_bytes": 1821
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/it.json",
+      "size_bytes": 1855
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/ja.json",
+      "size_bytes": 2411
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/ko.json",
+      "size_bytes": 2262
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/nb.json",
+      "size_bytes": 1680
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/nl.json",
+      "size_bytes": 1958
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/nn.json",
+      "size_bytes": 1661
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/pirate.json",
+      "size_bytes": 569
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/pl.json",
+      "size_bytes": 2075
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/pt.json",
+      "size_bytes": 1917
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/pt_BR.json",
+      "size_bytes": 1932
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/ru.json",
+      "size_bytes": 2674
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/th.json",
+      "size_bytes": 3278
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/tr.json",
+      "size_bytes": 1912
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/zh_CN.json",
+      "size_bytes": 1907
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/locales/zh_TW.json",
+      "size_bytes": 1831
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/package.json",
+      "size_bytes": 2256
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/node_modules/yargs/yargs.js",
+      "size_bytes": 403
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/package.json",
+      "size_bytes": 4502
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall.mjs",
+      "size_bytes": 7287
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall/migrate.mjs",
+      "size_bytes": 12977
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall/platform.mjs",
+      "size_bytes": 753
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall/reach.mjs",
+      "size_bytes": 16745
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall/takeover.mjs",
+      "size_bytes": 2954
+    },
+    {
+      "path": "/usr/lib/node_modules/@moonshot-ai/kimi-code/scripts/postinstall/ui.mjs",
+      "size_bytes": 20882
+    }
+  ],
+  "filename": "kimi-code-2.6.2-1-any.pkg.tar.zst",
+  "sha256": "24e9a0318ad14538e7c2eaef10595afb5717a1313186f0de731792450d489604"
+}

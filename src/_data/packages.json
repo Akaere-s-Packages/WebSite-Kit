@@ -12,6 +12,30 @@
     "detail_url": "/packages/1password/"
   },
   {
+    "name": "antigravity-cli",
+    "pkgbase": "antigravity-cli",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.6.4_4620199824064512-1",
+    "description": "Google's agentic development platform (CLI companion)",
+    "maintainer": "viridivn",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/antigravity-cli/"
+  },
+  {
+    "name": "antigravity-ide",
+    "pkgbase": "antigravity-ide",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.10.0-1",
+    "description": "An agentic development platform from Google, evolving the IDE into the agent-first era",
+    "maintainer": "kIERO",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/antigravity-ide/"
+  },
+  {
     "name": "asusctl",
     "pkgbase": "asusctl",
     "distro": "archlinux",
@@ -22,6 +46,18 @@
     "last_updated": "2026-11-01T05:39:05Z",
     "build_status": "published",
     "detail_url": "/packages/asusctl/"
+  },
+  {
+    "name": "carapace-bin",
+    "pkgbase": "carapace-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.8.6-1",
+    "description": "A multi-shell completion binary",
+    "maintainer": "rsteube",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/carapace-bin/"
   },
   {
     "name": "claude-code",
@@ -46,6 +82,30 @@
     "last_updated": "2026-12-18T00:13:15Z",
     "build_status": "published",
     "detail_url": "/packages/datagrip/"
+  },
+  {
+    "name": "ddns-go-bin",
+    "pkgbase": "ddns-go-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "6.18.3-1",
+    "description": "A simple, easy-to-use ddns service optimized for Chinese Mainland users",
+    "maintainer": "Glucy2",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/ddns-go-bin/"
+  },
+  {
+    "name": "ecapture-bin",
+    "pkgbase": "ecapture-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.12.2-1",
+    "description": "Capturing SSL/TLS plaintext without a CA certificate using eBPF. (Binary package from GitHub Releases)",
+    "maintainer": "Glucy2",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/ecapture-bin/"
   },
   {
     "name": "github-copilot-cli",
@@ -84,6 +144,42 @@
     "detail_url": "/packages/infisical/"
   },
   {
+    "name": "intel-mlc",
+    "pkgbase": "intel-mlc",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "3.13-1",
+    "description": "Intel® Memory Latency Checker (Intel® MLC) is a tool used to measure memory latencies and b/w, and how they change with increasing load on the system.",
+    "maintainer": "Glucy2",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/intel-mlc/"
+  },
+  {
+    "name": "kimi-code",
+    "pkgbase": "kimi-code",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.6.2-1",
+    "description": "The Starting Point for Next-Gen Agents",
+    "maintainer": "alissonlauffer",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/kimi-code/"
+  },
+  {
+    "name": "ladybird-bin",
+    "pkgbase": "ladybird-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2026.52.0-1",
+    "description": "Truly independent web browser (alpha release)",
+    "maintainer": "CxByte",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/ladybird-bin/"
+  },
+  {
     "name": "linuxqq",
     "pkgbase": "linuxqq",
     "distro": "archlinux",
@@ -106,6 +202,30 @@
     "last_updated": "2026-11-01T05:39:05Z",
     "build_status": "published",
     "detail_url": "/packages/lolia-cli/"
+  },
+  {
+    "name": "mbw",
+    "pkgbase": "mbw",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.0-1",
+    "description": "MBW determines the copy memory bandwidth available to userspace programs. Its simplistic approach models that of real applications. It is not tuned to extremes and it is not aware of hardware architecture, just like your average software package.",
+    "maintainer": "XNicON",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/mbw/"
+  },
+  {
+    "name": "mstflint",
+    "pkgbase": "mstflint",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "4.38.1.1-1",
+    "description": "Open source version of MFT (Mellanox Firmware Tools)",
+    "maintainer": "k0ste",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/mstflint/"
   },
   {
     "name": "netbird-bin",
@@ -180,6 +300,30 @@
     "detail_url": "/packages/opencode-bin/"
   },
   {
+    "name": "optiscaler-client-bin",
+    "pkgbase": "optiscaler-client-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.1.0-1",
+    "description": "A modern manager for OptiScaler",
+    "maintainer": "nasir91",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/optiscaler-client-bin/"
+  },
+  {
+    "name": "orcaslicer-mcp-bin",
+    "pkgbase": "orcaslicer-mcp-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.5.4_mcp.24-1",
+    "description": "OrcaSlicer fork with a local Remote API for AI assistants (MCP)",
+    "maintainer": "marsjan155",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/orcaslicer-mcp-bin/"
+  },
+  {
     "name": "paru",
     "pkgbase": "paru",
     "distro": "archlinux",
@@ -190,6 +334,18 @@
     "last_updated": "2026-11-18T12:50:09Z",
     "build_status": "published",
     "detail_url": "/packages/paru/"
+  },
+  {
+    "name": "paseo-bin",
+    "pkgbase": "paseo-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "0.22.4-1",
+    "description": "One interface for all your Claude Code, Codex and OpenCode agents (Electron desktop app)",
+    "maintainer": "jinzhongjia",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/paseo-bin/"
   },
   {
     "name": "pi",
@@ -204,6 +360,18 @@
     "detail_url": "/packages/pi/"
   },
   {
+    "name": "piper-tts",
+    "pkgbase": "piper-tts",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.9.2-1",
+    "description": "Fast and local neural text-to-speech engine",
+    "maintainer": "AUR-user",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/piper-tts/"
+  },
+  {
     "name": "python-zxing-cpp",
     "pkgbase": "python-zxing-cpp",
     "distro": "archlinux",
@@ -214,6 +382,42 @@
     "last_updated": "2026-12-11T21:48:59Z",
     "build_status": "published",
     "detail_url": "/packages/python-zxing-cpp/"
+  },
+  {
+    "name": "qtscrcpy",
+    "pkgbase": "qtscrcpy",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "4.2.1-1",
+    "description": "Android real-time screencast control tool",
+    "maintainer": "xiota",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/qtscrcpy/"
+  },
+  {
+    "name": "rayburst",
+    "pkgbase": "rayburst",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "4.1.4-1",
+    "description": "A full-featured download manager rebuilt with Tauri 2, Vue 3, and Rust",
+    "maintainer": "lmartinez-dev",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/rayburst/"
+  },
+  {
+    "name": "rea-agents",
+    "pkgbase": "rea-agents",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "7.1.0-1",
+    "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server",
+    "maintainer": "maintuner",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/rea-agents/"
   },
   {
     "name": "repoq",
@@ -288,6 +492,18 @@
     "detail_url": "/packages/samsung-unified-driver-scanner/"
   },
   {
+    "name": "slidev-cli",
+    "pkgbase": "slidev-cli",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "53.5.2-1",
+    "description": "Presentation Slides for Developers",
+    "maintainer": "carlosal1015",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/slidev-cli/"
+  },
+  {
     "name": "sparkle-bin",
     "pkgbase": "sparkle-bin",
     "distro": "archlinux",
@@ -298,6 +514,18 @@
     "last_updated": "2026-12-04T07:02:34Z",
     "build_status": "published",
     "detail_url": "/packages/sparkle-bin/"
+  },
+  {
+    "name": "storcli",
+    "pkgbase": "storcli",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "007.3811.0000-1",
+    "description": "CLI program for LSI MegaRAID cards",
+    "maintainer": "k0ste",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/storcli/"
   },
   {
     "name": "supergfxctl",
@@ -324,6 +552,66 @@
     "detail_url": "/packages/visual-studio-code-bin/"
   },
   {
+    "name": "vscodium-bin",
+    "pkgbase": "vscodium-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.143.17232-1",
+    "description": "Binary releases of VS Code without MS branding/telemetry/licensing.",
+    "maintainer": "Icelk",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/vscodium-bin/"
+  },
+  {
+    "name": "vscodium-bin-marketplace",
+    "pkgbase": "vscodium-bin-marketplace",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "1.76.0-1",
+    "description": "Enable vscode marketplace in vscodium-bin",
+    "maintainer": "Icelk",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/vscodium-bin-marketplace/"
+  },
+  {
+    "name": "wakatime",
+    "pkgbase": "wakatime",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "2.28.5-2",
+    "description": "Command line interface used by all WakaTime text editor plugins",
+    "maintainer": "Glucy2",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/wakatime/"
+  },
+  {
+    "name": "xmtr-bin",
+    "pkgbase": "xmtr-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "0.4.4-1",
+    "description": "Concurrent traceroute built on trippy that publishes routes, trace several targets at once and see every hop on a map.",
+    "maintainer": "Glucy2",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/xmtr-bin/"
+  },
+  {
+    "name": "y-cruncher",
+    "pkgbase": "y-cruncher",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "0.8.7.9547-1",
+    "description": "The first scalable multi-threaded Pi-benchmark for multi-core systems",
+    "maintainer": "Dominiquini",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/y-cruncher/"
+  },
+  {
     "name": "yubico-authenticator",
     "pkgbase": "yubico-authenticator",
     "distro": "archlinux",
@@ -334,6 +622,30 @@
     "last_updated": "2026-12-15T06:27:02Z",
     "build_status": "published",
     "detail_url": "/packages/yubico-authenticator/"
+  },
+  {
+    "name": "zashboard-bin",
+    "pkgbase": "zashboard-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "3.30.0-1",
+    "description": "A dashboard using clash api",
+    "maintainer": "ycna",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/zashboard-bin/"
+  },
+  {
+    "name": "zensmu-bin",
+    "pkgbase": "zensmu-bin",
+    "distro": "archlinux",
+    "source_type": "aur",
+    "version": "0.13.17-1",
+    "description": "Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry (prebuilt binary)",
+    "maintainer": "brauliobo",
+    "last_updated": "2026-12-24T12:10:59Z",
+    "build_status": "published",
+    "detail_url": "/packages/zensmu-bin/"
   },
   {
     "name": "zulu-17-bin",

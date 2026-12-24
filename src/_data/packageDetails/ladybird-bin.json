@@ -1,0 +1,970 @@
+{
+  "name": "ladybird-bin",
+  "pkgbase": "ladybird-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "CxByte",
+  "submitter": "CxByte",
+  "votes": 23,
+  "popularity": 14.250592,
+  "first_submitted": "2026-11-23T16:22:05Z",
+  "description": "Truly independent web browser (alpha release)",
+  "url": "https://ladybird.org",
+  "licenses": [
+    "BSD-2-Clause"
+  ],
+  "sources": [
+    {
+      "name": "LICENSE-2026.52.0",
+      "url": "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/2026.52.0/LICENSE"
+    },
+    {
+      "name": "ladybird_2026.52.0-1~ubuntu26.04_amd64.deb",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_amd64.deb"
+    },
+    {
+      "name": "ladybird_2026.52.0-1~ubuntu26.04_amd64.deb.asc",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_amd64.deb.asc"
+    },
+    {
+      "name": "ladybird_2026.52.0-1~ubuntu26.04_arm64.deb",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_arm64.deb"
+    },
+    {
+      "name": "ladybird_2026.52.0-1~ubuntu26.04_arm64.deb.asc",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_arm64.deb.asc"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936358",
+  "version": "2026.52.0-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "gcc-libs",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "glib2",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libdrm",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libglvnd",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libpipewire",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libpulse",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libxcb",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "qt6-base",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "qt6-positioning",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "ttf-liberation",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "vulkan-icd-loader",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "wayland",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "xcb-util-wm",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "ffmpeg",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "additional media codecs"
+    }
+  ],
+  "package_size_bytes": 270700967,
+  "files": [
+    {
+      "path": "/opt/ladybird/bin/ladybird",
+      "size_bytes": 17499576
+    },
+    {
+      "path": "/opt/ladybird/bin/ladybird-driver",
+      "size_bytes": 7986384
+    },
+    {
+      "path": "/opt/ladybird/lib/libavcodec-ladybird.so.63 -> libavcodec-ladybird.so.63.24.100",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libavcodec-ladybird.so.63.24.100",
+      "size_bytes": 6481064
+    },
+    {
+      "path": "/opt/ladybird/lib/libavutil-ladybird.so.61 -> libavutil-ladybird.so.61.19.100",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libavutil-ladybird.so.61.19.100",
+      "size_bytes": 1098984
+    },
+    {
+      "path": "/opt/ladybird/lib/libdbus-1.so.3 -> libdbus-1.so.3.38.5",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libdbus-1.so.3.38.5",
+      "size_bytes": 604752
+    },
+    {
+      "path": "/opt/ladybird/lib/libdwarf.so.2 -> libdwarf.so.2.3.3",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libdwarf.so.2.3.3",
+      "size_bytes": 922376
+    },
+    {
+      "path": "/opt/ladybird/lib/libicudata.so.78 -> libicudata.so.78.3",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libicudata.so.78.3",
+      "size_bytes": 27690904
+    },
+    {
+      "path": "/opt/ladybird/lib/libicui18n.so.78 -> libicui18n.so.78.3",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libicui18n.so.78.3",
+      "size_bytes": 4496872
+    },
+    {
+      "path": "/opt/ladybird/lib/libicuuc.so.78 -> libicuuc.so.78.3",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libicuuc.so.78.3",
+      "size_bytes": 2521744
+    },
+    {
+      "path": "/opt/ladybird/lib/libidn2.so.0 -> libidn2.so.0.4.0",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libidn2.so.0.4.0",
+      "size_bytes": 192936
+    },
+    {
+      "path": "/opt/ladybird/lib/libswresample-ladybird.so.7 -> libswresample-ladybird.so.7.6.100",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libswresample-ladybird.so.7.6.100",
+      "size_bytes": 156000
+    },
+    {
+      "path": "/opt/ladybird/lib/libunistring.so.5 -> libunistring.so.5.1.0",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/ladybird/lib/libunistring.so.5.1.0",
+      "size_bytes": 1785824
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-audio",
+      "size_bytes": 2497232
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-camera",
+      "size_bytes": 2344976
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-gpu",
+      "size_bytes": 18262424
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-hub",
+      "size_bytes": 30187536
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-image",
+      "size_bytes": 7774800
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-media",
+      "size_bytes": 3843728
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-net",
+      "size_bytes": 13576168
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-probe",
+      "size_bytes": 8474512
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-render",
+      "size_bytes": 84533072
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-symbolizer",
+      "size_bytes": 1669456
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-video",
+      "size_bytes": 2458256
+    },
+    {
+      "path": "/opt/ladybird/libexec/ladybird-webrtc",
+      "size_bytes": 10054608
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/fonts/NotoEmoji.ttf",
+      "size_bytes": 1997612
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/fonts/SerenitySans-Regular.ttf",
+      "size_bytes": 11904
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/ladybird.svg",
+      "size_bytes": 1248
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/open-parent-directory.png",
+      "size_bytes": 485
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-bookmarks.svg",
+      "size_bytes": 382
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-certificate.svg",
+      "size_bytes": 389
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-crashes.svg",
+      "size_bytes": 335
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-downloads.svg",
+      "size_bytes": 330
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-extensions.svg",
+      "size_bytes": 351
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-history.svg",
+      "size_bytes": 365
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-info.svg",
+      "size_bytes": 368
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-licenses.svg",
+      "size_bytes": 434
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-newtab.svg",
+      "size_bytes": 467
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-settings.svg",
+      "size_bytes": 424
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/16x16/page-support.svg",
+      "size_bytes": 415
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/32x32/filetype-folder.png",
+      "size_bytes": 781
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/32x32/filetype-unknown.png",
+      "size_bytes": 231
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/icons/48x48/app-browser.png",
+      "size_bytes": 2721
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/LICENSES.txt.br",
+      "size_bytes": 73668
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/Noto-COLRv1.ttf",
+      "size_bytes": 4991984
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/WebCompat.json",
+      "size_bytes": 1391
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/about.html",
+      "size_bytes": 2404
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/bookmarks.html",
+      "size_bytes": 50127
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/certificate.html",
+      "size_bytes": 8655
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/crashes.html",
+      "size_bytes": 22131
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/downloads.html",
+      "size_bytes": 21656
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/extensions.html",
+      "size_bytes": 14209
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/history.html",
+      "size_bytes": 20887
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/licenses.html",
+      "size_bytes": 1953
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/logomark-bright.svg",
+      "size_bytes": 1570
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/logomark-dark.svg",
+      "size_bytes": 1611
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/newtab.html",
+      "size_bytes": 421
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings.html",
+      "size_bytes": 90094
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/advanced.js",
+      "size_bytes": 4569
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/appearance.js",
+      "size_bytes": 4209
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/blocking.js",
+      "size_bytes": 8188
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/browsing-behavior.js",
+      "size_bytes": 1285
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/content.js",
+      "size_bytes": 5287
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/dialog-deep-link.js",
+      "size_bytes": 1318
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/feedback.js",
+      "size_bytes": 2266
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/languages.js",
+      "size_bytes": 9166
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/network.js",
+      "size_bytes": 12396
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/permissions.js",
+      "size_bytes": 8034
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/privacy.js",
+      "size_bytes": 8413
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/search.js",
+      "size_bytes": 8241
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/services.js",
+      "size_bytes": 1654
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/startup.js",
+      "size_bytes": 3937
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/settings/tabs.js",
+      "size_bytes": 4842
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/support.html",
+      "size_bytes": 20447
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/version-logomark.js",
+      "size_bytes": 20757
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/version.html",
+      "size_bytes": 89749
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/webui.css",
+      "size_bytes": 5846
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/welcome.css",
+      "size_bytes": 2363
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/welcome.html",
+      "size_bytes": 10063
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/about-pages/welcome.js",
+      "size_bytes": 10671
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/ladybird.css",
+      "size_bytes": 15773
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/build/pdf.mjs",
+      "size_bytes": 891540
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/build/pdf.renderer.mjs",
+      "size_bytes": 245736
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/build/pdf.sandbox.mjs",
+      "size_bytes": 121018
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/build/pdf.worker.mjs",
+      "size_bytes": 2248830
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/altText_add.svg",
+      "size_bytes": 920
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/altText_disclaimer.svg",
+      "size_bytes": 3397
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/altText_done.svg",
+      "size_bytes": 1087
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/altText_spinner.svg",
+      "size_bytes": 2710
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/altText_warning.svg",
+      "size_bytes": 1532
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-check.svg",
+      "size_bytes": 415
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-comment.svg",
+      "size_bytes": 883
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-help.svg",
+      "size_bytes": 2168
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-insert.svg",
+      "size_bytes": 408
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-key.svg",
+      "size_bytes": 1452
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-newparagraph.svg",
+      "size_bytes": 426
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-noicon.svg",
+      "size_bytes": 158
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-note.svg",
+      "size_bytes": 1041
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-paperclip.svg",
+      "size_bytes": 552
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-paragraph.svg",
+      "size_bytes": 1143
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/annotation-pushpin.svg",
+      "size_bytes": 1375
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/checkmark.svg",
+      "size_bytes": 565
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/comment-actionsButton.svg",
+      "size_bytes": 421
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/comment-closeButton.svg",
+      "size_bytes": 1199
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/comment-editButton.svg",
+      "size_bytes": 908
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/comment-popup-editButton.svg",
+      "size_bytes": 1635
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/cursor-editorFreeHighlight.svg",
+      "size_bytes": 2936
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/cursor-editorFreeText.svg",
+      "size_bytes": 1452
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/cursor-editorInk.svg",
+      "size_bytes": 1323
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/cursor-editorTextHighlight.svg",
+      "size_bytes": 5402
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/editor-toolbar-delete.svg",
+      "size_bytes": 909
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/editor-toolbar-edit.svg",
+      "size_bytes": 869
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/findbarButton-next.svg",
+      "size_bytes": 578
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/findbarButton-previous.svg",
+      "size_bytes": 578
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/gv-editor-toolbar-close.svg",
+      "size_bytes": 778
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/gv-toolbarButton-download.svg",
+      "size_bytes": 782
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/loading-icon.gif",
+      "size_bytes": 2545
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/loading.svg",
+      "size_bytes": 1559
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/messageBar_closingButton.svg",
+      "size_bytes": 1092
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/messageBar_info.svg",
+      "size_bytes": 1076
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/messageBar_warning.svg",
+      "size_bytes": 811
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/pages_closeButton.svg",
+      "size_bytes": 284
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/pages_selected.svg",
+      "size_bytes": 355
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/pages_viewArrow.svg",
+      "size_bytes": 705
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/pages_viewButton.svg",
+      "size_bytes": 1406
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-documentProperties.svg",
+      "size_bytes": 417
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-firstPage.svg",
+      "size_bytes": 260
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-handTool.svg",
+      "size_bytes": 1344
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-lastPage.svg",
+      "size_bytes": 257
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-rotateCcw.svg",
+      "size_bytes": 596
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-rotateCw.svg",
+      "size_bytes": 576
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-scrollHorizontal.svg",
+      "size_bytes": 971
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-scrollPage.svg",
+      "size_bytes": 731
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-scrollVertical.svg",
+      "size_bytes": 969
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-scrollWrapped.svg",
+      "size_bytes": 1228
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-selectTool.svg",
+      "size_bytes": 1085
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-spreadEven.svg",
+      "size_bytes": 775
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-spreadNone.svg",
+      "size_bytes": 395
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/secondaryToolbarButton-spreadOdd.svg",
+      "size_bytes": 711
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/signature-properties-row-check.svg",
+      "size_bytes": 296
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-bookmark.svg",
+      "size_bytes": 861
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-currentOutlineItem.svg",
+      "size_bytes": 607
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-download.svg",
+      "size_bytes": 1036
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-editorFreeText.svg",
+      "size_bytes": 498
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-editorHighlight.svg",
+      "size_bytes": 910
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-editorInk.svg",
+      "size_bytes": 1189
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-editorSignature.svg",
+      "size_bytes": 1577
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-editorStamp.svg",
+      "size_bytes": 734
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-menuArrow.svg",
+      "size_bytes": 681
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-menuArrowNova.svg",
+      "size_bytes": 303
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-openFile.svg",
+      "size_bytes": 1400
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-pageDown.svg",
+      "size_bytes": 701
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-pageUp.svg",
+      "size_bytes": 682
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-presentationMode.svg",
+      "size_bytes": 681
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-print.svg",
+      "size_bytes": 927
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-search.svg",
+      "size_bytes": 1234
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-secondaryToolbarToggle.svg",
+      "size_bytes": 1080
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-signaturePropertiesError.svg",
+      "size_bytes": 345
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-signaturePropertiesVerified.svg",
+      "size_bytes": 356
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-viewAttachments.svg",
+      "size_bytes": 570
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-viewLayers.svg",
+      "size_bytes": 671
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-viewOutline.svg",
+      "size_bytes": 332
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-viewThumbnail.svg",
+      "size_bytes": 1396
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-viewsManagerToggle.svg",
+      "size_bytes": 1560
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-zoomIn.svg",
+      "size_bytes": 958
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/toolbarButton-zoomOut.svg",
+      "size_bytes": 472
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/treeitem-collapsed.svg",
+      "size_bytes": 93
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/images/treeitem-expanded.svg",
+      "size_bytes": 94
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/locale/en-US/viewer.ftl",
+      "size_bytes": 33862
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/locale/locale.json",
+      "size_bytes": 28
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/pdfjs-ladybird-storage.mjs",
+      "size_bytes": 503
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/pdfjs-ladybird-transport.mjs",
+      "size_bytes": 1835
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/viewer.css",
+      "size_bytes": 215217
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/viewer.html",
+      "size_bytes": 67901
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/viewer.mjs",
+      "size_bytes": 687142
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_JBIG2",
+      "size_bytes": 12862
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_OPENJPEG",
+      "size_bytes": 2112
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_PDFJS_JBIG2",
+      "size_bytes": 555
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_PDFJS_OPENJPEG",
+      "size_bytes": 1285
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_PDFJS_QCMS",
+      "size_bytes": 1036
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_PDFJS_QUICKJS",
+      "size_bytes": 1075
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_QCMS",
+      "size_bytes": 1121
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/LICENSE_QUICKJS",
+      "size_bytes": 1130
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/jbig2.wasm",
+      "size_bytes": 103671
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/jbig2_nowasm_fallback.js",
+      "size_bytes": 132439
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/openjpeg.wasm",
+      "size_bytes": 220817
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/openjpeg_nowasm_fallback.js",
+      "size_bytes": 338458
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/qcms_bg.wasm",
+      "size_bytes": 96589
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/quickjs-eval.js",
+      "size_bytes": 6232
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/pdfjs/web/wasm/quickjs-eval.wasm",
+      "size_bytes": 469105
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/templates/directory.html",
+      "size_bytes": 1590
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/templates/error.html",
+      "size_bytes": 7343
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/ladybird/utils.js",
+      "size_bytes": 996
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/package-target",
+      "size_bytes": 29
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/themes/Dark.ini",
+      "size_bytes": 569
+    },
+    {
+      "path": "/opt/ladybird/share/Lagom/themes/Default.ini",
+      "size_bytes": 555
+    },
+    {
+      "path": "/usr/bin/ladybird -> /opt/ladybird/bin/ladybird",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/share/applications/org.ladybird.Ladybird.desktop",
+      "size_bytes": 812
+    },
+    {
+      "path": "/usr/share/dbus-1/services/org.ladybird.Ladybird.service",
+      "size_bytes": 75
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/org.ladybird.Ladybird.svg",
+      "size_bytes": 5639
+    },
+    {
+      "path": "/usr/share/licenses/ladybird-bin/LICENSE",
+      "size_bytes": 1342
+    },
+    {
+      "path": "/usr/share/metainfo/org.ladybird.Ladybird.metainfo.xml",
+      "size_bytes": 1863
+    }
+  ],
+  "filename": "ladybird-bin-2026.52.0-1-x86_64.pkg.tar.zst",
+  "sha256": "74fb59f2777c1650ca187093250b7a3910716ac3f43d3986015a565f1e2c501b"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "carapace-bin",
+  "pkgbase": "carapace-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "rsteube",
+  "submitter": "rsteube",
+  "votes": 20,
+  "popularity": 0.664365,
+  "first_submitted": "2022-01-28T09:41:54Z",
+  "description": "A multi-shell completion binary",
+  "url": "https://github.com/carapace-sh/carapace-bin",
+  "licenses": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "carapace-bin_1.8.6_aarch64.tar.gz",
+      "url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.tar.gz"
+    },
+    {
+      "name": "carapace-bin_1.8.6_i686.tar.gz",
+      "url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.tar.gz"
+    },
+    {
+      "name": "carapace-bin_1.8.6_x86_64.tar.gz",
+      "url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.tar.gz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936321",
+  "version": "1.8.6-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "carapace-aws-bin",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "for enriched aws completion"
+    },
+    {
+      "name": "carapace-ffmpeg-bin",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "for FFmpeg completion"
+    },
+    {
+      "name": "carapace-magick-bin",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "for ImageMagick completion"
+    }
+  ],
+  "package_size_bytes": 117615616,
+  "files": [
+    {
+      "path": "/usr/bin/carapace",
+      "size_bytes": 117615616
+    }
+  ],
+  "filename": "carapace-bin-1.8.6-1-x86_64.pkg.tar.zst",
+  "sha256": "bd13179ba2c0c4b34b8af29ae2c0022d9e3c222aefb2b8ec6e3e242813d89255"
+}

@@ -1,0 +1,117 @@
+{
+  "name": "optiscaler-client-bin",
+  "pkgbase": "optiscaler-client-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "nasir91",
+  "submitter": "nasir91",
+  "votes": 2,
+  "popularity": 0.083688,
+  "first_submitted": "2026-06-04T16:00:16Z",
+  "description": "A modern manager for OptiScaler",
+  "url": "https://github.com/Optiscaler-Client/Optiscaler-Client",
+  "licenses": [
+    "GPL3"
+  ],
+  "sources": [
+    {
+      "name": "optiscaler-client-1.1.0.zip",
+      "url": "https://github.com/Optiscaler-Client/Optiscaler-Client/releases/download/OptiscalerClient-1.1.0/OptiscalerClient-1.1.0-linux-x64.zip"
+    },
+    {
+      "name": "optiscaler-client-1.1.0.png",
+      "url": "https://raw.githubusercontent.com/Optiscaler-Client/Optiscaler-Client/OptiscalerClient-1.1.0/assets/icon.png"
+    },
+    {
+      "name": "optiscaler-client.desktop"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936402",
+  "version": "1.1.0-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "fontconfig",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libx11",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libice",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "libsm",
+      "type": "depends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 80831519,
+  "files": [
+    {
+      "path": "/opt/optiscaler-client/OptiscalerClient",
+      "size_bytes": 67661210
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/dlss_version_map.json",
+      "size_bytes": 514
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/dlssg_sm86_manifest.json",
+      "size_bytes": 2767
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/easy_profile_editor_schema.json",
+      "size_bytes": 7538
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/fsr_version_map.json",
+      "size_bytes": 553
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/help-pages.json",
+      "size_bytes": 49733
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/profile_editor_schema.json",
+      "size_bytes": 116147
+    },
+    {
+      "path": "/opt/optiscaler-client/assets/configs/xess_version_map.json",
+      "size_bytes": 229
+    },
+    {
+      "path": "/opt/optiscaler-client/config.json",
+      "size_bytes": 2302
+    },
+    {
+      "path": "/opt/optiscaler-client/libHarfBuzzSharp.so",
+      "size_bytes": 2471408
+    },
+    {
+      "path": "/opt/optiscaler-client/libSkiaSharp.so",
+      "size_bytes": 9244960
+    },
+    {
+      "path": "/usr/bin/optiscaler-client",
+      "size_bytes": 62
+    },
+    {
+      "path": "/usr/share/applications/optiscaler-client.desktop",
+      "size_bytes": 193
+    },
+    {
+      "path": "/usr/share/icons/hicolor/256x256/apps/optiscaler-client.png",
+      "size_bytes": 1273903
+    }
+  ],
+  "filename": "optiscaler-client-bin-1.1.0-1-x86_64.pkg.tar.zst",
+  "sha256": "0e8224dff5c8e3d53854119bf3fcd1cf1d906ab09d87910c79991a72d8b97834"
+}

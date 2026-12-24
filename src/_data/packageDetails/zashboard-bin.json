@@ -1,0 +1,1354 @@
+{
+  "name": "zashboard-bin",
+  "pkgbase": "zashboard-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "ycna",
+  "submitter": "whf920521",
+  "votes": 3,
+  "popularity": 0.000139,
+  "first_submitted": "2025-01-02T02:26:00Z",
+  "description": "A dashboard using clash api",
+  "url": "https://github.com/Zephyruso/zashboard",
+  "licenses": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "name": "zashboard-bin-3.30.0.zip",
+      "url": "https://github.com/Zephyruso/zashboard/releases/download/v3.30.0/dist.zip"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Zephyruso/zashboard/refs/tags/v3.30.0/LICENSE"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936555",
+  "version": "3.30.0-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "clash",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "A rule-based tunnel in Go"
+    },
+    {
+      "name": "sing-box",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "The universal proxy platform"
+    },
+    {
+      "name": "clash-meta",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "Another Clash Kernel"
+    },
+    {
+      "name": "mihomo",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "Another Clash Kernel"
+    }
+  ],
+  "package_size_bytes": 12179678,
+  "files": [
+    {
+      "path": "/usr/share/licenses/zashboard/LICENSE",
+      "size_bytes": 1058
+    },
+    {
+      "path": "/usr/share/zashboard/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 1209
+    },
+    {
+      "path": "/usr/share/zashboard/apple-touch-icon.png",
+      "size_bytes": 1458
+    },
+    {
+      "path": "/usr/share/zashboard/assets/EarthGlobeCard-DQPfbIzt.css",
+      "size_bytes": 234
+    },
+    {
+      "path": "/usr/share/zashboard/assets/EarthGlobeCard-DoiWfNZm.js",
+      "size_bytes": 17658
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF-CLK-r3pe.css",
+      "size_bytes": 107628
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.10-DQ_bSRAw.woff2",
+      "size_bytes": 27624
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.11-xJEl0Qn7.woff2",
+      "size_bytes": 28708
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.12-BdYc2BnB.woff2",
+      "size_bytes": 24600
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.13-CHje4z--.woff2",
+      "size_bytes": 23592
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.14-B8P0k9-w.woff2",
+      "size_bytes": 24264
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.15-XTjB6G3U.woff2",
+      "size_bytes": 24568
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.16-CGrx0kG6.woff2",
+      "size_bytes": 23932
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.17-DF4Myirv.woff2",
+      "size_bytes": 21832
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.18-B0PAR6z3.woff2",
+      "size_bytes": 27572
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.19-UD3cjOho.woff2",
+      "size_bytes": 28644
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.2-DMEzH1nz.woff2",
+      "size_bytes": 8984
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.20-BoETwWca.woff2",
+      "size_bytes": 25808
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.21-BA1joI-W.woff2",
+      "size_bytes": 22000
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.22-CSQ8PcO-.woff2",
+      "size_bytes": 16624
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.23-DxNuswFv.woff2",
+      "size_bytes": 22788
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.24-BDhIpoGs.woff2",
+      "size_bytes": 22932
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.25-BsYLMygu.woff2",
+      "size_bytes": 26292
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.26-scqLGeSY.woff2",
+      "size_bytes": 33156
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.27-CkoAsCbm.woff2",
+      "size_bytes": 29788
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.28-rHp0ZfX3.woff2",
+      "size_bytes": 29796
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.29-Us5r9Sf6.woff2",
+      "size_bytes": 24992
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.3-dms4vLO3.woff2",
+      "size_bytes": 33520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.30-Cg9vQi6e.woff2",
+      "size_bytes": 27008
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.31-bNXiTCwm.woff2",
+      "size_bytes": 23444
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.32-DplFKZDv.woff2",
+      "size_bytes": 20344
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.33-CKB0W4BW.woff2",
+      "size_bytes": 26984
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.34-Du9uXOLi.woff2",
+      "size_bytes": 21692
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.35-CWlA_8HK.woff2",
+      "size_bytes": 25424
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.36-Cz46t3Ya.woff2",
+      "size_bytes": 23912
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.37-BlsNGOwQ.woff2",
+      "size_bytes": 28056
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.38-DJ0gsGkr.woff2",
+      "size_bytes": 28316
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.39-C6jEG-b9.woff2",
+      "size_bytes": 29744
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.4-Bwu8ipJl.woff2",
+      "size_bytes": 30328
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.40-CSyejpiN.woff2",
+      "size_bytes": 25720
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.41-BSvA9FgG.woff2",
+      "size_bytes": 22208
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.42-CiHZS8vd.woff2",
+      "size_bytes": 22804
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.43-Cjvk_R61.woff2",
+      "size_bytes": 29368
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.44-zVfSNld8.woff2",
+      "size_bytes": 24388
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.45-BRh7_Mpv.woff2",
+      "size_bytes": 20004
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.46-DK1P0QpW.woff2",
+      "size_bytes": 20524
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.47-BMSiMsQ6.woff2",
+      "size_bytes": 25068
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.48-BeFFFY8v.woff2",
+      "size_bytes": 27444
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.49-CUC8S5d_.woff2",
+      "size_bytes": 20984
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.5-Bv_grJHv.woff2",
+      "size_bytes": 30252
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.50-D5oFfUPn.woff2",
+      "size_bytes": 29756
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.51-CVC1xkwn.woff2",
+      "size_bytes": 21624
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.52-Cnqe7e1e.woff2",
+      "size_bytes": 22648
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.53--DBwf753.woff2",
+      "size_bytes": 23080
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.54-BezxQdMU.woff2",
+      "size_bytes": 18520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.55-DJxLK3He.woff2",
+      "size_bytes": 26700
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.56-Dz_gkBjT.woff2",
+      "size_bytes": 21568
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.57-DCWWl5yx.woff2",
+      "size_bytes": 23600
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.58-CSAnt1D4.woff2",
+      "size_bytes": 18520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.59-DRoXS9bb.woff2",
+      "size_bytes": 23644
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.6-C_niKnZG.woff2",
+      "size_bytes": 29688
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.60-Cmh44w-h.woff2",
+      "size_bytes": 19768
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.61-DkIt6joh.woff2",
+      "size_bytes": 15012
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.62-DsH0UFp7.woff2",
+      "size_bytes": 21100
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.63-vMZ3kpiE.woff2",
+      "size_bytes": 22244
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.64-DWg5lZ3K.woff2",
+      "size_bytes": 22244
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.65-DqWJwjtH.woff2",
+      "size_bytes": 15512
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.66-B1uzk1zA.woff2",
+      "size_bytes": 12156
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.67-BeARiD4X.woff2",
+      "size_bytes": 6444
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.7-CdN7drQ8.woff2",
+      "size_bytes": 27028
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.70-CmFO_Lxq.woff2",
+      "size_bytes": 4148
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.71-Bzzsrt75.woff2",
+      "size_bytes": 4128
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.72-xbhRiaU-.woff2",
+      "size_bytes": 4136
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.75-DERrzAK_.woff2",
+      "size_bytes": 6392
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.76-BMEx8f4b.woff2",
+      "size_bytes": 30440
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.77-yTFBS9ab.woff2",
+      "size_bytes": 27012
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.78-D8m1YsVu.woff2",
+      "size_bytes": 28312
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.79-BDyAlqCy.woff2",
+      "size_bytes": 29868
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.8-cUG6TyEp.woff2",
+      "size_bytes": 22520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.80-DWqgl_hl.woff2",
+      "size_bytes": 28308
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.81-D0uQeEiD.woff2",
+      "size_bytes": 29160
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.82-r9XyzL8H.woff2",
+      "size_bytes": 29284
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.83-CIWg3-eZ.woff2",
+      "size_bytes": 28868
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.84-B31dyeEm.woff2",
+      "size_bytes": 29948
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.85-BDhS4011.woff2",
+      "size_bytes": 28108
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.86-w00qjmqg.woff2",
+      "size_bytes": 28596
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.87-BpiH4zH4.woff2",
+      "size_bytes": 29580
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.88-DZXe9ihV.woff2",
+      "size_bytes": 27348
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.89-ClSUXW-g.woff2",
+      "size_bytes": 27548
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.9-QSFoAvhE.woff2",
+      "size_bytes": 23620
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.90-qo5GhZr3.woff2",
+      "size_bytes": 26848
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.91-CiB2QwuO.woff2",
+      "size_bytes": 26156
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.92-CLRMALO4.woff2",
+      "size_bytes": 24092
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.93-DzrNOHhG.woff2",
+      "size_bytes": 23652
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.94-gh6bDI8D.woff2",
+      "size_bytes": 21320
+    },
+    {
+      "path": "/usr/share/zashboard/assets/MiSans-VF.95-B0-MMqvr.woff2",
+      "size_bytes": 14552
+    },
+    {
+      "path": "/usr/share/zashboard/assets/NotoColorEmoji-flagsonly-CWWDk9km.ttf",
+      "size_bytes": 913564
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular-4RLkaMCz.css",
+      "size_bytes": 116249
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.10-CtssyhFs.woff2",
+      "size_bytes": 20892
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.11-CShtH1t8.woff2",
+      "size_bytes": 24400
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.12-BB-pCYen.woff2",
+      "size_bytes": 25628
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.13-BlNSshBD.woff2",
+      "size_bytes": 21724
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.14-BE2NXNIi.woff2",
+      "size_bytes": 20100
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.15-CrSldwmR.woff2",
+      "size_bytes": 21604
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.16-Q0Qdk_6F.woff2",
+      "size_bytes": 20396
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.17-DFv5u5f0.woff2",
+      "size_bytes": 20192
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.18-CQ1jY3um.woff2",
+      "size_bytes": 18516
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.19-2oFTX0XP.woff2",
+      "size_bytes": 22292
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.20-BWElgNT7.woff2",
+      "size_bytes": 24296
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.21-BxOB95Fg.woff2",
+      "size_bytes": 22732
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.22-BHEH6e6t.woff2",
+      "size_bytes": 19564
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.23-CGr6OuyE.woff2",
+      "size_bytes": 14928
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.24-CUYsJdTU.woff2",
+      "size_bytes": 19540
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.25-2G6Pj5fI.woff2",
+      "size_bytes": 19556
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.26-4BYTgUbB.woff2",
+      "size_bytes": 22452
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.27-RZd6HM_0.woff2",
+      "size_bytes": 29552
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.28-CLthCpsV.woff2",
+      "size_bytes": 25520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.29-CvIfKqH3.woff2",
+      "size_bytes": 24332
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.3-yZn8Jtzc.woff2",
+      "size_bytes": 6968
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.30-Dw7pf6TT.woff2",
+      "size_bytes": 20844
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.31-D1mdD8z1.woff2",
+      "size_bytes": 21964
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.32-29rPzw43.woff2",
+      "size_bytes": 19940
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.33-B10sd83R.woff2",
+      "size_bytes": 17648
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.34-DhEdK_VG.woff2",
+      "size_bytes": 22304
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.35-tRSXJOk-.woff2",
+      "size_bytes": 18312
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.36-WjvCY05R.woff2",
+      "size_bytes": 21724
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.37-OWAVDRUv.woff2",
+      "size_bytes": 21144
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.38-Dr5eAiBx.woff2",
+      "size_bytes": 23852
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.39-CLENNdc4.woff2",
+      "size_bytes": 22540
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.4-BdThPUim.woff2",
+      "size_bytes": 26768
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.40-6uLLi6KH.woff2",
+      "size_bytes": 24060
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.41-EDlihZLL.woff2",
+      "size_bytes": 19928
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.42-DaiRCFTB.woff2",
+      "size_bytes": 16928
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.43-drVLUKfb.woff2",
+      "size_bytes": 18776
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.44-BycBdt35.woff2",
+      "size_bytes": 24820
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.45-Cxfepkb7.woff2",
+      "size_bytes": 20480
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.46-BpTtdwv4.woff2",
+      "size_bytes": 16584
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.47-CeFpnBH_.woff2",
+      "size_bytes": 17592
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.48-DnmCNI6K.woff2",
+      "size_bytes": 21664
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.49-BNE2u4Xv.woff2",
+      "size_bytes": 24440
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.5-CgtGwcpN.woff2",
+      "size_bytes": 25244
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.50-Bxw4dmoX.woff2",
+      "size_bytes": 18744
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.51-jmyphsAg.woff2",
+      "size_bytes": 24588
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.52-CulN6lkT.woff2",
+      "size_bytes": 17556
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.53-DhZVOsNs.woff2",
+      "size_bytes": 19484
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.54-CziMLiBt.woff2",
+      "size_bytes": 20428
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.55-BC0hFtSK.woff2",
+      "size_bytes": 16188
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.56-BICyoNYG.woff2",
+      "size_bytes": 24276
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.57-hp4xoUhq.woff2",
+      "size_bytes": 20464
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.58-z_FC4CTv.woff2",
+      "size_bytes": 20760
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.59-DPhparo3.woff2",
+      "size_bytes": 16356
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.6-C2GBhyuq.woff2",
+      "size_bytes": 25520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.60-UPxc4n-s.woff2",
+      "size_bytes": 20780
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.61-DlJ4zZgW.woff2",
+      "size_bytes": 17972
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.62-Tc_fex0A.woff2",
+      "size_bytes": 13560
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.63-Uh-pHJes.woff2",
+      "size_bytes": 17880
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.64-oFC1avbq.woff2",
+      "size_bytes": 18648
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.65-BNbYCeIJ.woff2",
+      "size_bytes": 19420
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.66-B3ioPxy_.woff2",
+      "size_bytes": 13564
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.67-C00wGA0R.woff2",
+      "size_bytes": 10828
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.68-CldZK8-K.woff2",
+      "size_bytes": 7592
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.7-ChO_hpC4.woff2",
+      "size_bytes": 25636
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.71-DaDtb-ZS.woff2",
+      "size_bytes": 5272
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.76-D2L_Q6gq.woff2",
+      "size_bytes": 5556
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.77-9dbORObO.woff2",
+      "size_bytes": 26728
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.78-Cypl1jVo.woff2",
+      "size_bytes": 23680
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.79-CiBPaXC1.woff2",
+      "size_bytes": 24680
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.8-wGOTh7aC.woff2",
+      "size_bytes": 22568
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.80-B3d1SNjY.woff2",
+      "size_bytes": 25824
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.81-DY70iBDJ.woff2",
+      "size_bytes": 24824
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.82-Bl4IZYHX.woff2",
+      "size_bytes": 24960
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.83-B3J7TE-s.woff2",
+      "size_bytes": 25248
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.84-B9TTehyD.woff2",
+      "size_bytes": 24568
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.85-TwAn4mVt.woff2",
+      "size_bytes": 25848
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.86-ByX8lF4u.woff2",
+      "size_bytes": 24196
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.87-gsjc_WwZ.woff2",
+      "size_bytes": 24400
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.88-SFjzU1du.woff2",
+      "size_bytes": 25332
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.89-lgyKuu3n.woff2",
+      "size_bytes": 23600
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.9-CHK5jvJK.woff2",
+      "size_bytes": 20220
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.90-CwP8apWu.woff2",
+      "size_bytes": 23664
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.91-LZJyAgqz.woff2",
+      "size_bytes": 23052
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.92-Nc66-kTG.woff2",
+      "size_bytes": 22408
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.93-63Jp74Va.woff2",
+      "size_bytes": 21160
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.94-BrPWvARw.woff2",
+      "size_bytes": 20712
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.95-DD9WveKY.woff2",
+      "size_bytes": 18380
+    },
+    {
+      "path": "/usr/share/zashboard/assets/PingFangSC-Regular.96-B0jYux-x.woff2",
+      "size_bytes": 15200
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular-BpZRJMzz.css",
+      "size_bytes": 96972
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.1-CVOSLrFj.woff2",
+      "size_bytes": 9376
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.10-DlKH4iKg.woff2",
+      "size_bytes": 25132
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.11-B2bjz3XV.woff2",
+      "size_bytes": 28408
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.12-CphJ8LbR.woff2",
+      "size_bytes": 28060
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.13-CLMrzcMP.woff2",
+      "size_bytes": 24332
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.14-RKgNfCrH.woff2",
+      "size_bytes": 26004
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.15-Ca5vv4SK.woff2",
+      "size_bytes": 25224
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.16-B4NqOovv.woff2",
+      "size_bytes": 24044
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.17-De2Nail4.woff2",
+      "size_bytes": 25520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.18-kXG-c7UN.woff2",
+      "size_bytes": 21520
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.19-E5i2iiGz.woff2",
+      "size_bytes": 27116
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.2-DUucF5d7.woff2",
+      "size_bytes": 9036
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.20-DvZJ565i.woff2",
+      "size_bytes": 27772
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.21-DQSA4AXQ.woff2",
+      "size_bytes": 27016
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.22-BXIwECb4.woff2",
+      "size_bytes": 24280
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.23-Czhsl3GK.woff2",
+      "size_bytes": 18824
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.24-D48cK22a.woff2",
+      "size_bytes": 23664
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.25-klptCQM1.woff2",
+      "size_bytes": 24128
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.26-4nsOF7s7.woff2",
+      "size_bytes": 27692
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.27-dsAad__x.woff2",
+      "size_bytes": 34348
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.28-CPDMQ3ce.woff2",
+      "size_bytes": 29668
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.29-BG2a4O42.woff2",
+      "size_bytes": 29360
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.3-BmOPjWcD.woff2",
+      "size_bytes": 13472
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.30-DAb_DKjz.woff2",
+      "size_bytes": 25828
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.31-Dhz1nGOe.woff2",
+      "size_bytes": 26904
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.32-flCuGENH.woff2",
+      "size_bytes": 23680
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.33-BSe60p45.woff2",
+      "size_bytes": 21508
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.34-bq7a5LHc.woff2",
+      "size_bytes": 26672
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.35-jwu9o0s9.woff2",
+      "size_bytes": 22624
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.36-DD0rPK77.woff2",
+      "size_bytes": 26084
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.37-CcTpwDVC.woff2",
+      "size_bytes": 25212
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.38-_fh-2You.woff2",
+      "size_bytes": 28488
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.39-Bou_xq-x.woff2",
+      "size_bytes": 28064
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.4-Ds-ZazYh.woff2",
+      "size_bytes": 33380
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.40-C9oe6jDV.woff2",
+      "size_bytes": 29188
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.41-zmZ5ivUe.woff2",
+      "size_bytes": 24304
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.42-K4b4NKPh.woff2",
+      "size_bytes": 21140
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.43-Cr41-krA.woff2",
+      "size_bytes": 23256
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.44-DI_SYHeo.woff2",
+      "size_bytes": 29884
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.45-D7Um7JGa.woff2",
+      "size_bytes": 25072
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.46-DxkOt2LJ.woff2",
+      "size_bytes": 20664
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.47-79pK8h0I.woff2",
+      "size_bytes": 21388
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.48-CN2viisL.woff2",
+      "size_bytes": 26744
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.49-vmhIi8GD.woff2",
+      "size_bytes": 28044
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.5-Qkbvsn-n.woff2",
+      "size_bytes": 29556
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.50-CR84ttpo.woff2",
+      "size_bytes": 21908
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.51-_1TrHpIZ.woff2",
+      "size_bytes": 29652
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.52-Uw63ufFg.woff2",
+      "size_bytes": 21760
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.53-BWeXh6hj.woff2",
+      "size_bytes": 24252
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.54-DWwMJ9YP.woff2",
+      "size_bytes": 24184
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.55-DH-8qAoe.woff2",
+      "size_bytes": 19720
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.56-AsGxn4EE.woff2",
+      "size_bytes": 29304
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.57-CaOQoGS3.woff2",
+      "size_bytes": 24376
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.58-CjeFmMea.woff2",
+      "size_bytes": 25300
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.59-CrJb07el.woff2",
+      "size_bytes": 19496
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.6-DXa_S07c.woff2",
+      "size_bytes": 31728
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.60-C503vXmR.woff2",
+      "size_bytes": 24752
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.61-D7tlC8ux.woff2",
+      "size_bytes": 21572
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.62-BncONdSA.woff2",
+      "size_bytes": 16620
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.63-BaHDgjCp.woff2",
+      "size_bytes": 23096
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.64-BiNOOBrS.woff2",
+      "size_bytes": 23356
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.65-D73pruBm.woff2",
+      "size_bytes": 23348
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.66-BjCQ3yJ1.woff2",
+      "size_bytes": 16640
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.67-3WFlrX46.woff2",
+      "size_bytes": 15144
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.68-DeDETTxp.woff2",
+      "size_bytes": 11292
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.69-Bh3Wc14l.woff2",
+      "size_bytes": 5092
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.7-616SmtZ6.woff2",
+      "size_bytes": 30412
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.70-BquqOWh2.woff2",
+      "size_bytes": 6208
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.71-C81kdumM.woff2",
+      "size_bytes": 5868
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.72-Dh88ooYM.woff2",
+      "size_bytes": 7020
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.73-DvctZeoT.woff2",
+      "size_bytes": 4716
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.75-B12i_rLh.woff2",
+      "size_bytes": 8272
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.76-C10tivvf.woff2",
+      "size_bytes": 6540
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.77-qHbYdoLq.woff2",
+      "size_bytes": 33048
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.78-spiS1Zxn.woff2",
+      "size_bytes": 29192
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.79-DY0e5pSY.woff2",
+      "size_bytes": 30604
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.8-BNCwivxL.woff2",
+      "size_bytes": 26392
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.80-CrvKWxTG.woff2",
+      "size_bytes": 32228
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.81-BnBI4OlS.woff2",
+      "size_bytes": 30840
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.82-fY5CNIyY.woff2",
+      "size_bytes": 31488
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.83-DsUX6ODB.woff2",
+      "size_bytes": 31728
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.84-Bz9B0Lq9.woff2",
+      "size_bytes": 30912
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.85-CByP8CmQ.woff2",
+      "size_bytes": 32444
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.86-3sdVtRau.woff2",
+      "size_bytes": 31000
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.87-BV022Jch.woff2",
+      "size_bytes": 30920
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.88-BLVNdEr2.woff2",
+      "size_bytes": 31752
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.89-BrxF6FSo.woff2",
+      "size_bytes": 29408
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.9-CzYibq0j.woff2",
+      "size_bytes": 24176
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.90-ittHJuV5.woff2",
+      "size_bytes": 29680
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.91-CXPbdmPk.woff2",
+      "size_bytes": 29160
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.92-npN8rBeT.woff2",
+      "size_bytes": 28084
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.93-CG5JAbOd.woff2",
+      "size_bytes": 26600
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.94-CytZhjF1.woff2",
+      "size_bytes": 26260
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.95-BSb1BRUK.woff2",
+      "size_bytes": 23408
+    },
+    {
+      "path": "/usr/share/zashboard/assets/SarasaUiSC-Regular.96-qRWXLKcM.woff2",
+      "size_bytes": 20892
+    },
+    {
+      "path": "/usr/share/zashboard/assets/TwemojiMozilla-flags-B12sb_Bp.woff2",
+      "size_bytes": 78308
+    },
+    {
+      "path": "/usr/share/zashboard/assets/background-DTLDDGUj.jpg",
+      "size_bytes": 223691
+    },
+    {
+      "path": "/usr/share/zashboard/assets/connection-geoip-database-C9oSHbGB.js",
+      "size_bytes": 12595
+    },
+    {
+      "path": "/usr/share/zashboard/assets/dae-BJ1zpMDJ.jpg",
+      "size_bytes": 8653
+    },
+    {
+      "path": "/usr/share/zashboard/assets/earth-day-O5DYyPrv.webp",
+      "size_bytes": 173438
+    },
+    {
+      "path": "/usr/share/zashboard/assets/earth-night-DiMNTAKM.webp",
+      "size_bytes": 83470
+    },
+    {
+      "path": "/usr/share/zashboard/assets/earth-renderer-Dh_x8rMR.js",
+      "size_bytes": 906134
+    },
+    {
+      "path": "/usr/share/zashboard/assets/earth-surface-DQPefyI6.webp",
+      "size_bytes": 400480
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-CYjKTHss.css",
+      "size_bytes": 2243
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-cyrillic-400-normal-CKu2TFQr.woff2",
+      "size_bytes": 10788
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-cyrillic-400-normal-D9eUeF-O.woff",
+      "size_bytes": 8876
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-cyrillic-ext-400-normal-Cycyekte.woff2",
+      "size_bytes": 17692
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-cyrillic-ext-400-normal-Dd5dApAy.woff",
+      "size_bytes": 15200
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-greek-400-normal-BFCFncbp.woff2",
+      "size_bytes": 12780
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-greek-400-normal-DQ8sF22y.woff",
+      "size_bytes": 10896
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-greek-ext-400-normal-ByG7UNQ2.woff2",
+      "size_bytes": 7964
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-greek-ext-400-normal-ClCfNE6D.woff",
+      "size_bytes": 6972
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-latin-400-normal-66xCkunx.woff",
+      "size_bytes": 21876
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-latin-400-normal-a0AnQzuD.woff2",
+      "size_bytes": 23872
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-latin-ext-400-normal-BCUwhuGB.woff",
+      "size_bytes": 41388
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-latin-ext-400-normal-BLG_mAEf.woff2",
+      "size_bytes": 46400
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-vietnamese-400-normal-DUVG35gE.woff",
+      "size_bytes": 6812
+    },
+    {
+      "path": "/usr/share/zashboard/assets/fira-sans-vietnamese-400-normal-ljDTQFsx.woff2",
+      "size_bytes": 8500
+    },
+    {
+      "path": "/usr/share/zashboard/assets/geoip.worker-CYCCgy29.js",
+      "size_bytes": 28726
+    },
+    {
+      "path": "/usr/share/zashboard/assets/index-CKTMyiYj.css",
+      "size_bytes": 266265
+    },
+    {
+      "path": "/usr/share/zashboard/assets/index-dYB51AKU.js",
+      "size_bytes": 2167813
+    },
+    {
+      "path": "/usr/share/zashboard/assets/metacubex-BlQkOUXT.jpg",
+      "size_bytes": 14267
+    },
+    {
+      "path": "/usr/share/zashboard/assets/palette-DPyxzM37.js",
+      "size_bytes": 79
+    },
+    {
+      "path": "/usr/share/zashboard/favicon-dark.svg",
+      "size_bytes": 395
+    },
+    {
+      "path": "/usr/share/zashboard/favicon.ico",
+      "size_bytes": 15086
+    },
+    {
+      "path": "/usr/share/zashboard/favicon.svg",
+      "size_bytes": 395
+    },
+    {
+      "path": "/usr/share/zashboard/icon.svg",
+      "size_bytes": 395
+    },
+    {
+      "path": "/usr/share/zashboard/index.html",
+      "size_bytes": 1530
+    },
+    {
+      "path": "/usr/share/zashboard/manifest.webmanifest",
+      "size_bytes": 570
+    },
+    {
+      "path": "/usr/share/zashboard/pwa-192x192.png",
+      "size_bytes": 4041
+    },
+    {
+      "path": "/usr/share/zashboard/pwa-512x512.png",
+      "size_bytes": 11527
+    },
+    {
+      "path": "/usr/share/zashboard/pwa-maskable-192x192.png",
+      "size_bytes": 1521
+    },
+    {
+      "path": "/usr/share/zashboard/pwa-maskable-512x512.png",
+      "size_bytes": 6479
+    },
+    {
+      "path": "/usr/share/zashboard/registerSW.js",
+      "size_bytes": 136
+    },
+    {
+      "path": "/usr/share/zashboard/sw.js",
+      "size_bytes": 20863
+    },
+    {
+      "path": "/usr/share/zashboard/workbox-9c191d2f.js",
+      "size_bytes": 15112
+    }
+  ],
+  "filename": "zashboard-bin-3.30.0-1-any.pkg.tar.zst",
+  "sha256": "b8019a62d22c8ae0f3c38ce06104d0ac4bf3976e557b52cfe8ac3b6be1fe45f7"
+}

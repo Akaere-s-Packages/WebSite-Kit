@@ -1,0 +1,1026 @@
+{
+  "name": "y-cruncher",
+  "pkgbase": "y-cruncher",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Dominiquini",
+  "submitter": "kfgz",
+  "votes": 20,
+  "popularity": 0.014058,
+  "first_submitted": "2010-11-17T10:40:37Z",
+  "description": "The first scalable multi-threaded Pi-benchmark for multi-core systems",
+  "url": "http://www.numberworld.org/y-cruncher",
+  "licenses": [
+    "custom"
+  ],
+  "sources": [
+    {
+      "name": "y-cruncher%20v0.8.7.9547-dynamic.tar.xz",
+      "url": "http://www.numberworld.org/y-cruncher/y-cruncher%20v0.8.7.9547-dynamic.tar.xz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936601",
+  "version": "0.8.7.9547-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "gcc-libs",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "numactl",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "onetbb",
+      "type": "depends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 150329409,
+  "files": [
+    {
+      "path": "/etc/xdg/y-cruncher-username.conf",
+      "size_bytes": 628
+    },
+    {
+      "path": "/usr/bin/y-cruncher -> /usr/lib/y-cruncher/y-cruncher",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/05-A64 ~ Kasumi",
+      "size_bytes": 8632400
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/08-NHM ~ Ushio",
+      "size_bytes": 8927184
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/11-SNB ~ Hina",
+      "size_bytes": 11220944
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/12-BD2 ~ Miyu",
+      "size_bytes": 10909648
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/13-HSW ~ Airi",
+      "size_bytes": 11950032
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/14-BDW ~ Kurumi",
+      "size_bytes": 11876304
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/17-SKX ~ Kotori",
+      "size_bytes": 16557968
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/17-ZN1 ~ Yukina",
+      "size_bytes": 9705424
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/18-CNL ~ Shinoa",
+      "size_bytes": 16304016
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/19-ZN2 ~ Kagari",
+      "size_bytes": 11708368
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/22-ZN4 ~ Kizuna",
+      "size_bytes": 14477200
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/24-ZN5 ~ Komari",
+      "size_bytes": 15296400
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Catalan.txt",
+      "size_bytes": 1826
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Euler's Constant.txt",
+      "size_bytes": 2433
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Gamma(1-3).txt",
+      "size_bytes": 1956
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Gamma(1-4).txt",
+      "size_bytes": 1911
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Gamma(1-5).txt",
+      "size_bytes": 1788
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Golden Ratio.txt",
+      "size_bytes": 2286
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Lemniscate.txt",
+      "size_bytes": 2582
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Log(10).txt",
+      "size_bytes": 1980
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Log(2).txt",
+      "size_bytes": 2103
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Pi.txt",
+      "size_bytes": 3468
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Sqrt(2).txt",
+      "size_bytes": 2193
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Zeta(3).txt",
+      "size_bytes": 1847
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/Zeta(5).txt",
+      "size_bytes": 1887
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Digits/e.txt",
+      "size_bytes": 2186
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Libraries.txt",
+      "size_bytes": 2707
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/Tuning.txt",
+      "size_bytes": 10517
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Binaries/libtbb.so.12",
+      "size_bytes": 231768
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/#README.txt",
+      "size_bytes": 9457
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/2^(1d5) - Native.cfg",
+      "size_bytes": 640
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/2^(1d5) - Series.cfg",
+      "size_bytes": 802
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/2^(1d7) - Native.cfg",
+      "size_bytes": 640
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/2^(1d7) - Series.cfg",
+      "size_bytes": 802
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/AiryAi(0).cfg",
+      "size_bytes": 1339
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/AiryBi(0).cfg",
+      "size_bytes": 1340
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/ArcCosh(e).cfg",
+      "size_bytes": 1008
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/ArcCoth(GoldenRatio).cfg",
+      "size_bytes": 992
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/ArcSinh(e).cfg",
+      "size_bytes": 1007
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/ArcTanh(Pi^-1).cfg",
+      "size_bytes": 1135
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/ArcTanh(e^-1).cfg",
+      "size_bytes": 978
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/BesselI(0,1) - Series.cfg",
+      "size_bytes": 798
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/BesselJ(0,1) - Series.cfg",
+      "size_bytes": 799
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/BronzeRatio - Native Invsqrt.cfg",
+      "size_bytes": 866
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Guillera (2008).cfg",
+      "size_bytes": 1167
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Guillera (2019).cfg",
+      "size_bytes": 1059
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Huvent (combined).cfg",
+      "size_bytes": 2881
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Huvent (optimized).cfg",
+      "size_bytes": 5004
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Huvent (original).cfg",
+      "size_bytes": 3369
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - LogPi.cfg",
+      "size_bytes": 1511
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Lupas.cfg",
+      "size_bytes": 1163
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Pilehrood (long).cfg",
+      "size_bytes": 1531
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Pilehrood (short G3).cfg",
+      "size_bytes": 2357
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Pilehrood (short).cfg",
+      "size_bytes": 1260
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Ramanujan (unoptimized).cfg",
+      "size_bytes": 1438
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Ramanujan.cfg",
+      "size_bytes": 1734
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Zuniga (2022).cfg",
+      "size_bytes": 1567
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Catalan - Zuniga (2023).cfg",
+      "size_bytes": 1542
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cbrt(2) - Native.cfg",
+      "size_bytes": 641
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cbrt(2) - Series.cfg",
+      "size_bytes": 803
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cbrt(2) - Series2.cfg",
+      "size_bytes": 809
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cbrt(3) - Native.cfg",
+      "size_bytes": 655
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cbrt(3) - Series.cfg",
+      "size_bytes": 804
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cos(1) - Half Angle Formula.cfg",
+      "size_bytes": 940
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Cos(1) - Series.cfg",
+      "size_bytes": 779
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Dirichlet L(-3,2) - Guillera (2023).cfg",
+      "size_bytes": 1235
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Dirichlet L(-3,2) - Zhi Wei Sun (2023).cfg",
+      "size_bytes": 1164
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Dirichlet L(-7,2) - Guillera (2023).cfg",
+      "size_bytes": 2095
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Dirichlet L(-8,2) - Zuniga (2023).cfg",
+      "size_bytes": 5954
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Erf(1) - Series-e.cfg",
+      "size_bytes": 1414
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Erf(1) - Series.cfg",
+      "size_bytes": 893
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Euler-Gompertz Constant.cfg",
+      "size_bytes": 1014
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d10) - Incomplete Gamma.cfg",
+      "size_bytes": 689
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d10) - Lamprecht.cfg",
+      "size_bytes": 2430
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d24) - Incomplete Gamma.cfg",
+      "size_bytes": 698
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d24) - Lamprecht.cfg",
+      "size_bytes": 3297
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - AGM-Pi.cfg",
+      "size_bytes": 1158
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Brown (2009).cfg",
+      "size_bytes": 1345
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Brown (2011).cfg",
+      "size_bytes": 2747
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Guillera (2023) (G2).cfg",
+      "size_bytes": 2539
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Guillera (2023).cfg",
+      "size_bytes": 2248
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Incomplete Gamma.cfg",
+      "size_bytes": 686
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Zuniga (2024) (G2).cfg",
+      "size_bytes": 2669
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d3) - Zuniga (2024).cfg",
+      "size_bytes": 2366
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - AGM-Pi.cfg",
+      "size_bytes": 1218
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Brown (2009).cfg",
+      "size_bytes": 1505
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Incomplete Gamma.cfg",
+      "size_bytes": 685
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Lemniscate Ebisu (2016).cfg",
+      "size_bytes": 1824
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Lemniscate Zuniga (2023-viii).cfg",
+      "size_bytes": 1846
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Lemniscate Zuniga (2023-x).cfg",
+      "size_bytes": 1599
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d4) - Lemniscate.cfg",
+      "size_bytes": 1033
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d5) - Incomplete Gamma.cfg",
+      "size_bytes": 685
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d5) - Vidunas-Lamprecht (2024).cfg",
+      "size_bytes": 3053
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d6) - AGM-Pi.cfg",
+      "size_bytes": 1431
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d6) - Series-Pi.cfg",
+      "size_bytes": 1263
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d8) - Incomplete Gamma.cfg",
+      "size_bytes": 686
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d8) - Lamprecht.cfg",
+      "size_bytes": 1845
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(1d8) - Vidunas.cfg",
+      "size_bytes": 1541
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(2d3) - AGM-Pi.cfg",
+      "size_bytes": 1086
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(2d3) - Series-Pi.cfg",
+      "size_bytes": 1170
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(3d4) - AGM-Pi.cfg",
+      "size_bytes": 1011
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(3d4) - Lemniscate.cfg",
+      "size_bytes": 1115
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(3d4) - Series-Pi.cfg",
+      "size_bytes": 1334
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(5d6) - AGM-Pi.cfg",
+      "size_bytes": 1463
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gamma(5d6) - Series-Pi.cfg",
+      "size_bytes": 1218
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gauss - AGM.cfg",
+      "size_bytes": 701
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gauss - Lemniscate.cfg",
+      "size_bytes": 826
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gauss - Series.cfg",
+      "size_bytes": 1248
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Gelfond-Schneider Constant.cfg",
+      "size_bytes": 917
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/GoldenRatio - Native Invsqrt.cfg",
+      "size_bytes": 690
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/GoldenRatio - Series.cfg",
+      "size_bytes": 778
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Heegner Number 37 (Class 2).cfg",
+      "size_bytes": 964
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Heegner Number 43.cfg",
+      "size_bytes": 945
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Heegner Number 58 (Class 2).cfg",
+      "size_bytes": 966
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Heegner Number 67.cfg",
+      "size_bytes": 945
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Khinchin-Levy Constant.cfg",
+      "size_bytes": 783
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - AGM-Pi.cfg",
+      "size_bytes": 754
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Ebisu (2016) (G2).cfg",
+      "size_bytes": 2501
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Gauss.cfg",
+      "size_bytes": 1394
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Guillera.cfg",
+      "size_bytes": 2184
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Sebah.cfg",
+      "size_bytes": 1415
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Series-Pi.cfg",
+      "size_bytes": 1162
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-i).cfg",
+      "size_bytes": 2356
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-ii).cfg",
+      "size_bytes": 2261
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-iii) (G2).cfg",
+      "size_bytes": 2087
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-iii).cfg",
+      "size_bytes": 1732
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-iv).cfg",
+      "size_bytes": 1986
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-o).cfg",
+      "size_bytes": 2580
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-v).cfg",
+      "size_bytes": 2257
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-vi) (G2).cfg",
+      "size_bytes": 2934
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-vi).cfg",
+      "size_bytes": 2034
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-vii).cfg",
+      "size_bytes": 2869
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-viii).cfg",
+      "size_bytes": 2821
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-x) (G2).cfg",
+      "size_bytes": 2695
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Lemniscate - Zuniga (2023-x).cfg",
+      "size_bytes": 2141
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Levy's Constant.cfg",
+      "size_bytes": 1096
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(10) - Zuniga (2025).cfg",
+      "size_bytes": 1806
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(11) - Zuniga (2025).cfg",
+      "size_bytes": 904
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(13) - Zuniga (2025).cfg",
+      "size_bytes": 778
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(17) - Zuniga (2025).cfg",
+      "size_bytes": 770
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(19) - Zuniga (2025).cfg",
+      "size_bytes": 772
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - BBP.cfg",
+      "size_bytes": 1971
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Lupas.cfg",
+      "size_bytes": 985
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Machin (3 terms).cfg",
+      "size_bytes": 819
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Machin (4 terms).cfg",
+      "size_bytes": 898
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Xiao (2024) (G2).cfg",
+      "size_bytes": 2889
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Xiao (2024).cfg",
+      "size_bytes": 2113
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-i) (G2).cfg",
+      "size_bytes": 2777
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-i).cfg",
+      "size_bytes": 2066
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-ii) (G3).cfg",
+      "size_bytes": 2470
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-ii).cfg",
+      "size_bytes": 1631
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-iii) (G2).cfg",
+      "size_bytes": 3000
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-iii).cfg",
+      "size_bytes": 2082
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(2) - Zuniga (2024-iv).cfg",
+      "size_bytes": 2417
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(23) - Zuniga (2025).cfg",
+      "size_bytes": 782
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(29) - Zuniga (2025).cfg",
+      "size_bytes": 781
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(3) - Zuniga (2024-i) (G4).cfg",
+      "size_bytes": 2837
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(3) - Zuniga (2024-i).cfg",
+      "size_bytes": 1614
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(3) - Zuniga (2024-ii) (G2).cfg",
+      "size_bytes": 2604
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(3) - Zuniga (2024-ii).cfg",
+      "size_bytes": 1847
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(3) - Zuniga (2025).cfg",
+      "size_bytes": 1886
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(31) - Zuniga (2025).cfg",
+      "size_bytes": 780
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(5) - Zuniga (2024-i) (G3).cfg",
+      "size_bytes": 2645
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(5) - Zuniga (2024-i).cfg",
+      "size_bytes": 1594
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(5) - Zuniga (2025).cfg",
+      "size_bytes": 1799
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(7) - Zuniga (2025).cfg",
+      "size_bytes": 1629
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(Pi) (unoptimized).cfg",
+      "size_bytes": 642
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log(Pi).cfg",
+      "size_bytes": 845
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Log10(2).cfg",
+      "size_bytes": 1086
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/PSI Constant.cfg",
+      "size_bytes": 771
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - BBP (Original).cfg",
+      "size_bytes": 2347
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Bellard.cfg",
+      "size_bytes": 3547
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Brown.cfg",
+      "size_bytes": 927
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Chudnovsky.cfg",
+      "size_bytes": 1047
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Dalzell.cfg",
+      "size_bytes": 942
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Hwang (1997).cfg",
+      "size_bytes": 2873
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Machin.cfg",
+      "size_bytes": 1385
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Ramanujan.cfg",
+      "size_bytes": 1039
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Sharp.cfg",
+      "size_bytes": 943
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Stormer.cfg",
+      "size_bytes": 2081
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi - Takano.cfg",
+      "size_bytes": 2079
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi^-1 - Native.cfg",
+      "size_bytes": 578
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi^Pi.cfg",
+      "size_bytes": 809
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi^Pi^Pi.cfg",
+      "size_bytes": 1268
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Pi^e.cfg",
+      "size_bytes": 813
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Plastic Number - Native.cfg",
+      "size_bytes": 1607
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Ramanujan's Constant.cfg",
+      "size_bytes": 952
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sierpinski's Constant - Direct.cfg",
+      "size_bytes": 1909
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sierpinski's Constant - Optimized.cfg",
+      "size_bytes": 1338
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sin(1) - Half Angle Formula.cfg",
+      "size_bytes": 1078
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sin(1) - Series.cfg",
+      "size_bytes": 781
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sqrt(2) - Fast Series.cfg",
+      "size_bytes": 784
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sqrt(2) - Native Invsqrt.cfg",
+      "size_bytes": 596
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sqrt(2) - Series.cfg",
+      "size_bytes": 769
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sqrt(2)^Sqrt(2).cfg",
+      "size_bytes": 884
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Sqrt(Pi).cfg",
+      "size_bytes": 583
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Universal Parabolic Constant (unoptimized).cfg",
+      "size_bytes": 922
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Universal Parabolic Constant.cfg",
+      "size_bytes": 1247
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Unnormalized Fresnel C(1).cfg",
+      "size_bytes": 913
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Unnormalized Fresnel S(1).cfg",
+      "size_bytes": 916
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Weierstrass Constant.cfg",
+      "size_bytes": 1060
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(2) - Chudnovsky.cfg",
+      "size_bytes": 1259
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(2) - Direct.cfg",
+      "size_bytes": 800
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Amdeberhan-Zeilberger.cfg",
+      "size_bytes": 1140
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Amdeberhan.cfg",
+      "size_bytes": 1073
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Hjortnaes.cfg",
+      "size_bytes": 995
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Mohammed.cfg",
+      "size_bytes": 1255
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Wedeniwski (G2).cfg",
+      "size_bytes": 2277
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Wedeniwski.cfg",
+      "size_bytes": 1354
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-i).cfg",
+      "size_bytes": 1815
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-ii).cfg",
+      "size_bytes": 2183
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-iii).cfg",
+      "size_bytes": 2068
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-iv).cfg",
+      "size_bytes": 1631
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-v).cfg",
+      "size_bytes": 2236
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(3) - Zuniga (2023-vi).cfg",
+      "size_bytes": 2337
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(4) - Chudnovsky.cfg",
+      "size_bytes": 1258
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(4) - Direct.cfg",
+      "size_bytes": 823
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - BBP-Kruse.cfg",
+      "size_bytes": 4391
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - Broadhurst (Huvent 2006).cfg",
+      "size_bytes": 12184
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - Broadhurst (optimized).cfg",
+      "size_bytes": 30400
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - Broadhurst.cfg",
+      "size_bytes": 10603
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - Y.Zhao.cfg",
+      "size_bytes": 2883
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/Zeta(5) - Zhi-Wei Sun (2025).cfg",
+      "size_bytes": 2187
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e - exp(-1).cfg",
+      "size_bytes": 749
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e - exp(0.25)^4.cfg",
+      "size_bytes": 800
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e - exp(0.5)^2.cfg",
+      "size_bytes": 784
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e - exp(1).cfg",
+      "size_bytes": 720
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e^(-e).cfg",
+      "size_bytes": 672
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e^(1de).cfg",
+      "size_bytes": 662
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e^-1 - Native.cfg",
+      "size_bytes": 575
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/e^e.cfg",
+      "size_bytes": 539
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/exp(Pi) - ArcSin(1d2).cfg",
+      "size_bytes": 1379
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/exp(Pi) - Direct.cfg",
+      "size_bytes": 786
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/exp(Pi) - Hyperbolic-2d3.cfg",
+      "size_bytes": 1661
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/exp(Pi) - Hyperbolic.cfg",
+      "size_bytes": 1185
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/i^i - ArcSin(1d2).cfg",
+      "size_bytes": 1374
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Custom Formulas/i^i - exp(Pi).cfg",
+      "size_bytes": 1285
+    },
+    {
+      "path": "/usr/lib/y-cruncher/Username.txt -> /etc/xdg/y-cruncher-username.conf",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/y-cruncher/y-cruncher",
+      "size_bytes": 2100048
+    },
+    {
+      "path": "/usr/share/doc/y-cruncher/USAGE",
+      "size_bytes": 18956
+    },
+    {
+      "path": "/usr/share/licenses/y-cruncher/LICENSE",
+      "size_bytes": 1930
+    }
+  ],
+  "filename": "y-cruncher-0.8.7.9547-1-x86_64.pkg.tar.zst",
+  "sha256": "ffecc86cf1ac85bbba694f659d55ecfc8e8f89ce4f47009c9697d7e07a275069"
+}

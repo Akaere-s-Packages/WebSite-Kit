@@ -1,0 +1,41 @@
+{
+  "name": "intel-mlc",
+  "pkgbase": "intel-mlc",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Glucy2",
+  "submitter": "noctulus",
+  "votes": 2,
+  "popularity": 0.088882,
+  "first_submitted": "2024-10-22T15:39:10Z",
+  "description": "Intel® Memory Latency Checker (Intel® MLC) is a tool used to measure memory latencies and b/w, and how they change with increasing load on the system.",
+  "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html",
+  "licenses": [
+    "LicenseRef-custom"
+  ],
+  "sources": [
+    {
+      "name": "mlc_v3.13.tgz",
+      "url": "https://downloadmirror.intel.com/926327/mlc_v3.13.tgz"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936282",
+  "version": "3.13-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [],
+  "package_size_bytes": 1262379,
+  "files": [
+    {
+      "path": "/usr/bin/mlc",
+      "size_bytes": 363200
+    },
+    {
+      "path": "/usr/share/licenses/intel-mlc/Intel Memory Latency Tools Outbound License Agreement.pdf",
+      "size_bytes": 899179
+    }
+  ],
+  "filename": "intel-mlc-3.13-1-x86_64.pkg.tar.zst",
+  "sha256": "694279227cdd34238148fb993d645931cca214bb02ce955931fb7a08d2261811"
+}

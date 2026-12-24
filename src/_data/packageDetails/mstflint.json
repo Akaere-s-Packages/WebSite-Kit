@@ -1,0 +1,1038 @@
+{
+  "name": "mstflint",
+  "pkgbase": "mstflint",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "k0ste",
+  "submitter": "twinshadow",
+  "votes": 9,
+  "popularity": 0.321521,
+  "first_submitted": "2011-12-28T02:51:48Z",
+  "description": "Open source version of MFT (Mellanox Firmware Tools)",
+  "url": "https://github.com/Mellanox/mstflint",
+  "licenses": [
+    "GPL2",
+    "custom:\"OpenIB.org BSD\""
+  ],
+  "sources": [
+    {
+      "name": "mstflint-4.38.1-1.tar.gz",
+      "url": "https://codeload.github.com/Mellanox/mstflint/tar.gz/refs/tags/v4.38.1-1"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936381",
+  "version": "4.38.1.1-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "python",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "iniparser",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "openssl",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libxml2",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libidn2",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libpsl",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libunistring",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "zlib",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "xz",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "icu",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "keyutils",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "brotli",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "sqlite",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libxml2",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "jsoncpp",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "curl",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libnghttp2",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "muparser",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "rdma-core",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 41003368,
+  "files": [
+    {
+      "path": "/etc/mstflint/ca-bundle.crt",
+      "size_bytes": 200116
+    },
+    {
+      "path": "/usr/bin/mstarchive",
+      "size_bytes": 1903080
+    },
+    {
+      "path": "/usr/bin/mstconfig",
+      "size_bytes": 1486632
+    },
+    {
+      "path": "/usr/bin/mstcongestion",
+      "size_bytes": 749272
+    },
+    {
+      "path": "/usr/bin/mstdevices_info",
+      "size_bytes": 716504
+    },
+    {
+      "path": "/usr/bin/mstefuse",
+      "size_bytes": 794328
+    },
+    {
+      "path": "/usr/bin/mstflint",
+      "size_bytes": 2177512
+    },
+    {
+      "path": "/usr/bin/mstflintlogger",
+      "size_bytes": 186656
+    },
+    {
+      "path": "/usr/bin/mstfwctrl",
+      "size_bytes": 679632
+    },
+    {
+      "path": "/usr/bin/mstfwmanager",
+      "size_bytes": 3082816
+    },
+    {
+      "path": "/usr/bin/mstfwreset",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstfwtrace",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstgenerate_pgcb_commands",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstlink",
+      "size_bytes": 3092840
+    },
+    {
+      "path": "/usr/bin/mstmcra",
+      "size_bytes": 682336
+    },
+    {
+      "path": "/usr/bin/mstmget_temp",
+      "size_bytes": 729072
+    },
+    {
+      "path": "/usr/bin/mstmread",
+      "size_bytes": 678240
+    },
+    {
+      "path": "/usr/bin/mstmtserver",
+      "size_bytes": 686440
+    },
+    {
+      "path": "/usr/bin/mstmwrite",
+      "size_bytes": 678240
+    },
+    {
+      "path": "/usr/bin/mstpcie",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstprivhost",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstreg",
+      "size_bytes": 1441552
+    },
+    {
+      "path": "/usr/bin/mstregdump",
+      "size_bytes": 729304
+    },
+    {
+      "path": "/usr/bin/mstresourcedump",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/mstresourceparse",
+      "size_bytes": 2093
+    },
+    {
+      "path": "/usr/bin/msttokengenerator",
+      "size_bytes": 2345496
+    },
+    {
+      "path": "/usr/bin/mstvpd",
+      "size_bytes": 712400
+    },
+    {
+      "path": "/usr/bin/nvfwreset",
+      "size_bytes": 1018224
+    },
+    {
+      "path": "/usr/include/mstflint/cmdif/icmd_cif_common.h",
+      "size_bytes": 3409
+    },
+    {
+      "path": "/usr/include/mstflint/cmdif/icmd_cif_open.h",
+      "size_bytes": 2744
+    },
+    {
+      "path": "/usr/include/mstflint/common/compatibility.h",
+      "size_bytes": 13238
+    },
+    {
+      "path": "/usr/include/mstflint/common/tools_endianness.h",
+      "size_bytes": 3541
+    },
+    {
+      "path": "/usr/include/mstflint/mtcr.h",
+      "size_bytes": 7520
+    },
+    {
+      "path": "/usr/include/mstflint/mtcr_com_defs.h",
+      "size_bytes": 15559
+    },
+    {
+      "path": "/usr/include/mstflint/mtcr_mf.h",
+      "size_bytes": 6243
+    },
+    {
+      "path": "/usr/include/mstflint/sdk/resource_dump_sdk.h",
+      "size_bytes": 8235
+    },
+    {
+      "path": "/usr/include/mstflint/sdk/resource_dump_segments.h",
+      "size_bytes": 2063
+    },
+    {
+      "path": "/usr/include/mstflint/sdk/resource_dump_segments_be.h",
+      "size_bytes": 3842
+    },
+    {
+      "path": "/usr/include/mstflint/sdk/resource_dump_segments_le.h",
+      "size_bytes": 3808
+    },
+    {
+      "path": "/usr/include/mstflint/sdk/resource_dump_types.h",
+      "size_bytes": 2704
+    },
+    {
+      "path": "/usr/include/mstflint/tools_layouts/adb_to_c_utils.h",
+      "size_bytes": 11364
+    },
+    {
+      "path": "/usr/include/mstflint/tools_layouts/hca_cap_types_enums.h",
+      "size_bytes": 5276
+    },
+    {
+      "path": "/usr/include/mstflint/tools_layouts/icmd_hca_layouts.h",
+      "size_bytes": 24432
+    },
+    {
+      "path": "/usr/include/mstflint/tools_layouts/icmd_layouts.h",
+      "size_bytes": 16722
+    },
+    {
+      "path": "/usr/lib/libmtcr_ul.a -> mstflint/libmtcr_ul.a",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/mstflint/libmtcr_ul.a",
+      "size_bytes": 24704
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/c_dev_mgt.so",
+      "size_bytes": 1642104
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/ccmdif.so",
+      "size_bytes": 1022232
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/cmdif.py",
+      "size_bytes": 9055
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/cmtcr.so",
+      "size_bytes": 981272
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/dev_mgt.py",
+      "size_bytes": 6157
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/device_properties_api.py",
+      "size_bytes": 13149
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/device_properties_constants.py",
+      "size_bytes": 5793
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/device_properties_data.py",
+      "size_bytes": 87433
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/libnvtoolslogger.so",
+      "size_bytes": 587904
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mlxpci/binary_file.py",
+      "size_bytes": 6865
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mlxpci/mlxpci_lib.py",
+      "size_bytes": 25278
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstdump/mstdump.py",
+      "size_bytes": 10117
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/__init__.py",
+      "size_bytes": 1475
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/cmd_reg_mcam.py",
+      "size_bytes": 5702
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/cmd_reg_mfrl.py",
+      "size_bytes": 17921
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/cmd_reg_mpcir.py",
+      "size_bytes": 2982
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/cmd_reg_mroq.py",
+      "size_bytes": 13012
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/cmd_reg_mrsi.py",
+      "size_bytes": 4121
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/drivers_safety_check.py",
+      "size_bytes": 32572
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/hot_reset.py",
+      "size_bytes": 5191
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/logger.py",
+      "size_bytes": 2672
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/mcra.py",
+      "size_bytes": 2986
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/mlnx_peripheral_components.py",
+      "size_bytes": 7932
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/mlxfwreset_mlnxdriver.py",
+      "size_bytes": 27218
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/mlxfwreset_status_checker.py",
+      "size_bytes": 3835
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/mlxfwreset_utils.py",
+      "size_bytes": 9152
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/pci_device.py",
+      "size_bytes": 3702
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mlxfwresetlib/rp_pio_dpc_block.py",
+      "size_bytes": 11025
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwreset/mstfwreset.py",
+      "size_bytes": 137894
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwtrace/fw_trace_utilities.py",
+      "size_bytes": 7964
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwtrace/mstfwtrace.py",
+      "size_bytes": 16693
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstfwtrace/secure_fw_trace.py",
+      "size_bytes": 6193
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstgenerate_pgcb_commands.py",
+      "size_bytes": 22578
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/__init__.py",
+      "size_bytes": 1408
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/CommandFactory.py",
+      "size_bytes": 2177
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/CountersCommand.py",
+      "size_bytes": 2259
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/EventsCommand.py",
+      "size_bytes": 13604
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/LinkCommand.py",
+      "size_bytes": 2183
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/MlxLinkCommand.py",
+      "size_bytes": 5159
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/PcieSwCommand.py",
+      "size_bytes": 3215
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/commands/__init__.py",
+      "size_bytes": 1593
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/data/pcie_event.adb",
+      "size_bytes": 13405
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstpcie/mstpcie.py",
+      "size_bytes": 6269
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mstprivhost/mstprivhost.py",
+      "size_bytes": 19192
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/mtcr.py",
+      "size_bytes": 10692
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/nvtoolslogger.py",
+      "size_bytes": 2201
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/nvtoolslogger_api.py",
+      "size_bytes": 4795
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/regaccess.py",
+      "size_bytes": 30909
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/regaccess_hca_ext_structs.py",
+      "size_bytes": 16299
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/regaccess_switch_ext_structs.py",
+      "size_bytes": 8401
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/mstresourcedump.py",
+      "size_bytes": 12019
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/mstresourceparse.py",
+      "size_bytes": 9091
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/commands/CommandFactory.py",
+      "size_bytes": 2089
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/commands/DumpCommand.py",
+      "size_bytes": 4586
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/commands/QueryCommand.py",
+      "size_bytes": 3239
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/commands/ResDumpCommand.py",
+      "size_bytes": 3848
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/commands/__init__.py",
+      "size_bytes": 1472
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/cresourcedump/CResourceDump.py",
+      "size_bytes": 6003
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/cresourcedump/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/cresourcedump/cresourcedump_types.py",
+      "size_bytes": 2108
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/fetchers/CapabilityFetcher.py",
+      "size_bytes": 1777
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/fetchers/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/filters/SegmentsFilter.py",
+      "size_bytes": 1876
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/filters/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/utils/Exceptions.py",
+      "size_bytes": 1494
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/utils/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/utils/constants.py",
+      "size_bytes": 3723
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/validation/CapabilityValidator.py",
+      "size_bytes": 2101
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourcedump_lib/validation/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/ResourceParseManager.py",
+      "size_bytes": 5577
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/formatters/AdbBasicFormatter.py",
+      "size_bytes": 5072
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/formatters/PcieEventFormatter.py",
+      "size_bytes": 26303
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/formatters/PcieEventJsonFormatter.py",
+      "size_bytes": 5851
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/formatters/SegmentFormatter.py",
+      "size_bytes": 4804
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/formatters/__init__.py",
+      "size_bytes": 1519
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/AdbParser.py",
+      "size_bytes": 30534
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/AdbResourceParser.py",
+      "size_bytes": 16784
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/AddressValueParser.py",
+      "size_bytes": 3201
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/CompactMapParser.py",
+      "size_bytes": 7488
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/MenuParser.py",
+      "size_bytes": 2538
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/RawParser.py",
+      "size_bytes": 3222
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/ResourceParser.py",
+      "size_bytes": 2650
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/parsers/__init__.py",
+      "size_bytes": 1525
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/resource_data/AdbData.py",
+      "size_bytes": 1745
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/resource_data/DataPrinter.py",
+      "size_bytes": 6765
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/resource_data/RawData.py",
+      "size_bytes": 6806
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/resource_data/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/utils/Exceptions.py",
+      "size_bytes": 1458
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/utils/__init__.py",
+      "size_bytes": 1407
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/utils/common_functions.py",
+      "size_bytes": 2576
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/resourceparse_lib/utils/constants.py",
+      "size_bytes": 2549
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/CommandSegment.py",
+      "size_bytes": 2748
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/ErrorSegment.py",
+      "size_bytes": 2991
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/InfoSegment.py",
+      "size_bytes": 3670
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/MenuRecord.py",
+      "size_bytes": 11054
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/MenuSegment.py",
+      "size_bytes": 6732
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/NoticeSegment.py",
+      "size_bytes": 1981
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/RefSegment.py",
+      "size_bytes": 1950
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/ResourceSegment.py",
+      "size_bytes": 3261
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/Segment.py",
+      "size_bytes": 3741
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/SegmentCreator.py",
+      "size_bytes": 3868
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/SegmentFactory.py",
+      "size_bytes": 2086
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/TerminateSegment.py",
+      "size_bytes": 1949
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/resourcetools/segments/__init__.py",
+      "size_bytes": 1546
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/rreg_access.so",
+      "size_bytes": 1632544
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/tools_arg_types.py",
+      "size_bytes": 8008
+    },
+    {
+      "path": "/usr/lib/mstflint/python_tools/tools_version.py",
+      "size_bytes": 2139
+    },
+    {
+      "path": "/usr/lib/mstflint/sdk/libresource_dump_sdk.so",
+      "size_bytes": 1703560
+    },
+    {
+      "path": "/usr/share/doc/mstflint/README",
+      "size_bytes": 9091
+    },
+    {
+      "path": "/usr/share/licenses/mstflint/LICENSE",
+      "size_bytes": 1374
+    },
+    {
+      "path": "/usr/share/man/man1/mstarchive.1.gz",
+      "size_bytes": 463
+    },
+    {
+      "path": "/usr/share/man/man1/mstconfig.1.gz",
+      "size_bytes": 1135
+    },
+    {
+      "path": "/usr/share/man/man1/mstcongestion.1.gz",
+      "size_bytes": 452
+    },
+    {
+      "path": "/usr/share/man/man1/mstflint.1.gz",
+      "size_bytes": 3759
+    },
+    {
+      "path": "/usr/share/man/man1/mstflintlogger.1.gz",
+      "size_bytes": 2143
+    },
+    {
+      "path": "/usr/share/man/man1/mstfwmanager.1.gz",
+      "size_bytes": 1657
+    },
+    {
+      "path": "/usr/share/man/man1/mstfwreset.1.gz",
+      "size_bytes": 827
+    },
+    {
+      "path": "/usr/share/man/man1/mstfwtrace.1.gz",
+      "size_bytes": 874
+    },
+    {
+      "path": "/usr/share/man/man1/mstlink.1.gz",
+      "size_bytes": 2075
+    },
+    {
+      "path": "/usr/share/man/man1/mstmcra.1.gz",
+      "size_bytes": 709
+    },
+    {
+      "path": "/usr/share/man/man1/mstmread.1.gz",
+      "size_bytes": 173
+    },
+    {
+      "path": "/usr/share/man/man1/mstmtserver.1.gz",
+      "size_bytes": 305
+    },
+    {
+      "path": "/usr/share/man/man1/mstmwrite.1.gz",
+      "size_bytes": 184
+    },
+    {
+      "path": "/usr/share/man/man1/mstprivhost.1.gz",
+      "size_bytes": 723
+    },
+    {
+      "path": "/usr/share/man/man1/mstreg.1.gz",
+      "size_bytes": 748
+    },
+    {
+      "path": "/usr/share/man/man1/mstregdump.1.gz",
+      "size_bytes": 373
+    },
+    {
+      "path": "/usr/share/man/man1/mstremote.1.gz",
+      "size_bytes": 2231
+    },
+    {
+      "path": "/usr/share/man/man1/mstresourcedump.1.gz",
+      "size_bytes": 315
+    },
+    {
+      "path": "/usr/share/man/man1/mstserver.1.gz",
+      "size_bytes": 1915
+    },
+    {
+      "path": "/usr/share/man/man1/mstvpd.1.gz",
+      "size_bytes": 534
+    },
+    {
+      "path": "/usr/share/mstflint/Arcus2.csv.xz",
+      "size_bytes": 3120
+    },
+    {
+      "path": "/usr/share/mstflint/ArcusE.csv.xz",
+      "size_bytes": 2904
+    },
+    {
+      "path": "/usr/share/mstflint/ArcusP_TC.csv.xz",
+      "size_bytes": 476
+    },
+    {
+      "path": "/usr/share/mstflint/BlueField.csv.xz",
+      "size_bytes": 9156
+    },
+    {
+      "path": "/usr/share/mstflint/BlueField2.csv.xz",
+      "size_bytes": 13976
+    },
+    {
+      "path": "/usr/share/mstflint/BlueField3.csv.xz",
+      "size_bytes": 30592
+    },
+    {
+      "path": "/usr/share/mstflint/BlueField4.csv.xz",
+      "size_bytes": 33852
+    },
+    {
+      "path": "/usr/share/mstflint/Cable.csv.xz",
+      "size_bytes": 136
+    },
+    {
+      "path": "/usr/share/mstflint/CableQSFP.csv.xz",
+      "size_bytes": 116
+    },
+    {
+      "path": "/usr/share/mstflint/CableQSFPaging.csv.xz",
+      "size_bytes": 136
+    },
+    {
+      "path": "/usr/share/mstflint/CableSFP.csv.xz",
+      "size_bytes": 100
+    },
+    {
+      "path": "/usr/share/mstflint/CableSFP51.csv.xz",
+      "size_bytes": 100
+    },
+    {
+      "path": "/usr/share/mstflint/CableSFP51Paging.csv.xz",
+      "size_bytes": 100
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX2.csv.xz",
+      "size_bytes": 2816
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX4.csv.xz",
+      "size_bytes": 6260
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX4LX.csv.xz",
+      "size_bytes": 5688
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX5.csv.xz",
+      "size_bytes": 7316
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX6.csv.xz",
+      "size_bytes": 10272
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX6DX.csv.xz",
+      "size_bytes": 12976
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX6LX.csv.xz",
+      "size_bytes": 9700
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX7.csv.xz",
+      "size_bytes": 19648
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX8.csv.xz",
+      "size_bytes": 33328
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX8_Pure_PCIe_Switch.csv.xz",
+      "size_bytes": 33752
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX9.csv.xz",
+      "size_bytes": 32832
+    },
+    {
+      "path": "/usr/share/mstflint/ConnectX9_Pure_PCIe_Switch.csv.xz",
+      "size_bytes": 33852
+    },
+    {
+      "path": "/usr/share/mstflint/GB100.csv.xz",
+      "size_bytes": 7664
+    },
+    {
+      "path": "/usr/share/mstflint/GB100_PXUC.csv.xz",
+      "size_bytes": 3932
+    },
+    {
+      "path": "/usr/share/mstflint/GR100.csv.xz",
+      "size_bytes": 16004
+    },
+    {
+      "path": "/usr/share/mstflint/GR150.csv.xz",
+      "size_bytes": 11860
+    },
+    {
+      "path": "/usr/share/mstflint/InfiniScaleIV.csv.xz",
+      "size_bytes": 7328
+    },
+    {
+      "path": "/usr/share/mstflint/NVLink6_Switch.csv.xz",
+      "size_bytes": 75208
+    },
+    {
+      "path": "/usr/share/mstflint/Quantum2.csv.xz",
+      "size_bytes": 31340
+    },
+    {
+      "path": "/usr/share/mstflint/Quantum3.csv.xz",
+      "size_bytes": 71960
+    },
+    {
+      "path": "/usr/share/mstflint/Sagitta.csv.xz",
+      "size_bytes": 320
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum.csv.xz",
+      "size_bytes": 11096
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum2.csv.xz",
+      "size_bytes": 28536
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum3.csv.xz",
+      "size_bytes": 49096
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum4.csv.xz",
+      "size_bytes": 94060
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum5.csv.xz",
+      "size_bytes": 75884
+    },
+    {
+      "path": "/usr/share/mstflint/Spectrum6.csv.xz",
+      "size_bytes": 171716
+    },
+    {
+      "path": "/usr/share/mstflint/SwitchX.csv.xz",
+      "size_bytes": 5528
+    },
+    {
+      "path": "/usr/share/mstflint/Vera.csv.xz",
+      "size_bytes": 4484
+    },
+    {
+      "path": "/usr/share/mstflint/efuse/efuse_config.json",
+      "size_bytes": 1731
+    },
+    {
+      "path": "/usr/share/mstflint/mlxconfig_dbs/mlxconfig_host.db",
+      "size_bytes": 643072
+    },
+    {
+      "path": "/usr/share/mstflint/mlxconfig_dbs/mlxconfig_switch.db",
+      "size_bytes": 159744
+    },
+    {
+      "path": "/usr/share/mstflint/prm_dbs/gpu/ext/register_access_table.adb",
+      "size_bytes": 1117837
+    },
+    {
+      "path": "/usr/share/mstflint/prm_dbs/hca/ext/hca_cap_table.adb",
+      "size_bytes": 443793
+    },
+    {
+      "path": "/usr/share/mstflint/prm_dbs/hca/ext/register_access_table.adb",
+      "size_bytes": 1560686
+    },
+    {
+      "path": "/usr/share/mstflint/prm_dbs/switch/ext/register_access_table.adb",
+      "size_bytes": 2649654
+    }
+  ],
+  "filename": "mstflint-4.38.1.1-1-x86_64.pkg.tar.zst",
+  "sha256": "c8fde84540cb0059d8977d348cbc0cbe25f843d4fb1a8cbd496842f35b6a90ce"
+}

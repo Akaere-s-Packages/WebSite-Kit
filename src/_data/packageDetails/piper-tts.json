@@ -1,0 +1,2283 @@
+{
+  "name": "piper-tts",
+  "pkgbase": "piper-tts",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "AUR-user",
+  "submitter": "AUR-user",
+  "votes": 14,
+  "popularity": 0.3436,
+  "first_submitted": "2025-08-01T21:17:37Z",
+  "description": "Fast and local neural text-to-speech engine",
+  "url": "https://github.com/OHF-Voice/piper1-gpl",
+  "licenses": [
+    "GPL-3.0-or-later"
+  ],
+  "sources": [
+    {
+      "name": "piper1-gpl.git",
+      "url": "https://github.com/OHF-Voice/piper1-gpl.git#tag=v1.9.2"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936341",
+  "version": "1.9.2-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "onnxruntime",
+      "type": "depends",
+      "repo": "aur"
+    },
+    {
+      "name": "python-numpy",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-onnxruntime",
+      "type": "depends",
+      "repo": "aur"
+    },
+    {
+      "name": "python-pathvalidate",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "espeak-ng",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "dictionaries"
+    },
+    {
+      "name": "python-flask",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "http server"
+    },
+    {
+      "name": "python-onnx",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "patch voice with alignment"
+    },
+    {
+      "name": "python-pytorch",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "train"
+    },
+    {
+      "name": "git",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-setuptools",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-build",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-installer",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-wheel",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "python-scikit-build",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "cmake",
+      "type": "makedepends",
+      "repo": "extra"
+    },
+    {
+      "name": "ninja",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 52383679,
+  "files": [
+    {
+      "path": "/usr/bin/piper-tts",
+      "size_bytes": 216
+    },
+    {
+      "path": "/usr/bin/piper_exe",
+      "size_bytes": 137496
+    },
+    {
+      "path": "/usr/include/piper.h",
+      "size_bytes": 9679
+    },
+    {
+      "path": "/usr/lib/libpiper.so",
+      "size_bytes": 1915016
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/METADATA",
+      "size_bytes": 2755
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/RECORD",
+      "size_bytes": 41426
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/WHEEL",
+      "size_bytes": 97
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/entry_points.txt",
+      "size_bytes": 86
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/licenses/COPYING",
+      "size_bytes": 35148
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/licenses/licenses/LICENSE.g2pW-Apache-2.0",
+      "size_bytes": 11629
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts-1.9.2.dist-info/top_level.txt",
+      "size_bytes": 10
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__init__.py",
+      "size_bytes": 252
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__main__.py",
+      "size_bytes": 9221
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 404
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 404
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/__main__.cpython-314.opt-1.pyc",
+      "size_bytes": 12636
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/__main__.cpython-314.pyc",
+      "size_bytes": 12636
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/audio_playback.cpython-314.opt-1.pyc",
+      "size_bytes": 4065
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/audio_playback.cpython-314.pyc",
+      "size_bytes": 4185
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/config.cpython-314.opt-1.pyc",
+      "size_bytes": 7114
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/config.cpython-314.pyc",
+      "size_bytes": 7114
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/const.cpython-314.opt-1.pyc",
+      "size_bytes": 226
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/const.cpython-314.pyc",
+      "size_bytes": 226
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/download_voices.cpython-314.opt-1.pyc",
+      "size_bytes": 10693
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/download_voices.cpython-314.pyc",
+      "size_bytes": 10727
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/g2pw_onnx.cpython-314.opt-1.pyc",
+      "size_bytes": 28953
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/g2pw_onnx.cpython-314.pyc",
+      "size_bytes": 29129
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/http_server.cpython-314.opt-1.pyc",
+      "size_bytes": 19027
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/http_server.cpython-314.pyc",
+      "size_bytes": 19027
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/patch_voice_with_alignment.cpython-314.opt-1.pyc",
+      "size_bytes": 6531
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/patch_voice_with_alignment.cpython-314.pyc",
+      "size_bytes": 6531
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phoneme_ids.cpython-314.opt-1.pyc",
+      "size_bytes": 6948
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phoneme_ids.cpython-314.pyc",
+      "size_bytes": 6948
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_chinese.cpython-314.opt-1.pyc",
+      "size_bytes": 13636
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_chinese.cpython-314.pyc",
+      "size_bytes": 13677
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_espeak.cpython-314.opt-1.pyc",
+      "size_bytes": 5713
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_espeak.cpython-314.pyc",
+      "size_bytes": 5713
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_hebrew.cpython-314.opt-1.pyc",
+      "size_bytes": 2476
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_hebrew.cpython-314.pyc",
+      "size_bytes": 2476
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_japanese.cpython-314.opt-1.pyc",
+      "size_bytes": 14064
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_japanese.cpython-314.pyc",
+      "size_bytes": 14064
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_lithuanian.cpython-314.opt-1.pyc",
+      "size_bytes": 23813
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_lithuanian.cpython-314.pyc",
+      "size_bytes": 23813
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_rules.cpython-314.opt-1.pyc",
+      "size_bytes": 26076
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_rules.cpython-314.pyc",
+      "size_bytes": 26076
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_thai.cpython-314.opt-1.pyc",
+      "size_bytes": 13351
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/phonemize_thai.cpython-314.pyc",
+      "size_bytes": 13399
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/split_voice_for_streaming.cpython-314.opt-1.pyc",
+      "size_bytes": 6699
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/split_voice_for_streaming.cpython-314.pyc",
+      "size_bytes": 6699
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/voice.cpython-314.opt-1.pyc",
+      "size_bytes": 28568
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/__pycache__/voice.cpython-314.pyc",
+      "size_bytes": 28568
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/audio_playback.py",
+      "size_bytes": 2542
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/config.py",
+      "size_bytes": 5715
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/const.py",
+      "size_bytes": 106
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/download_voices.py",
+      "size_bytes": 7754
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ab_dict",
+      "size_bytes": 2774
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/af_dict",
+      "size_bytes": 121473
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/am_dict",
+      "size_bytes": 63878
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/an_dict",
+      "size_bytes": 6691
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ar_dict",
+      "size_bytes": 478165
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/as_dict",
+      "size_bytes": 5005
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/az_dict",
+      "size_bytes": 43773
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ba_dict",
+      "size_bytes": 2098
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/be_dict",
+      "size_bytes": 2652
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/bg_dict",
+      "size_bytes": 87051
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/bn_dict",
+      "size_bytes": 89979
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/bpy_dict",
+      "size_bytes": 5226
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/bs_dict",
+      "size_bytes": 47068
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ca_dict",
+      "size_bytes": 310331
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/chr_dict",
+      "size_bytes": 2859
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/cmn_dict",
+      "size_bytes": 1566347
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/crh_dict",
+      "size_bytes": 9156
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/cs_dict",
+      "size_bytes": 50455
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/cv_dict",
+      "size_bytes": 1344
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/cy_dict",
+      "size_bytes": 43130
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/da_dict",
+      "size_bytes": 245287
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/de_dict",
+      "size_bytes": 69277
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/el_dict",
+      "size_bytes": 72841
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/en_dict",
+      "size_bytes": 168294
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/eo_dict",
+      "size_bytes": 4666
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/es_dict",
+      "size_bytes": 49543
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/et_dict",
+      "size_bytes": 44263
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/eu_dict",
+      "size_bytes": 48841
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/fa_dict",
+      "size_bytes": 318802
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/fi_dict",
+      "size_bytes": 43928
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/fr_dict",
+      "size_bytes": 63979
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ga_dict",
+      "size_bytes": 52673
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/gd_dict",
+      "size_bytes": 49121
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/gn_dict",
+      "size_bytes": 3248
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/grc_dict",
+      "size_bytes": 3433
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/gu_dict",
+      "size_bytes": 82480
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/hak_dict",
+      "size_bytes": 3335
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/haw_dict",
+      "size_bytes": 2443
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/he_dict",
+      "size_bytes": 10697
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/hi_dict",
+      "size_bytes": 92143
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/hr_dict",
+      "size_bytes": 49388
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ht_dict",
+      "size_bytes": 1803
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/hu_dict",
+      "size_bytes": 190421
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/hy_dict",
+      "size_bytes": 62263
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ia_dict",
+      "size_bytes": 331275
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/id_dict",
+      "size_bytes": 43458
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/intonations",
+      "size_bytes": 2584
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/io_dict",
+      "size_bytes": 2165
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/is_dict",
+      "size_bytes": 44354
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/it_dict",
+      "size_bytes": 154408
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ja_dict",
+      "size_bytes": 47652
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/jbo_dict",
+      "size_bytes": 2243
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ka_dict",
+      "size_bytes": 87775
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/kk_dict",
+      "size_bytes": 1859
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/kl_dict",
+      "size_bytes": 2838
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/kn_dict",
+      "size_bytes": 87828
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ko_dict",
+      "size_bytes": 47523
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/kok_dict",
+      "size_bytes": 6394
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ku_dict",
+      "size_bytes": 2265
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ky_dict",
+      "size_bytes": 64977
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/la_dict",
+      "size_bytes": 3806
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/aav/vi",
+      "size_bytes": 111
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/aav/vi-VN-x-central",
+      "size_bytes": 143
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/aav/vi-VN-x-south",
+      "size_bytes": 142
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/eo",
+      "size_bytes": 41
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/ia",
+      "size_bytes": 29
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/io",
+      "size_bytes": 50
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/jbo",
+      "size_bytes": 69
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/lfn",
+      "size_bytes": 135
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/piqd",
+      "size_bytes": 56
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/py",
+      "size_bytes": 140
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/qdb",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/qya",
+      "size_bytes": 173
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/sjn",
+      "size_bytes": 175
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/art/xex",
+      "size_bytes": 103
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/azc/nci",
+      "size_bytes": 114
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/bat/lt",
+      "size_bytes": 28
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/bat/ltg",
+      "size_bytes": 312
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/bat/lv",
+      "size_bytes": 229
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/bnt/sw",
+      "size_bytes": 41
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/bnt/tn",
+      "size_bytes": 42
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/cau/ab",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ccs/ka",
+      "size_bytes": 124
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/cel/cy",
+      "size_bytes": 37
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/cel/ga",
+      "size_bytes": 66
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/cel/gd",
+      "size_bytes": 51
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/cus/om",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/dra/kn",
+      "size_bytes": 55
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/dra/ml",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/dra/ta",
+      "size_bytes": 51
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/dra/te",
+      "size_bytes": 70
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/esx/kl",
+      "size_bytes": 30
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/eu",
+      "size_bytes": 54
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmq/da",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmq/fo",
+      "size_bytes": 104
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmq/is",
+      "size_bytes": 27
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmq/nb",
+      "size_bytes": 87
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmq/sv",
+      "size_bytes": 183
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/af",
+      "size_bytes": 123
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/de",
+      "size_bytes": 42
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en",
+      "size_bytes": 140
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-029",
+      "size_bytes": 335
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-GB-scotland",
+      "size_bytes": 295
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-GB-x-gbclan",
+      "size_bytes": 238
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-GB-x-gbcwmd",
+      "size_bytes": 188
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-GB-x-rp",
+      "size_bytes": 249
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-Shaw",
+      "size_bytes": 119
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-US",
+      "size_bytes": 257
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/en-US-nyc",
+      "size_bytes": 271
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/lb",
+      "size_bytes": 31
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/gmw/nl",
+      "size_bytes": 23
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/grk/el",
+      "size_bytes": 23
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/grk/grc",
+      "size_bytes": 99
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/as",
+      "size_bytes": 42
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/bn",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/bpy",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/gu",
+      "size_bytes": 42
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/hi",
+      "size_bytes": 23
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/kok",
+      "size_bytes": 26
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/mr",
+      "size_bytes": 41
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/ne",
+      "size_bytes": 37
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/or",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/pa",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/sd",
+      "size_bytes": 66
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/si",
+      "size_bytes": 55
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/inc/ur",
+      "size_bytes": 94
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ine/hy",
+      "size_bytes": 61
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ine/hyw",
+      "size_bytes": 365
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ine/sq",
+      "size_bytes": 103
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ira/fa",
+      "size_bytes": 90
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ira/fa-Latn",
+      "size_bytes": 269
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ira/ku",
+      "size_bytes": 40
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ira/ps",
+      "size_bytes": 86
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/iro/chr",
+      "size_bytes": 569
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/itc/la",
+      "size_bytes": 297
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/jpx/ja",
+      "size_bytes": 52
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/ko",
+      "size_bytes": 51
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/map/haw",
+      "size_bytes": 42
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/miz/mto",
+      "size_bytes": 183
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/myn/quc",
+      "size_bytes": 210
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/poz/id",
+      "size_bytes": 134
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/poz/mi",
+      "size_bytes": 367
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/poz/ms",
+      "size_bytes": 430
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/qu",
+      "size_bytes": 88
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/an",
+      "size_bytes": 27
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ca",
+      "size_bytes": 38
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ca-ba",
+      "size_bytes": 80
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ca-nw",
+      "size_bytes": 73
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ca-va",
+      "size_bytes": 81
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/es",
+      "size_bytes": 63
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/es-419",
+      "size_bytes": 167
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/fr",
+      "size_bytes": 79
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/fr-BE",
+      "size_bytes": 84
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/fr-CH",
+      "size_bytes": 86
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ht",
+      "size_bytes": 140
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/it",
+      "size_bytes": 109
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/pap",
+      "size_bytes": 62
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/pt",
+      "size_bytes": 95
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/pt-BR",
+      "size_bytes": 183
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/ro",
+      "size_bytes": 26
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/roa/rup",
+      "size_bytes": 97
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sai/gn",
+      "size_bytes": 47
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sem/am",
+      "size_bytes": 41
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sem/ar",
+      "size_bytes": 50
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sem/he",
+      "size_bytes": 40
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sem/mt",
+      "size_bytes": 41
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sem/ti",
+      "size_bytes": 93
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/cmn",
+      "size_bytes": 686
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/cmn-Latn-pinyin",
+      "size_bytes": 161
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/hak",
+      "size_bytes": 128
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/my",
+      "size_bytes": 56
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/yue",
+      "size_bytes": 194
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/sit/yue-Latn-jyutping",
+      "size_bytes": 213
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/tai/shn",
+      "size_bytes": 92
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/tai/th",
+      "size_bytes": 37
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/az",
+      "size_bytes": 45
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/ba",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/crh",
+      "size_bytes": 101
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/cv",
+      "size_bytes": 40
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/kaa",
+      "size_bytes": 28
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/kk",
+      "size_bytes": 40
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/ky",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/nog",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/tk",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/tr",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/tt",
+      "size_bytes": 23
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/ug",
+      "size_bytes": 24
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/trk/uz",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/urj/et",
+      "size_bytes": 237
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/urj/fi",
+      "size_bytes": 237
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/urj/hu",
+      "size_bytes": 73
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/urj/smj",
+      "size_bytes": 45
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/xgn/mn",
+      "size_bytes": 26
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zle/be",
+      "size_bytes": 52
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zle/ru",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zle/ru-LV",
+      "size_bytes": 280
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zle/ru-cl",
+      "size_bytes": 82
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zle/uk",
+      "size_bytes": 97
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/bg",
+      "size_bytes": 111
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/bs",
+      "size_bytes": 230
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/hr",
+      "size_bytes": 262
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/mk",
+      "size_bytes": 28
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/sl",
+      "size_bytes": 43
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zls/sr",
+      "size_bytes": 250
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zlw/cs",
+      "size_bytes": 23
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zlw/pl",
+      "size_bytes": 38
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lang/zlw/sk",
+      "size_bytes": 24
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lb_dict",
+      "size_bytes": 687931
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lfn_dict",
+      "size_bytes": 2793
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lt_dict",
+      "size_bytes": 49890
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/lv_dict",
+      "size_bytes": 66337
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mi_dict",
+      "size_bytes": 1346
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mk_dict",
+      "size_bytes": 63859
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ml_dict",
+      "size_bytes": 92345
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mn_dict",
+      "size_bytes": 15707
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mr_dict",
+      "size_bytes": 87391
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ms_dict",
+      "size_bytes": 53541
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mt_dict",
+      "size_bytes": 4384
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/mto_dict",
+      "size_bytes": 3960
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/my_dict",
+      "size_bytes": 95948
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/nci_dict",
+      "size_bytes": 1534
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ne_dict",
+      "size_bytes": 95377
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/nl_dict",
+      "size_bytes": 65396
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/no_dict",
+      "size_bytes": 4178
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/nog_dict",
+      "size_bytes": 3294
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/om_dict",
+      "size_bytes": 2302
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/or_dict",
+      "size_bytes": 89246
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/pa_dict",
+      "size_bytes": 79953
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/pap_dict",
+      "size_bytes": 2128
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/phondata",
+      "size_bytes": 594464
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/phondata-manifest",
+      "size_bytes": 22463
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/phonindex",
+      "size_bytes": 48564
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/phontab",
+      "size_bytes": 63700
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/piqd_dict",
+      "size_bytes": 1710
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/pl_dict",
+      "size_bytes": 76620
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/pt_dict",
+      "size_bytes": 140619
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/py_dict",
+      "size_bytes": 2409
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/qdb_dict",
+      "size_bytes": 3028
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/qu_dict",
+      "size_bytes": 1919
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/quc_dict",
+      "size_bytes": 1450
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/qya_dict",
+      "size_bytes": 1939
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ro_dict",
+      "size_bytes": 68538
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ru_dict",
+      "size_bytes": 9053144
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/rup_dict",
+      "size_bytes": 3475
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sd_dict",
+      "size_bytes": 59928
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/shn_dict",
+      "size_bytes": 88172
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/si_dict",
+      "size_bytes": 85384
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sjn_dict",
+      "size_bytes": 1783
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sk_dict",
+      "size_bytes": 50002
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sl_dict",
+      "size_bytes": 45047
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/smj_dict",
+      "size_bytes": 35095
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sq_dict",
+      "size_bytes": 45003
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sr_dict",
+      "size_bytes": 46832
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sv_dict",
+      "size_bytes": 58948
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/sw_dict",
+      "size_bytes": 47804
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ta_dict",
+      "size_bytes": 209553
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/te_dict",
+      "size_bytes": 94837
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/th_dict",
+      "size_bytes": 2301
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ti_dict",
+      "size_bytes": 57920
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/tk_dict",
+      "size_bytes": 20868
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/tn_dict",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/tr_dict",
+      "size_bytes": 46793
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/tt_dict",
+      "size_bytes": 2121
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ug_dict",
+      "size_bytes": 2070
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/uk_dict",
+      "size_bytes": 3492
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/ur_dict",
+      "size_bytes": 133556
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/uz_dict",
+      "size_bytes": 2540
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/vi_dict",
+      "size_bytes": 52608
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Alex",
+      "size_bytes": 128
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Alicia",
+      "size_bytes": 474
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Andrea",
+      "size_bytes": 357
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Andy",
+      "size_bytes": 320
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Annie",
+      "size_bytes": 315
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/AnxiousAndy",
+      "size_bytes": 361
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Demonic",
+      "size_bytes": 3858
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Denis",
+      "size_bytes": 305
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Diogo",
+      "size_bytes": 379
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Gene",
+      "size_bytes": 281
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Gene2",
+      "size_bytes": 283
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Henrique",
+      "size_bytes": 381
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Hugo",
+      "size_bytes": 378
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Jacky",
+      "size_bytes": 267
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Lee",
+      "size_bytes": 338
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Marco",
+      "size_bytes": 467
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Mario",
+      "size_bytes": 270
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Michael",
+      "size_bytes": 270
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Mike",
+      "size_bytes": 112
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Mr serious",
+      "size_bytes": 3193
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Nguyen",
+      "size_bytes": 280
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Reed",
+      "size_bytes": 202
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/RicishayMax",
+      "size_bytes": 233
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/RicishayMax2",
+      "size_bytes": 435
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/RicishayMax3",
+      "size_bytes": 435
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Storm",
+      "size_bytes": 420
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/Tweaky",
+      "size_bytes": 3189
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/UniRobot",
+      "size_bytes": 417
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/adam",
+      "size_bytes": 75
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/anika",
+      "size_bytes": 493
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/anikaRobot",
+      "size_bytes": 512
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/announcer",
+      "size_bytes": 300
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/antonio",
+      "size_bytes": 381
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/aunty",
+      "size_bytes": 358
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/belinda",
+      "size_bytes": 340
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/benjamin",
+      "size_bytes": 201
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/boris",
+      "size_bytes": 224
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/caleb",
+      "size_bytes": 57
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/croak",
+      "size_bytes": 93
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/david",
+      "size_bytes": 112
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/ed",
+      "size_bytes": 287
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/edward",
+      "size_bytes": 151
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/edward2",
+      "size_bytes": 152
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/f1",
+      "size_bytes": 324
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/f2",
+      "size_bytes": 357
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/f3",
+      "size_bytes": 375
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/f4",
+      "size_bytes": 350
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/f5",
+      "size_bytes": 432
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/fast",
+      "size_bytes": 149
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/grandma",
+      "size_bytes": 263
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/grandpa",
+      "size_bytes": 256
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/gustave",
+      "size_bytes": 253
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/ian",
+      "size_bytes": 3168
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/iven",
+      "size_bytes": 261
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/iven2",
+      "size_bytes": 279
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/iven3",
+      "size_bytes": 262
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/iven4",
+      "size_bytes": 261
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/john",
+      "size_bytes": 3186
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/kaukovalta",
+      "size_bytes": 361
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt",
+      "size_bytes": 38
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt2",
+      "size_bytes": 38
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt3",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt4",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt5",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/klatt6",
+      "size_bytes": 39
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/linda",
+      "size_bytes": 350
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m1",
+      "size_bytes": 335
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m2",
+      "size_bytes": 264
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m3",
+      "size_bytes": 300
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m4",
+      "size_bytes": 290
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m5",
+      "size_bytes": 262
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m6",
+      "size_bytes": 188
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m7",
+      "size_bytes": 254
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/m8",
+      "size_bytes": 284
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/marcelo",
+      "size_bytes": 251
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/max",
+      "size_bytes": 225
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/michel",
+      "size_bytes": 404
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/miguel",
+      "size_bytes": 382
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/mike2",
+      "size_bytes": 188
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/norbert",
+      "size_bytes": 3189
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/pablo",
+      "size_bytes": 3142
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/paul",
+      "size_bytes": 284
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/pedro",
+      "size_bytes": 352
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/quincy",
+      "size_bytes": 354
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/rob",
+      "size_bytes": 265
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robert",
+      "size_bytes": 274
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft",
+      "size_bytes": 451
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft2",
+      "size_bytes": 454
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft3",
+      "size_bytes": 455
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft4",
+      "size_bytes": 447
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft5",
+      "size_bytes": 445
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft6",
+      "size_bytes": 287
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft7",
+      "size_bytes": 410
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/robosoft8",
+      "size_bytes": 243
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/sandro",
+      "size_bytes": 530
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/shelby",
+      "size_bytes": 280
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/steph",
+      "size_bytes": 364
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/steph2",
+      "size_bytes": 367
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/steph3",
+      "size_bytes": 377
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/travis",
+      "size_bytes": 383
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/victor",
+      "size_bytes": 253
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/whisper",
+      "size_bytes": 186
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/whisperf",
+      "size_bytes": 392
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/voices/!v/zac",
+      "size_bytes": 275
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeak-ng-data/yue_dict",
+      "size_bytes": 563571
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeakbridge.c",
+      "size_bytes": 9461
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeakbridge.pyi",
+      "size_bytes": 558
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/espeakbridge.so",
+      "size_bytes": 459200
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/g2pw_onnx.py",
+      "size_bytes": 20949
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/LICENSE",
+      "size_bytes": 1056
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/SOURCE",
+      "size_bytes": 36
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/__init__.py",
+      "size_bytes": 5387
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 8215
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 8215
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/__pycache__/hebrew_ipa.cpython-314.opt-1.pyc",
+      "size_bytes": 20024
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/__pycache__/hebrew_ipa.cpython-314.pyc",
+      "size_bytes": 20024
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/hebrew_ipa.py",
+      "size_bytes": 14322
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/hebrew/nakdimon.onnx",
+      "size_bytes": 21312753
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/http_server.py",
+      "size_bytes": 15052
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/img/logo.png",
+      "size_bytes": 8573
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/img/ohf-library.png",
+      "size_bytes": 8612
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/lithuanian/LICENSE",
+      "size_bytes": 19286
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/lithuanian/SOURCE",
+      "size_bytes": 821
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/lithuanian/lt_kirciai.tsv",
+      "size_bytes": 3020751
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/lithuanian/lt_kreipiniai.tsv",
+      "size_bytes": 1687
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/lithuanian/lt_raides.tsv",
+      "size_bytes": 1665
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/patch_voice_with_alignment.py",
+      "size_bytes": 3270
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phoneme_ids.py",
+      "size_bytes": 3509
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_chinese.py",
+      "size_bytes": 9004
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_espeak.py",
+      "size_bytes": 4589
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_hebrew.py",
+      "size_bytes": 1633
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_japanese.py",
+      "size_bytes": 11709
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_lithuanian.py",
+      "size_bytes": 17628
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_rules.py",
+      "size_bytes": 15590
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/phonemize_thai.py",
+      "size_bytes": 12572
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/py.typed",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/rules/LICENSE",
+      "size_bytes": 14868
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/rules/SOURCE",
+      "size_bytes": 1706
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/rules/st.json",
+      "size_bytes": 2097
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/rules/tn.json",
+      "size_bytes": 1761
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/rules/xh.json",
+      "size_bytes": 2633
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/split_voice_for_streaming.py",
+      "size_bytes": 3842
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/__init__.py",
+      "size_bytes": 9287
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 15671
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 15671
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/hint_id_map.json",
+      "size_bytes": 193
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/input_id_map.json",
+      "size_bytes": 628
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/model.onnx",
+      "size_bytes": 4788213
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/tashkeel/target_id_map.json",
+      "size_bytes": 181
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/templates/index.html",
+      "size_bytes": 23734
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__init__.py",
+      "size_bytes": 33
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__main__.py",
+      "size_bytes": 6685
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 201
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 201
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/__main__.cpython-314.opt-1.pyc",
+      "size_bytes": 7893
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/__main__.cpython-314.pyc",
+      "size_bytes": 7893
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/checkpoint.cpython-314.opt-1.pyc",
+      "size_bytes": 3333
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/checkpoint.cpython-314.pyc",
+      "size_bytes": 3333
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/export_generator.cpython-314.opt-1.pyc",
+      "size_bytes": 2590
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/export_generator.cpython-314.pyc",
+      "size_bytes": 2590
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/export_onnx.cpython-314.opt-1.pyc",
+      "size_bytes": 4219
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/export_onnx.cpython-314.pyc",
+      "size_bytes": 4219
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/infer_torch.cpython-314.opt-1.pyc",
+      "size_bytes": 8776
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/infer_torch.cpython-314.pyc",
+      "size_bytes": 8776
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/phoneme_counts.cpython-314.opt-1.pyc",
+      "size_bytes": 13710
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/__pycache__/phoneme_counts.cpython-314.pyc",
+      "size_bytes": 13710
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/checkpoint.py",
+      "size_bytes": 2330
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/export_generator.py",
+      "size_bytes": 1502
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/export_onnx.py",
+      "size_bytes": 3182
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/infer_torch.py",
+      "size_bytes": 6830
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/phoneme_counts.py",
+      "size_bytes": 9095
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__init__.py",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 165
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 165
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/attentions.cpython-314.opt-1.pyc",
+      "size_bytes": 21018
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/attentions.cpython-314.pyc",
+      "size_bytes": 21367
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/commons.cpython-314.opt-1.pyc",
+      "size_bytes": 10286
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/commons.cpython-314.pyc",
+      "size_bytes": 10286
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/config.cpython-314.opt-1.pyc",
+      "size_bytes": 8391
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/config.cpython-314.pyc",
+      "size_bytes": 8391
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/dataset.cpython-314.opt-1.pyc",
+      "size_bytes": 40085
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/dataset.cpython-314.pyc",
+      "size_bytes": 41119
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/lightning.cpython-314.opt-1.pyc",
+      "size_bytes": 41045
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/lightning.cpython-314.pyc",
+      "size_bytes": 41045
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/losses.cpython-314.opt-1.pyc",
+      "size_bytes": 2838
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/losses.cpython-314.pyc",
+      "size_bytes": 2838
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/mel_processing.cpython-314.opt-1.pyc",
+      "size_bytes": 6138
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/mel_processing.cpython-314.pyc",
+      "size_bytes": 6138
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/models.cpython-314.opt-1.pyc",
+      "size_bytes": 41839
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/models.cpython-314.pyc",
+      "size_bytes": 42032
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/modules.cpython-314.opt-1.pyc",
+      "size_bytes": 26652
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/modules.cpython-314.pyc",
+      "size_bytes": 26890
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/mos.cpython-314.opt-1.pyc",
+      "size_bytes": 4558
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/mos.cpython-314.pyc",
+      "size_bytes": 4558
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/transforms.cpython-314.opt-1.pyc",
+      "size_bytes": 7613
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/transforms.cpython-314.pyc",
+      "size_bytes": 7711
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/utils.cpython-314.opt-1.pyc",
+      "size_bytes": 3767
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/__pycache__/utils.cpython-314.pyc",
+      "size_bytes": 3767
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/attentions.py",
+      "size_bytes": 15133
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/commons.py",
+      "size_bytes": 5367
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/config.py",
+      "size_bytes": 10790
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/dataset.py",
+      "size_bytes": 34430
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/lightning.py",
+      "size_bytes": 38217
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/losses.py",
+      "size_bytes": 1557
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/mel_processing.py",
+      "size_bytes": 3956
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/models.py",
+      "size_bytes": 28940
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/modules.py",
+      "size_bytes": 16880
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/__init__.py",
+      "size_bytes": 636
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/__pycache__/__init__.cpython-314.opt-1.pyc",
+      "size_bytes": 1630
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/__pycache__/__init__.cpython-314.pyc",
+      "size_bytes": 1630
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/__pycache__/setup.cpython-314.opt-1.pyc",
+      "size_bytes": 618
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/__pycache__/setup.cpython-314.pyc",
+      "size_bytes": 618
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/monotonic_align/setup.py",
+      "size_bytes": 266
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/mos.py",
+      "size_bytes": 2865
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/transforms.py",
+      "size_bytes": 7457
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/train/vits/utils.py",
+      "size_bytes": 1870
+    },
+    {
+      "path": "/usr/lib/python3.14/site-packages/piper_tts/voice.py",
+      "size_bytes": 25550
+    }
+  ],
+  "filename": "piper-tts-1.9.2-1-x86_64.pkg.tar.zst",
+  "sha256": "5c54990a43ba3d013426c3e4b89e528535ba0845fda9e480e35ca621b0ce54a6"
+}

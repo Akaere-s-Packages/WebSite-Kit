@@ -1,0 +1,63 @@
+{
+  "name": "storcli",
+  "pkgbase": "storcli",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "k0ste",
+  "submitter": "sanerb",
+  "votes": 16,
+  "popularity": 0.041009,
+  "first_submitted": "2015-08-29T19:21:29Z",
+  "description": "CLI program for LSI MegaRAID cards",
+  "url": "https://www.broadcom.com/",
+  "licenses": [
+    "custom"
+  ],
+  "sources": [
+    {
+      "name": "STORCLI_SAS3.5_P39.zip",
+      "url": "https://docs.broadcom.com/docs-and-downloads/host-bus-adapters/host-bus-adapters-common-files/sas_sata_nvme_12g_p39/STORCLI_SAS3.5_P39.zip"
+    },
+    {
+      "name": "STORCLI_SAS3.5_P28.zip",
+      "url": "https://docs.broadcom.com/docs-and-downloads/host-bus-adapters/host-bus-adapters-common-files/sas_sata_nvme_12g_p28/STORCLI_SAS3.5_P28.zip"
+    }
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936543",
+  "version": "007.3811.0000-1",
+  "last_updated": "2026-12-24T12:10:59Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "libarchive",
+      "type": "makedepends",
+      "repo": "core"
+    }
+  ],
+  "package_size_bytes": 17602472,
+  "files": [
+    {
+      "path": "/opt/MegaRAID/storcli/storcli -> /usr/bin/storcli",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/MegaRAID/storcli/storcli64 -> /usr/bin/storcli",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/bin/storcli",
+      "size_bytes": 8893088
+    },
+    {
+      "path": "/usr/bin/storcli-legacy",
+      "size_bytes": 8208384
+    },
+    {
+      "path": "/usr/share/licenses/storcli/LICENSE.pdf",
+      "size_bytes": 501000
+    }
+  ],
+  "filename": "storcli-007.3811.0000-1-x86_64.pkg.tar.zst",
+  "sha256": "ed70f255635a24a053cea9daec9ae86a95e73a073858065bf8a6b4deff614814"
+}
