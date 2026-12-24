@@ -1,13 +1,13 @@
 [
   {
+    "name": "oh-my-pi-bin",
+    "version": "19.8.14-1",
+    "date": "2026-12-24T09:50:40Z"
+  },
+  {
     "name": "claude-code",
     "version": "2.1.358-1",
     "date": "2026-12-24T09:46:27Z"
-  },
-  {
-    "name": "oh-my-pi-bin",
-    "version": "19.8.12-1",
-    "date": "2026-12-23T21:49:20Z"
   },
   {
     "name": "zulu-17-bin",
