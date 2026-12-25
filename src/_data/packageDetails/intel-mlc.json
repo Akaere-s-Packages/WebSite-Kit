@@ -6,7 +6,7 @@
   "maintainer": "Glucy2",
   "submitter": "noctulus",
   "votes": 2,
-  "popularity": 0.088882,
+  "popularity": 0.077076,
   "first_submitted": "2024-10-22T15:39:10Z",
   "description": "Intel® Memory Latency Checker (Intel® MLC) is a tool used to measure memory latencies and b/w, and how they change with increasing load on the system.",
   "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html",
