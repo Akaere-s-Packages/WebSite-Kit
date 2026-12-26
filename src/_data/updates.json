@@ -1,5 +1,10 @@
 [
   {
+    "name": "ddns-go-bin",
+    "version": "6.18.5-1",
+    "date": "2026-12-26T19:24:28Z"
+  },
+  {
     "name": "supergfxctl",
     "version": "5.2.7-3",
     "date": "2026-12-26T02:05:07Z"
@@ -23,11 +28,6 @@
     "name": "infisical",
     "version": "0.46.4-1",
     "date": "2026-12-24T17:11:02Z"
-  },
-  {
-    "name": "ddns-go-bin",
-    "version": "6.18.4-1",
-    "date": "2026-12-24T17:05:31Z"
   },
   {
     "name": "zensmu-bin",

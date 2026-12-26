@@ -11,7 +11,7 @@
   "description": "The first scalable multi-threaded Pi-benchmark for multi-core systems",
   "url": "http://www.numberworld.org/y-cruncher",
   "licenses": [
-    "custom"
+    "LicenseRef-y_cruncher"
   ],
   "sources": [
     {
