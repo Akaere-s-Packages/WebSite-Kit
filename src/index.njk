@@ -7,16 +7,16 @@ permalink: "index.html"
 <div id="content-left-wrapper">
     <div id="content-left">
         <div id="intro" class="box">
-            <h2>AUR Home</h2>
+            <h2>Repository Home</h2>
             <p>
-                Welcome to the <strong>{{ site.title }}</strong>!
-                This repository provides automated package builds for Arch Linux, compiled in clean <code>archlinux:base-devel</code> containers using <code>makepkg</code> via GitHub Actions, signed with GPG, and published to our pacman repository.
+                Welcome to <strong>{{ site.title }}</strong>!
+                This repository provides automated, GPG-signed binary package builds for <strong>Arch Linux</strong> (<code>archlinux</code> via <code>pacman</code>) and <strong>Debian / Ubuntu</strong> (<code>deb</code> via <code>apt</code>), built and tested in clean containers via GitHub Actions.
             </p>
             <p>
-                Please read the <a href="https://wiki.archlinux.org/title/AUR_User_Guidelines" target="_blank" rel="noopener">AUR User Guidelines</a> for more information and the <a href="https://wiki.archlinux.org/title/Arch_Packaging_Standards" target="_blank" rel="noopener">Arch Packaging Standards</a> for PKGBUILD specifications.
+                Please read the <a href="https://wiki.archlinux.org/title/AUR_User_Guidelines" target="_blank" rel="noopener">AUR User Guidelines</a> and <a href="https://www.debian.org/doc/debian-policy/" target="_blank" rel="noopener">Debian Policy Manual</a> for packaging specifications.
             </p>
             <p class="important">
-                DISCLAIMER: AUR packages are user produced content. Any use of the provided files is at your own risk.
+                DISCLAIMER: Packages are community-maintained builds. Any use of the provided files is at your own risk.
             </p>
             <p class="readmore">
                 <a href="/packages/">View all packages...</a>
@@ -24,20 +24,20 @@ permalink: "index.html"
         </div>
 
         <div id="getting-started" class="box">
-            <h2>Getting Started</h2>
+            <h2>Getting Started — Arch Linux (<code>archlinux</code>)</h2>
             <p>
-                This is a GPG-signed <a href="https://wiki.archlinux.org/title/Pacman" target="_blank" rel="noopener">pacman</a> binary repository. Unlike the AUR itself, packages here install directly; no local build is required.
+                GPG-signed <a href="https://wiki.archlinux.org/title/Pacman" target="_blank" rel="noopener">pacman</a> binary repository (<code>x86_64</code>). Packages install directly without local compilation.
             </p>
 
             <h4>1. Add the repository</h4>
             <p>Append the following section to <code>/etc/pacman.conf</code>:</p>
-            <pre><code>[akaere]
+            <pre><code>[{{ site.repoName }}]
 SigLevel = Required
-Server = https://repo.lilithya.su/archlinux/$arch</code></pre>
+Server = {{ site.repoBaseUrl }}/archlinux/$arch</code></pre>
 
             <h4>2. Import the signing key</h4>
             <p>Download the repository public key, add it to pacman's keyring, and locally sign it:</p>
-            <pre><code>curl -fO https://repo.lilithya.su/akaere.gpg
+            <pre><code>curl -fO {{ site.repoBaseUrl }}/akaere.gpg
 sudo pacman-key --add akaere.gpg
 fingerprint="$(gpg --show-keys --with-colons akaere.gpg |
   awk -F: '$1 == "fpr" { print $10; exit }')"
@@ -46,6 +46,29 @@ sudo pacman-key --lsign-key "$fingerprint"</code></pre>
             <h4>3. Refresh and install</h4>
             <pre><code>sudo pacman -Syu
 sudo pacman -S &lt;package-name&gt;</code></pre>
+        </div>
+
+        <div id="getting-started-deb" class="box">
+            <h2>Getting Started — Debian &amp; Ubuntu (<code>deb</code>)</h2>
+            <p>
+                GPG-signed APT binary repository supporting <strong>Debian 12+</strong> and <strong>Ubuntu 22.04+</strong> on <code>amd64</code> and <code>arm64</code>.
+            </p>
+
+            <h4>Option A: Quick setup script</h4>
+            <pre><code>curl -fsSL {{ site.repoBaseUrl }}/deb/repo.sh | sudo bash</code></pre>
+
+            <h4>Option B: Manual DEB822 configuration</h4>
+            <pre><code>sudo curl -fsSL {{ site.repoBaseUrl }}/deb/akaere.gpg -o /usr/share/keyrings/akaere.asc
+sudo tee /etc/apt/sources.list.d/akaere.sources &gt;/dev/null &lt;&lt;EOF
+Types: deb
+URIs: {{ site.repoBaseUrl }}/deb
+Suites: stable
+Components: main
+Architectures: $(dpkg --print-architecture)
+Signed-By: /usr/share/keyrings/akaere.asc
+EOF
+sudo apt update
+sudo apt install &lt;package-name&gt;</code></pre>
         </div>
 
         <div id="news">
@@ -64,8 +87,8 @@ sudo pacman -S &lt;package-name&gt;</code></pre>
             <h4>Submitting Packages</h4>
             <div class="article-content">
                 <p>
-                    All package recipes are maintained via the <a href="{{ site.githubRepo }}" target="_blank" rel="noopener">Registry</a> repository.
-                    Pull requests trigger automated dry-run builds and package file diff previews.
+                    All package recipes are maintained via the <a href="{{ site.githubRepo }}" target="_blank" rel="noopener">Registry</a> repository (<code>archlinux/</code>, <code>deb/</code>, and <code>nix/</code>).
+                    Pull requests trigger automated dry-run builds, container tests, and package file diff previews.
                 </p>
             </div>
             <h4>Discussion &amp; Issues</h4>
@@ -103,11 +126,12 @@ sudo pacman -S &lt;package-name&gt;</code></pre>
 
         <table>
             <tbody>
-                {% for item in updates %}
+                {% for item in catalog.updates %}
+                {% set itemRepo = item.repo or item.distro or 'archlinux' %}
                 <tr>
                     <td class="pkg-name">
-                        <a href="/packages/{{ item.name }}/">
-                            {{ item.name }} {{ item.version }}
+                        <a href="{{ item.detail_url or ('/packages/' + itemRepo + '/' + item.name + '/') }}">
+                            <small>[{{ itemRepo }}]</small> {{ item.name }} {{ item.version }}
                         </a>
                     </td>
                     <td class="pkg-date">
@@ -125,35 +149,35 @@ sudo pacman -S &lt;package-name&gt;</code></pre>
             <tbody>
                 <tr>
                     <td class="stat-desc">Packages</td>
-                    <td>{{ stats.packages }}</td>
+                    <td>{{ catalog.stats.packages }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Orphan Packages</td>
-                    <td>{{ stats.orphan_packages }}</td>
+                    <td>{{ catalog.stats.orphan_packages }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Packages added in the past 7 days</td>
-                    <td>{{ stats.added_7_days }}</td>
+                    <td>{{ catalog.stats.added_7_days }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Packages updated in the past 7 days</td>
-                    <td>{{ stats.updated_7_days }}</td>
+                    <td>{{ catalog.stats.updated_7_days }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Packages updated in the past year</td>
-                    <td>{{ stats.updated_year }}</td>
+                    <td>{{ catalog.stats.updated_year }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Packages never updated</td>
-                    <td>{{ stats.never_updated }}</td>
+                    <td>{{ catalog.stats.never_updated }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Registered Users</td>
-                    <td>{{ stats.registered_users }}</td>
+                    <td>{{ catalog.stats.registered_users }}</td>
                 </tr>
                 <tr>
                     <td class="stat-desc">Package Maintainers</td>
-                    <td>{{ stats.package_maintainers }}</td>
+                    <td>{{ catalog.stats.package_maintainers }}</td>
                 </tr>
             </tbody>
         </table>
@@ -165,11 +189,11 @@ sudo pacman -S &lt;package-name&gt;</code></pre>
             <tbody>
                 <tr>
                     <td><a href="/packages/?SeB=m&amp;K=Lilithya">Packages</a></td>
-                    <td>{{ stats.my_packages }}</td>
+                    <td>{{ catalog.stats.my_packages }}</td>
                 </tr>
                 <tr>
                     <td><a href="/packages/?status=failed">Out of Date</a></td>
-                    <td>{{ stats.my_outdated }}</td>
+                    <td>{{ catalog.stats.my_outdated }}</td>
                 </tr>
             </tbody>
         </table>
