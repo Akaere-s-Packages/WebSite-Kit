@@ -49,20 +49,19 @@
 ```
 
 ### Key Modules & Data Flow
-1. **Global Data Cascade (`src/_data/`)**:
-   - `site.js`: Dynamic site-wide metadata (`title`, `aurwebVersion: "18.0.0"`, `repoName: "akaere"`, `githubRepo`, `buildTime`).
-   - `packages.json`: Summary array of all packages (`name`, `pkgbase`, `version`, `maintainer`, `last_updated`, `build_status`, `detail_url`).
-   - `stats.json`: Repository aggregate metrics (`packages`, `updated_7_days`, `maintainers`).
-   - `updates.json`: Ordered list of recent package releases displayed on the homepage dashboard.
-   - `packageDetails/<pkg>.json`: Deep metadata per package (dependencies, optdepends, sources, files list, votes, licenses).
+1. **Global Data Cascade (`src/_data/` & `lib/repoData.mjs`)**:
+   - `site.js`: Dynamic site-wide metadata (`title`, `aurwebVersion: "18.0.0"`, `repoName: "akaere"`, `repoBaseUrl`, `githubRepo`, `buildTime`).
+   - `repos/<repo>.json`: CI-generated per-repository summary arrays (`archlinux.json`, `deb.json`, ...) written independently by each repository pipeline to avoid cross-pipeline git conflicts.
+   - `packageDetails/<repo>/<pkg>.json`: CI-generated deep metadata per repository and package (dependencies, multi-arch `artifacts`, sources, files list, licenses).
+   - `eleventyConfig.addGlobalData("catalog", ...)` (`lib/repoData.mjs`): Build-time aggregator exposing `catalog.{packages, details, stats, updates}` across `repos/*.json` and `packageDetails/<repo>/*.json`, with automatic fallback to pre-sharding flat `src/_data/{packages,stats}.json` and `src/_data/packageDetails/*.json`.
 
 2. **Template Pagination & Detail Fallback**:
-   - `src/packages/detail.njk` paginates over `packages` (size 1, alias `pkg`), generating `/packages/<pkg.name>/index.html`.
+   - `src/packages/detail.njk` paginates over `catalog.packages` (size 1, alias `pkg`), generating `/packages/<repo>/<pkg.name>/index.html`.
    - Uses progressive detail resolution:
      ```jinja2
-     {% set details = packageDetails[pkg.name] or pkg %}
+     {% set details = (catalog.details[repoKey] and catalog.details[repoKey][pkg.name]) or pkg %}
      ```
-     If deep metadata exists in `packageDetails/<pkg>.json`, it is merged and preferred; otherwise, it falls back to summary metadata in `packages.json`.
+     If deep metadata exists in `packageDetails/<repo>/<pkg>.json` (or legacy flat `packageDetails/<pkg>.json`), it is merged and preferred; otherwise, it falls back to summary metadata.
 
 3. **Dual API Contract & Post-Build Mirroring**:
    - External tools (such as `diff-against-published.py` in the `Registry` repo) consume both root-level and `/data/`-prefixed endpoints.

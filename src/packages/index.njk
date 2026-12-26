@@ -11,6 +11,14 @@ permalink: "packages/index.html"
             <legend>Enter search criteria</legend>
             <div class="filter-row primary-row">
                 <div class="filter-group">
+                    <label for="id_repo">Repository</label>
+                    <select id="id_repo" name="repo">
+                        <option value="" selected>All</option>
+                        <option value="archlinux">archlinux (Pacman)</option>
+                        <option value="deb">deb (APT)</option>
+                    </select>
+                </div>
+                <div class="filter-group">
                     <label for="id_seb">Search by</label>
                     <select id="id_seb" name="SeB">
                         <option value="nd" selected>Name, Description</option>
@@ -41,6 +49,7 @@ permalink: "packages/index.html"
                     <label for="id_sort_by">Sort by</label>
                     <select id="id_sort_by" name="SB">
                         <option value="n">Name</option>
+                        <option value="m">Maintainer</option>
                         <option value="l" selected>Last modified</option>
                     </select>
                 </div>
@@ -58,12 +67,13 @@ permalink: "packages/index.html"
 
 <div id="pkglist-results" class="box">
     <div class="pkglist-stats">
-        <p><span id="pkg-count">{{ packages.length }}</span> packages found.</p>
+        <p><span id="pkg-count">{{ catalog.packages.length }}</span> packages found.</p>
     </div>
 
     <table id="pkglist-table" class="results">
         <thead>
             <tr>
+                <th>Repo</th>
                 <th><a href="#" class="sort-header" data-sort="n">Name</a></th>
                 <th>Version</th>
                 <th>Description</th>
@@ -73,8 +83,10 @@ permalink: "packages/index.html"
             </tr>
         </thead>
         <tbody id="pkglist-tbody">
-            {% for pkg in packages %}
+            {% for pkg in catalog.packages %}
+            {% set pkgRepo = pkg.repo or pkg.distro or 'archlinux' %}
             <tr class="pkg-row"
+                data-repo="{{ pkgRepo }}"
                 data-name="{{ pkg.name }}"
                 data-pkgbase="{{ pkg.pkgbase or pkg.name }}"
                 data-version="{{ pkg.version }}"
@@ -82,7 +94,8 @@ permalink: "packages/index.html"
                 data-maintainer="{{ pkg.maintainer or 'Lilithya' }}"
                 data-updated="{{ pkg.last_updated }}"
                 data-status="{{ pkg.build_status }}">
-                <td><a href="/packages/{{ pkg.name }}/">{{ pkg.name }}</a></td>
+                <td><code>{{ pkgRepo }}</code></td>
+                <td><a href="{{ pkg.detail_url or ('/packages/' + pkgRepo + '/' + pkg.name + '/') }}">{{ pkg.name }}</a></td>
                 <td>{{ pkg.version }}</td>
                 <td class="wrap">{{ pkg.description or '' }}</td>
                 <td>{{ pkg.maintainer or 'Lilithya' }}</td>
@@ -97,7 +110,7 @@ permalink: "packages/index.html"
             </tr>
             {% endfor %}
             <tr id="empty-row" class="empty" style="display: none;">
-                <td colspan="6">No packages matched your search criteria.</td>
+                <td colspan="7">No packages matched your search criteria.</td>
             </tr>
         </tbody>
     </table>
@@ -106,6 +119,7 @@ permalink: "packages/index.html"
 <script>
 (function() {
     const form = document.getElementById('pkglist-search-form');
+    const repoSelect = document.getElementById('id_repo');
     const qInput = document.getElementById('id_q');
     const sebSelect = document.getElementById('id_seb');
     const statusSelect = document.getElementById('id_status');
@@ -125,6 +139,7 @@ permalink: "packages/index.html"
     }
 
     function applyFilterAndSort(syncUrl = true) {
+        const repoFilter = (repoSelect.value || '').toLowerCase();
         const rawQuery = (qInput.value || '').trim();
         const query = rawQuery.toLowerCase();
         const terms = query ? query.split(/\s+/).filter(Boolean) : [];
@@ -137,17 +152,21 @@ permalink: "packages/index.html"
         const visibleRows = [];
 
         rows.forEach(row => {
+            const rowRepo = (row.dataset.repo || '').toLowerCase();
             const name = (row.dataset.name || '').toLowerCase();
             const pkgbase = (row.dataset.pkgbase || '').toLowerCase();
             const desc = (row.dataset.description || '').toLowerCase();
             const maintainer = (row.dataset.maintainer || '').toLowerCase();
             const rowStatus = (row.dataset.status || '').toLowerCase();
 
-            // Normalized with spaces to support hyphenated matches like 'rog control'
             const nameNormalized = name.replace(/[-_.]/g, ' ');
             const pkgbaseNormalized = pkgbase.replace(/[-_.]/g, ' ');
 
-            // Status filter
+            let matchRepo = true;
+            if (repoFilter) {
+                matchRepo = rowRepo === repoFilter;
+            }
+
             let matchStatus = true;
             if (status === 'published') {
                 matchStatus = rowStatus === 'published';
@@ -155,7 +174,6 @@ permalink: "packages/index.html"
                 matchStatus = rowStatus !== 'published';
             }
 
-            // Keyword filter: ALL terms must match
             let matchKeyword = true;
             if (terms.length > 0) {
                 matchKeyword = terms.every(term => {
@@ -165,17 +183,18 @@ permalink: "packages/index.html"
                         return pkgbase.includes(term) || pkgbaseNormalized.includes(term);
                     } else if (seb === 'm') {
                         return maintainer.includes(term);
-                    } else { // 'nd'
+                    } else {
                         return (
                             name.includes(term) ||
                             nameNormalized.includes(term) ||
+                            rowRepo.includes(term) ||
                             desc.includes(term)
                         );
                     }
                 });
             }
 
-            if (matchStatus && matchKeyword) {
+            if (matchRepo && matchStatus && matchKeyword) {
                 row.style.display = '';
                 visibleRows.push(row);
                 visibleCount++;
@@ -184,18 +203,19 @@ permalink: "packages/index.html"
             }
         });
 
-        // Sorting
         visibleRows.sort((a, b) => {
             let valA, valB;
             if (sb === 'n') {
                 valA = a.dataset.name.toLowerCase();
                 valB = b.dataset.name.toLowerCase();
-                return so === 'a' ? valA.localeCompare(valB) : valB.localeCompare(valA);
+                const cmp = so === 'a' ? valA.localeCompare(valB) : valB.localeCompare(valA);
+                if (cmp !== 0) return cmp;
+                return (a.dataset.repo || '').localeCompare(b.dataset.repo || '');
             } else if (sb === 'm') {
                 valA = a.dataset.maintainer.toLowerCase();
                 valB = b.dataset.maintainer.toLowerCase();
                 return so === 'a' ? valA.localeCompare(valB) : valB.localeCompare(valA);
-            } else { // 'l' last updated
+            } else {
                 valA = new Date(a.dataset.updated).getTime() || 0;
                 valB = new Date(b.dataset.updated).getTime() || 0;
             }
@@ -210,6 +230,7 @@ permalink: "packages/index.html"
 
         if (syncUrl) {
             const params = new URLSearchParams();
+            if (repoFilter) params.set('repo', repoFilter);
             if (rawQuery) params.set('K', rawQuery);
             if (seb && seb !== 'nd') params.set('SeB', seb);
             if (status) params.set('status', status);
@@ -224,6 +245,7 @@ permalink: "packages/index.html"
         applyFilterAndSort(true);
     });
 
+    repoSelect.addEventListener('change', () => applyFilterAndSort(true));
     qInput.addEventListener('input', () => applyFilterAndSort(true));
     sebSelect.addEventListener('change', () => applyFilterAndSort(true));
     statusSelect.addEventListener('change', () => applyFilterAndSort(true));
@@ -231,6 +253,7 @@ permalink: "packages/index.html"
     soSelect.addEventListener('change', () => applyFilterAndSort(true));
 
     btnReset.addEventListener('click', function() {
+        repoSelect.value = '';
         qInput.value = '';
         sebSelect.value = 'nd';
         statusSelect.value = '';
@@ -254,13 +277,21 @@ permalink: "packages/index.html"
         });
     });
 
-    // Parse URL params on page load
+    function setSelectIfValid(selectEl, rawVal, normalizeLower = false) {
+        if (rawVal === null || rawVal === undefined) return;
+        const val = normalizeLower ? String(rawVal).trim().toLowerCase() : String(rawVal).trim();
+        if (Array.from(selectEl.options).some(opt => opt.value === val)) {
+            selectEl.value = val;
+        }
+    }
+
     const params = new URLSearchParams(window.location.search);
+    if (params.has('repo')) setSelectIfValid(repoSelect, params.get('repo'), true);
     if (params.has('K')) qInput.value = params.get('K');
-    if (params.has('SeB')) sebSelect.value = params.get('SeB');
-    if (params.has('status')) statusSelect.value = params.get('status');
-    if (params.has('SB')) sbSelect.value = params.get('SB');
-    if (params.has('SO')) soSelect.value = params.get('SO');
+    if (params.has('SeB')) setSelectIfValid(sebSelect, params.get('SeB'));
+    if (params.has('status')) setSelectIfValid(statusSelect, params.get('status'), true);
+    if (params.has('SB')) setSelectIfValid(sbSelect, params.get('SB'), true);
+    if (params.has('SO')) setSelectIfValid(soSelect, params.get('SO'), true);
 
     applyFilterAndSort(false);
 })();
