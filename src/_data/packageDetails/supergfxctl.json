@@ -14,13 +14,13 @@
     "MPL-2.0"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41275821220/job/124757717903",
-  "version": "5.2.7-2",
-  "last_updated": "2026-11-01T05:39:05Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51880857578/job/160399714260",
+  "version": "5.2.7-3",
+  "last_updated": "2026-12-26T02:05:07Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
-      "name": "gcc-libs",
+      "name": "libgcc",
       "type": "depends",
       "repo": "core"
     },
@@ -40,15 +40,15 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 5528807,
+  "package_size_bytes": 5460935,
   "files": [
     {
       "path": "/usr/bin/supergfxctl",
-      "size_bytes": 1781520
+      "size_bytes": 1765680
     },
     {
       "path": "/usr/bin/supergfxd",
-      "size_bytes": 3744984
+      "size_bytes": 3692952
     },
     {
       "path": "/usr/lib/systemd/system-preset/supergfxd.preset",
@@ -82,6 +82,6 @@
       "name": "asusctl"
     }
   ],
-  "filename": "supergfxctl-5.2.7-2-x86_64.pkg.tar.zst",
-  "sha256": "49b50e4b6f4b6006ab5533c3dfdbb4cb66f708deea134617c8e1eec4acf344ef"
+  "filename": "supergfxctl-5.2.7-3-x86_64.pkg.tar.zst",
+  "sha256": "5f6f2eee21547870a19a1ee130a4b430a2c3a9a719cd33c9ed88f1196b89ad7b"
 }

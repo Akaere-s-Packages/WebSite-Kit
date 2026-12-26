@@ -1,5 +1,10 @@
 [
   {
+    "name": "supergfxctl",
+    "version": "5.2.7-3",
+    "date": "2026-12-26T02:05:07Z"
+  },
+  {
     "name": "pi",
     "version": "1.12.0-1",
     "date": "2026-12-25T21:53:46Z"
@@ -92,11 +97,6 @@
   {
     "name": "paseo-bin",
     "version": "0.22.4-1",
-    "date": "2026-12-24T12:10:59Z"
-  },
-  {
-    "name": "orcaslicer-mcp-bin",
-    "version": "2.5.4_mcp.24-1",
     "date": "2026-12-24T12:10:59Z"
   }
 ]

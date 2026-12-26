@@ -532,10 +532,10 @@
     "pkgbase": "supergfxctl",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "5.2.7-2",
+    "version": "5.2.7-3",
     "description": "A utility for Linux graphics switching on Intel/AMD iGPU + nVidia dGPU laptops",
     "maintainer": "ModYokosuka",
-    "last_updated": "2026-11-01T05:39:05Z",
+    "last_updated": "2026-12-26T02:05:07Z",
     "build_status": "published",
     "detail_url": "/packages/supergfxctl/"
   },
