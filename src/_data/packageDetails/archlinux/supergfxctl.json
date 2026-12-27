@@ -1,0 +1,89 @@
+{
+  "name": "supergfxctl",
+  "pkgbase": "supergfxctl",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "ModYokosuka",
+  "submitter": "ModYokosuka",
+  "votes": 17,
+  "popularity": 0.368263,
+  "first_submitted": "2022-02-07T17:19:31Z",
+  "description": "A utility for Linux graphics switching on Intel/AMD iGPU + nVidia dGPU laptops",
+  "url": "https://gitlab.com/asus-linux/supergfxctl",
+  "licenses": [
+    "MPL-2.0"
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51880857578/job/160399714260",
+  "version": "5.2.7-3",
+  "last_updated": "2026-12-26T02:05:07Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "libgcc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "systemd",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "lsof",
+      "type": "depends",
+      "repo": "extra"
+    },
+    {
+      "name": "rust",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 5460935,
+  "files": [
+    {
+      "path": "/usr/bin/supergfxctl",
+      "size_bytes": 1765680
+    },
+    {
+      "path": "/usr/bin/supergfxd",
+      "size_bytes": 3692952
+    },
+    {
+      "path": "/usr/lib/systemd/system-preset/supergfxd.preset",
+      "size_bytes": 25
+    },
+    {
+      "path": "/usr/lib/systemd/system/supergfxd.service",
+      "size_bytes": 494
+    },
+    {
+      "path": "/usr/lib/udev/rules.d/90-supergfxd-nvidia-pm.rules",
+      "size_bytes": 680
+    },
+    {
+      "path": "/usr/share/X11/xorg.conf.d/90-nvidia-screen-G05.conf",
+      "size_bytes": 89
+    },
+    {
+      "path": "/usr/share/dbus-1/system.d/org.supergfxctl.Daemon.conf",
+      "size_bytes": 1015
+    }
+  ],
+  "sources": [
+    {
+      "name": "supergfxctl-5.2.7.tar.gz",
+      "url": "https://gitlab.com/asus-linux/supergfxctl/-/archive/5.2.7/supergfxctl-5.2.7.tar.gz"
+    }
+  ],
+  "required_by": [
+    {
+      "name": "asusctl"
+    }
+  ],
+  "filename": "supergfxctl-5.2.7-3-x86_64.pkg.tar.zst",
+  "sha256": "5f6f2eee21547870a19a1ee130a4b430a2c3a9a719cd33c9ed88f1196b89ad7b",
+  "repo": "archlinux",
+  "first_added": "2026-09-03T07:59:36Z"
+}

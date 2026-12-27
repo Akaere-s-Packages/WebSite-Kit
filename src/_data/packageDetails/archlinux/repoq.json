@@ -1,0 +1,58 @@
+{
+  "name": "repoq",
+  "pkgbase": "repoq",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Pysio",
+  "submitter": "Pysio",
+  "votes": 2,
+  "popularity": 0.204265,
+  "first_submitted": "2026-09-01T08:30:40Z",
+  "description": "A lightweight command-line client for the Repology API",
+  "url": "https://github.com/pysio2007/repoq",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41275821220/job/124757717807",
+  "version": "0.2.1-1",
+  "last_updated": "2026-11-01T05:39:05Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "curl",
+      "type": "depends",
+      "repo": "core"
+    }
+  ],
+  "package_size_bytes": 70713,
+  "files": [
+    {
+      "path": "/usr/bin/repoq",
+      "size_bytes": 55736
+    },
+    {
+      "path": "/usr/share/doc/repoq/README.md",
+      "size_bytes": 2217
+    },
+    {
+      "path": "/usr/share/licenses/repoq/LICENSE",
+      "size_bytes": 11339
+    },
+    {
+      "path": "/usr/share/man/man1/repoq.1.gz",
+      "size_bytes": 1421
+    }
+  ],
+  "sources": [
+    {
+      "name": "repoq-0.2.1.tar.gz",
+      "url": "https://github.com/pysio2007/repoq/releases/download/v0.2.1/repoq-0.2.1.tar.gz"
+    }
+  ],
+  "required_by": [],
+  "filename": "repoq-0.2.1-1-x86_64.pkg.tar.zst",
+  "sha256": "215f7a256e89a0ddfb7abeab5ae9fa4ce7b1bb583ac29cff0fccd593dc58d09b",
+  "repo": "archlinux",
+  "first_added": "2026-09-03T10:00:05Z"
+}

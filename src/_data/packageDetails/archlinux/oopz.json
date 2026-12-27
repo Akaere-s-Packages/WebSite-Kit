@@ -1,0 +1,62 @@
+{
+  "name": "oopz",
+  "pkgbase": "oopz",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "Pysio",
+  "submitter": "Pysio",
+  "votes": 2,
+  "popularity": 0.01806,
+  "first_submitted": "2026-02-15T19:06:37Z",
+  "description": "OOPZ desktop client - third-party Electron package for the free online voice platform",
+  "url": "https://git.pysio.online/pysio/linux_oopz",
+  "licenses": [
+    "LicenseRef-Proprietary"
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/41275821220/job/124757717837",
+  "version": "1.0.0-1",
+  "last_updated": "2026-11-01T05:39:05Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "electron39",
+      "type": "depends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 25884,
+  "files": [
+    {
+      "path": "/opt/oopz/icon.png",
+      "size_bytes": 12141
+    },
+    {
+      "path": "/opt/oopz/main.js",
+      "size_bytes": 770
+    },
+    {
+      "path": "/usr/bin/oopz",
+      "size_bytes": 606
+    },
+    {
+      "path": "/usr/share/applications/oopz.desktop",
+      "size_bytes": 226
+    },
+    {
+      "path": "/usr/share/icons/hicolor/256x256/apps/oopz.png",
+      "size_bytes": 12141
+    }
+  ],
+  "sources": [
+    {
+      "name": "oopz",
+      "url": "https://git.pysio.online/pysio/linux_oopz.git#commit=415970ea116c94eddde56f269fa3ea86b0534d75"
+    }
+  ],
+  "required_by": [],
+  "filename": "oopz-1.0.0-1-x86_64.pkg.tar.zst",
+  "sha256": "5d0f0c236b094844ee3c484506f432d0aaed79192ffbd18ba0cb334dfef46088",
+  "repo": "archlinux",
+  "first_added": "2026-09-03T10:10:33Z"
+}

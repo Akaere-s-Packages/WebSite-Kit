@@ -1,0 +1,99 @@
+{
+  "name": "infisical",
+  "pkgbase": "infisical",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "lucashubner",
+  "submitter": "carsme",
+  "votes": 0,
+  "popularity": 0,
+  "first_submitted": "2023-12-30T09:51:04Z",
+  "description": "Fetch and inject secrets into any framework in local development",
+  "url": "https://github.com/Infisical/cli",
+  "licenses": [
+    "LicenseRef-custom"
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51630540961/job/159588605656",
+  "version": "0.46.4-1",
+  "last_updated": "2026-12-24T17:11:02Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "go",
+      "type": "makedepends",
+      "repo": "extra"
+    }
+  ],
+  "package_size_bytes": 103635698,
+  "files": [
+    {
+      "path": "/usr/bin/infisical",
+      "size_bytes": 103537776
+    },
+    {
+      "path": "/usr/share/bash-completion/completions/infisical",
+      "size_bytes": 11344
+    },
+    {
+      "path": "/usr/share/doc/infisical/AGENTS.md",
+      "size_bytes": 20748
+    },
+    {
+      "path": "/usr/share/doc/infisical/CLAUDE.md",
+      "size_bytes": 93
+    },
+    {
+      "path": "/usr/share/doc/infisical/CLI.md",
+      "size_bytes": 23513
+    },
+    {
+      "path": "/usr/share/doc/infisical/CODE_OF_CONDUCT.md",
+      "size_bytes": 5220
+    },
+    {
+      "path": "/usr/share/doc/infisical/CONTRIBUTING.md",
+      "size_bytes": 349
+    },
+    {
+      "path": "/usr/share/doc/infisical/README.md",
+      "size_bytes": 3788
+    },
+    {
+      "path": "/usr/share/doc/infisical/SECURITY.md",
+      "size_bytes": 1310
+    },
+    {
+      "path": "/usr/share/fish/vendor_completions.d/infisical.fish",
+      "size_bytes": 7168
+    },
+    {
+      "path": "/usr/share/licenses/infisical/LICENSE",
+      "size_bytes": 1565
+    },
+    {
+      "path": "/usr/share/man/man1/infisical.1.gz",
+      "size_bytes": 15209
+    },
+    {
+      "path": "/usr/share/zsh/site-functions/_infisical",
+      "size_bytes": 7615
+    }
+  ],
+  "sources": [
+    {
+      "name": "infisical-0.46.4.tar.gz",
+      "url": "https://github.com/Infisical/cli/archive/refs/tags/v0.46.4.tar.gz"
+    }
+  ],
+  "required_by": [],
+  "filename": "infisical-0.46.4-1-x86_64.pkg.tar.zst",
+  "sha256": "da21ccf628fecd57771804a2c509b015657a27359b2371826a4dd6d894221e3f",
+  "repo": "archlinux",
+  "first_added": "2026-09-03T10:26:43Z"
+}

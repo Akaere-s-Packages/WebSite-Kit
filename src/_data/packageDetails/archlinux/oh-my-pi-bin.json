@@ -1,0 +1,130 @@
+{
+  "name": "oh-my-pi-bin",
+  "pkgbase": "oh-my-pi-bin",
+  "distro": "archlinux",
+  "source_type": "aur",
+  "maintainer": "bjin",
+  "submitter": "bjin",
+  "votes": 14,
+  "popularity": 2.534268,
+  "first_submitted": "2026-03-23T09:35:56Z",
+  "description": "Coding agent with the IDE wired in (release binary)",
+  "url": "https://omp.sh/",
+  "licenses": [
+    "MIT"
+  ],
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51558856268/job/159348910109",
+  "version": "19.8.14-1",
+  "last_updated": "2026-12-24T09:50:40Z",
+  "packager": "Lilithya <me@lilithya.su>",
+  "dependencies": [
+    {
+      "name": "glibc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "alsa-lib",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "ALSA fallback for live voice, STT, and TTS"
+    },
+    {
+      "name": "at-spi2-core",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "Linux accessibility backend for the computer tool"
+    },
+    {
+      "name": "chromium",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "system browser for the browser tool"
+    },
+    {
+      "name": "git",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "repository integration and isolated task worktrees"
+    },
+    {
+      "name": "julia",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "Julia eval backend"
+    },
+    {
+      "name": "libpulse",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "PulseAudio/PipeWire-Pulse client backend for live voice, STT, and TTS"
+    },
+    {
+      "name": "python",
+      "type": "optdepends",
+      "repo": "core",
+      "description": "Python 3.10+ eval backend"
+    },
+    {
+      "name": "sshfs",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "mount SSH remote workspaces"
+    },
+    {
+      "name": "xdg-desktop-portal",
+      "type": "optdepends",
+      "repo": "extra",
+      "description": "Wayland RemoteDesktop portal fallback for computer tool input"
+    },
+    {
+      "name": "xdg-desktop-portal-impl",
+      "type": "optdepends",
+      "repo": "aur",
+      "description": "compositor-specific backend for Wayland computer tool input"
+    }
+  ],
+  "package_size_bytes": 388787135,
+  "files": [
+    {
+      "path": "/usr/bin/omp",
+      "size_bytes": 388647440
+    },
+    {
+      "path": "/usr/share/bash-completion/completions/omp",
+      "size_bytes": 29557
+    },
+    {
+      "path": "/usr/share/fish/vendor_completions.d/omp.fish",
+      "size_bytes": 62964
+    },
+    {
+      "path": "/usr/share/licenses/oh-my-pi-bin/LICENSE",
+      "size_bytes": 1144
+    },
+    {
+      "path": "/usr/share/zsh/site-functions/_omp",
+      "size_bytes": 46030
+    }
+  ],
+  "sources": [
+    {
+      "name": "LICENSE-19.8.14-1",
+      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.14/LICENSE"
+    },
+    {
+      "name": "omp-19.8.14-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.14/omp-linux-x64"
+    },
+    {
+      "name": "omp-19.8.14-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.14/omp-linux-arm64"
+    }
+  ],
+  "required_by": [],
+  "filename": "oh-my-pi-bin-19.8.14-1-x86_64.pkg.tar.zst",
+  "sha256": "2d8f34dda9c04bd2cf14573459ea01ecfabbf2ff8bd488f9c41eacd6969a229d",
+  "repo": "archlinux",
+  "first_added": "2026-09-03T10:26:43Z"
+}
