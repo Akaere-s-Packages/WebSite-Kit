@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { emitDataEndpoints, loadCatalog } from "./lib/repoData.mjs";
 
 export default function (eleventyConfig) {
   // Passthrough static assets
@@ -7,28 +8,74 @@ export default function (eleventyConfig) {
   // Passthrough CNAME for custom domain on GitHub Pages
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
 
+  // Inject aggregated multi-repo catalog (`catalog.{packages,details,updates,stats}`)
+  // without colliding with legacy `src/_data/{packages,stats,updates}.json` files
+  // before workflow-build-kit's gen_data.sh migrates them into `repos/*.json`.
+  eleventyConfig.addGlobalData("catalog", () => loadCatalog());
 
-  // Expose JSON data at published endpoints for PR preview / public API consumption
-  // docs 01/05/06 require packageDetails/<name>.json and data/packageDetails/<name>.json
-  eleventyConfig.addPassthroughCopy({ "src/_data/packages.json": "packages.json" });
-  eleventyConfig.addPassthroughCopy({ "src/_data/packageDetails": "packageDetails" });
-
-  // After build, also ensure data/ mirror exists for /data/packageDetails/<pkg>.json
-  eleventyConfig.on("eleventy.after", async ({ dir }) => {
+  // After build, emit JSON endpoints (/packages.json, /repos/<repo>.json,
+  // /packageDetails/<repo>/<name>.json, plus /data/ mirrors) and generate
+  // legacy /packages/<name>/ redirect stubs.
+  eleventyConfig.on("eleventy.after", ({ dir }) => {
     const outputDir = dir.output || "_site";
-    const srcDataDir = path.join(outputDir, "packageDetails");
-    const destDataDir = path.join(outputDir, "data", "packageDetails");
-    if (fs.existsSync(srcDataDir)) {
-      fs.mkdirSync(destDataDir, { recursive: true });
-      for (const file of fs.readdirSync(srcDataDir)) {
-        fs.copyFileSync(path.join(srcDataDir, file), path.join(destDataDir, file));
+    const catalog = emitDataEndpoints(outputDir);
+    const allPackages = catalog.packages;
+
+    // Legacy /packages/<name>/index.html -> /packages/<repo>/<name>/ redirect stubs
+    // so existing Registry/README.md links, PR comments, and bookmarks do not 404.
+    const escapeHtml = (s) =>
+      String(s)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+
+    const reservedNames = new Set(["archlinux", "deb", "nix"]);
+    const reposByName = new Map();
+    for (const pkg of allPackages) {
+      if (pkg.repo) reservedNames.add(pkg.repo);
+      if (!pkg.name) continue;
+      if (!reposByName.has(pkg.name)) {
+        reposByName.set(pkg.name, new Set());
       }
+      reposByName.get(pkg.name).add(pkg.repo || "archlinux");
     }
-    const srcPkgs = path.join(outputDir, "packages.json");
-    const destPkgs = path.join(outputDir, "data", "packages.json");
-    if (fs.existsSync(srcPkgs)) {
-      fs.mkdirSync(path.dirname(destPkgs), { recursive: true });
-      fs.copyFileSync(srcPkgs, destPkgs);
+
+    for (const [name, repos] of reposByName.entries()) {
+      if (reservedNames.has(name)) continue;
+      let targetRepo = null;
+      if (repos.has("archlinux")) {
+        targetRepo = "archlinux";
+      } else if (repos.size === 1) {
+        targetRepo = [...repos][0];
+      }
+      if (!targetRepo) continue;
+
+      const stubPath = path.join(outputDir, "packages", name, "index.html");
+      if (fs.existsSync(stubPath)) continue;
+
+      const targetUrl = `/packages/${encodeURIComponent(targetRepo)}/${
+        encodeURIComponent(name)
+      }/`;
+      const safeUrl = escapeHtml(targetUrl);
+      const stubHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to ${safeUrl}</title>
+  <link rel="canonical" href="${safeUrl}">
+  <meta http-equiv="refresh" content="0; url=${safeUrl}">
+  <script>window.location.replace(${
+        JSON.stringify(targetUrl)
+      } + window.location.search + window.location.hash);</script>
+</head>
+<body>
+  <p>Redirecting to <a href="${safeUrl}">${safeUrl}</a>...</p>
+</body>
+</html>
+`;
+      fs.mkdirSync(path.dirname(stubPath), { recursive: true });
+      fs.writeFileSync(stubPath, stubHtml);
     }
   });
 

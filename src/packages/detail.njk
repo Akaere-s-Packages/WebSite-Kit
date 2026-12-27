@@ -1,15 +1,18 @@
 ---
 pagination:
-  data: packages
+  data: catalog.packages
   size: 1
   alias: pkg
-permalink: "packages/{{ pkg.name }}/index.html"
+permalink: "packages/{{ pkg.repo or pkg.distro or 'archlinux' }}/{{ pkg.name }}/index.html"
 layout: base.njk
 eleventyComputed:
-  title: "AUR (en) - {{ pkg.name }}"
+  title: "{{ site.title }} - {{ pkg.repo or pkg.distro or 'archlinux' }}/{{ pkg.name }}"
 ---
 
-{% set details = packageDetails[pkg.name] or pkg %}
+{% set repoKey = pkg.repo or pkg.distro or 'archlinux' %}
+{% set repoBucket = catalog.details[repoKey] %}
+{% set details = (repoBucket and repoBucket[pkg.name]) or pkg %}
+{% set hasArtifacts = (details.artifacts or []).length > 0 %}
 
 <div id="pkglist-search" class="box filter-criteria">
     <h2>Search Criteria</h2>
@@ -17,6 +20,14 @@ eleventyComputed:
         <fieldset>
             <legend>Enter search criteria</legend>
             <div class="filter-row primary-row">
+                <div class="filter-group">
+                    <label for="id_repo">Repository</label>
+                    <select id="id_repo" name="repo">
+                        <option value="">All</option>
+                        <option value="archlinux" {% if repoKey == 'archlinux' %}selected{% endif %}>archlinux (Pacman)</option>
+                        <option value="deb" {% if repoKey == 'deb' %}selected{% endif %}>deb (APT)</option>
+                    </select>
+                </div>
                 <div class="filter-group">
                     <label for="id_seb">Search by</label>
                     <select id="id_seb" name="SeB">
@@ -40,12 +51,13 @@ eleventyComputed:
 </div>
 
 <div id="pkgdetails" class="box">
-    <h2>Package Details: {{ details.name }} {{ details.version }}</h2>
+    <h2>Package Details: {{ repoKey }}/{{ details.name }} {{ details.version }}</h2>
 
     <div id="detailslinks" class="listing">
         <div id="actionlist">
             <h4>Package Actions</h4>
             <ul class="small">
+                {% if repoKey == 'archlinux' %}
                 <li>
                     <a href="https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h={{ details.pkgbase or details.name }}" target="_blank" rel="noopener">
                         View PKGBUILD
@@ -65,6 +77,33 @@ eleventyComputed:
                         Search wiki
                     </a>
                 </li>
+                <li>
+                    <a href="{{ site.githubRepo }}/blob/main/archlinux/{{ details.source_type or 'aur' }}/{{ details.name }}/{{ details.name }}.toml" target="_blank" rel="noopener">
+                        Registry TOML
+                    </a>
+                </li>
+                {% elif repoKey == 'deb' %}
+                <li>
+                    <a href="{{ site.githubRepo }}/blob/main/deb/packages/{{ details.name }}/package.sh" target="_blank" rel="noopener">
+                        View package.sh
+                    </a>
+                    /
+                    <a href="{{ site.githubRepo }}/blob/main/deb/packages/{{ details.name }}/nfpm.yaml" target="_blank" rel="noopener">
+                        View nfpm.yaml
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ site.repoBaseUrl }}/deb/repo.sh" target="_blank" rel="noopener">
+                        APT Setup Script
+                    </a>
+                </li>
+                {% else %}
+                <li>
+                    <a href="{{ site.githubRepo }}" target="_blank" rel="noopener">
+                        View Registry
+                    </a>
+                </li>
+                {% endif %}
                 {% if details.build_run_url %}
                 <li>
                     <a href="{{ details.build_run_url }}" target="_blank" rel="noopener">
@@ -72,14 +111,9 @@ eleventyComputed:
                     </a>
                 </li>
                 {% endif %}
+                {% if (details.filename and details.sha256) or hasArtifacts %}
                 <li>
-                    <a href="https://github.com/Akaere-s-Packages/Registry/blob/main/aur/{{ details.name }}/{{ details.name }}.toml" target="_blank" rel="noopener">
-                        Registry TOML
-                    </a>
-                </li>
-                {% if details.filename and details.sha256 %}
-                <li>
-                    <a href="https://github.com/Akaere-s-Packages/Registry/attestations" target="_blank" rel="noopener">
+                    <a href="{{ site.githubRepo }}/attestations" target="_blank" rel="noopener">
                         Verify Build Provenance
                     </a>
                 </li>
@@ -89,6 +123,16 @@ eleventyComputed:
     </div>
 
     <table id="pkginfo">
+        <tr>
+            <th>Repository:</th>
+            <td>
+                <code>{{ repoKey }}</code>
+                {% if (details.architectures or []).length %}
+                    ({{ details.architectures | join(', ') }})
+                {% endif %}
+            </td>
+        </tr>
+        {% if repoKey == 'archlinux' %}
         <tr>
             <th>Git Clone URL:</th>
             <td>
@@ -103,6 +147,22 @@ eleventyComputed:
                 </a>
             </td>
         </tr>
+        {% elif repoKey == 'deb' %}
+        <tr>
+            <th>Install Command:</th>
+            <td>
+                <a class="copy" href="#">sudo apt install {{ details.name }}</a> (click to copy)
+            </td>
+        </tr>
+        <tr>
+            <th>Recipe Path:</th>
+            <td class="wrap">
+                <a href="{{ site.githubRepo }}/tree/main/deb/packages/{{ details.name }}" target="_blank" rel="noopener">
+                    deb/packages/{{ details.name }}/
+                </a>
+            </td>
+        </tr>
+        {% endif %}
         <tr id="pkg-description">
             <th>Description:</th>
             <td class="wrap">{{ details.description or pkg.description }}</td>
@@ -123,10 +183,12 @@ eleventyComputed:
             <td>{{ details.licenses | join(', ') }}</td>
         </tr>
         {% endif %}
+        {% if details.submitter or repoKey == 'archlinux' %}
         <tr>
             <th>Submitter:</th>
             <td>{{ details.submitter or "Lilithya" }}</td>
         </tr>
+        {% endif %}
         <tr class="pkgmaint">
             <th>Maintainer:</th>
             <td>{{ details.maintainer or pkg.maintainer or "Lilithya" }}</td>
@@ -148,6 +210,7 @@ eleventyComputed:
                 {% endif %}
             </td>
         </tr>
+        {% if not hasArtifacts %}
         {% if details.package_size_bytes %}
         <tr>
             <th>Package Size:</th>
@@ -170,6 +233,7 @@ eleventyComputed:
             </td>
         </tr>
         {% endif %}
+        {% endif %}
         {% if details.first_submitted %}
         <tr>
             <th>First Submitted:</th>
@@ -182,12 +246,43 @@ eleventyComputed:
         </tr>
     </table>
 
-    {% if details.filename and details.sha256 %}
+    {% if hasArtifacts %}
+    <div id="pkgartifacts" style="margin-top: 1.25em;">
+        <h3>Published Artifacts ({{ (details.artifacts or []).length }})</h3>
+        <table class="results" style="width: 100%; margin-top: 0.5em;">
+            <thead>
+                <tr>
+                    <th style="width: 90px;">Arch</th>
+                    <th>Package File</th>
+                    <th style="width: 110px; text-align: right;">Size</th>
+                    <th>SHA256</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for art in details.artifacts %}
+                <tr>
+                    <td><code>{{ art.arch }}</code></td>
+                    <td style="font-family: monospace; font-size: 0.9em;">
+                        <a class="copy" href="#">{{ art.filename }}</a>
+                    </td>
+                    <td style="text-align: right; font-family: monospace;">{{ art.package_size_bytes | formatBytes }}</td>
+                    <td style="font-family: monospace; font-size: 0.82em; word-break: break-all;">
+                        <a class="copy" href="#">{{ art.sha256 }}</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+    {% if (details.filename and details.sha256) or hasArtifacts %}
+    {% set verifyFile = details.filename or details.artifacts[0].filename %}
     <div id="pkgprovenance" style="margin-top: 1em;">
         <p style="color: #666; font-size: 0.9em;">
-            This exact file is covered by a <a href="https://github.com/Akaere-s-Packages/Registry/attestations" target="_blank" rel="noopener">GitHub Artifact Attestation</a> proving it was built by this repository's own CI on a specific commit, not substituted or tampered with in transit. After downloading it, verify with the <a href="https://cli.github.com/" target="_blank" rel="noopener">GitHub CLI</a>:
+            Published package files are covered by a <a href="{{ site.githubRepo }}/attestations" target="_blank" rel="noopener">GitHub Artifact Attestation</a> proving they were built by this repository's CI on a specific commit. After downloading, verify with the <a href="https://cli.github.com/" target="_blank" rel="noopener">GitHub CLI</a>:
         </p>
-        <pre><code>gh attestation verify --owner Akaere-s-Packages {{ details.filename }}</code></pre>
+        <pre><code>gh attestation verify --owner Akaere-s-Packages {{ verifyFile }}</code></pre>
     </div>
     {% endif %}
 
@@ -197,8 +292,19 @@ eleventyComputed:
             <ul id="pkgdepslist">
                 {% for dep in details.dependencies %}
                 <li>
+                    {% if repoKey == 'archlinux' %}
                     <a href="https://archlinux.org/packages/?q={{ dep.name }}" target="_blank" rel="noopener">{{ dep.name }}</a>
                     {% if dep.repo == "aur" %}<sup><small>AUR</small></sup>{% endif %}
+                    {% elif repoKey == 'deb' %}
+                    {% if catalog.details and catalog.details.deb and catalog.details.deb[dep.name] %}
+                    <a href="/packages/deb/{{ dep.name }}/">{{ dep.name }}</a>
+                    {% else %}
+                    <a href="https://packages.debian.org/stable/{{ dep.name }}" target="_blank" rel="noopener">{{ dep.name }}</a>
+                    {% endif %}
+                    {% if dep.constraint %}<small>{{ dep.constraint }}</small>{% endif %}
+                    {% else %}
+                    {{ dep.name }}
+                    {% endif %}
                     {% if dep.description %}<em>({{ dep.description }})</em>{% endif %}
                 </li>
                 {% else %}
@@ -212,7 +318,7 @@ eleventyComputed:
             <ul id="pkgreqslist">
                 {% for req in details.required_by %}
                 <li>
-                    <a href="/packages/{{ req.name }}/">{{ req.name }}</a>
+                    <a href="/packages/{{ req.repo or repoKey }}/{{ req.name }}/">{{ req.name }}</a>
                 </li>
                 {% else %}
                 <li><em>None</em></li>
@@ -240,7 +346,7 @@ eleventyComputed:
         <div id="pkgfilelist-section" class="listing" style="clear: both; padding-top: 1.5em;">
             <h3>Package Files ({{ (details.files or []).length }})</h3>
             <p style="margin-bottom: 0.5em; color: #666; font-size: 0.9em;">
-                Files extracted from built package artifact via <code>bsdtar -tf</code>.
+                Files extracted from built package artifact.
             </p>
             <table class="results" style="width: 100%;">
                 <thead>

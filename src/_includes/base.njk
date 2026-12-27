@@ -12,7 +12,7 @@
             color: #222222 !important;
         }
     </style>
-    <title>{% if title %}{{ title }}{% else %}AUR (en) - {{ site.title }}{% endif %}</title>
+    <title>{% if title %}{% if site.title in title %}{{ title }}{% else %}{{ site.title }} - {{ title }}{% endif %}{% else %}{{ site.title }}{% endif %}</title>
     <link rel="stylesheet" href="/static/css/archweb.css">
     <link rel="stylesheet" href="/static/css/aurweb.css">
     <link rel="shortcut icon" href="/static/images/favicon.ico">
@@ -39,7 +39,7 @@
     <div id="content">
         <div id="archdev-navbar">
             <ul>
-                <li><a href="/">AUR Home</a></li>
+                <li><a href="/">Repository Home</a></li>
                 <li><a href="/packages/">Packages</a></li>
             </ul>
         </div>
@@ -48,7 +48,7 @@
 
         <div id="footer">
             <p>Registry repository available at <a href="{{ site.githubRepo }}" target="_blank" rel="noopener">{{ site.githubRepo }}</a>.</p>
-            <p>AUR packages are user produced content. Any use of the provided files is at your own risk.</p>
+            <p>Packages are community-maintained builds. Any use of the provided files is at your own risk.</p>
         </div>
     </div>
 </body>

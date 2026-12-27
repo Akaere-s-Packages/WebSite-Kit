@@ -10,24 +10,28 @@ All stylesheets, layout hierarchy, navigation bars, colors, and components stric
 WebSite-Kit/
 ├── .github/workflows/
 │   └── deploy.yml            # GitHub Pages deployment workflow (Deno + Eleventy)
+├── lib/
+│   └── repoData.mjs          # Build-time multi-repo catalog aggregator (with legacy flat fallback)
 ├── src/
 │   ├── _includes/
 │   │   └── base.njk          # Arch global navbar + subnav + footer layout
 │   ├── _data/
 │   │   ├── site.js           # Site metadata
-│   │   ├── packages.json     # Package summary list, written by workflow-build-kit
-│   │   └── packageDetails/   # Individual package metadata & file lists, written by workflow-build-kit
-│   │       ├── asusctl.json
-│   │       └── rog-control-center.json
+│   │   ├── repos/            # CI-generated per-repository summary lists (<repo>.json)
+│   │   │   └── archlinux.json
+│   │   └── packageDetails/   # CI-generated per-repository deep metadata (<repo>/<name>.json)
+│   │       └── archlinux/
+│   │           ├── asusctl.json
+│   │           └── rog-control-center.json
 │   ├── static/
 │   │   ├── css/              # Upstream archweb.css, aurweb.css, archnavbar.css
 │   │   ├── images/           # Favicon, SVG icons, logos
 │   │   └── js/               # Upstream copy.js
 │   ├── CNAME                 # Custom domain configuration for GitHub Pages
-│   ├── index.njk             # Homepage & package search/filter list (/)
+│   ├── index.njk             # Homepage & Getting Started guides (/)
 │   └── packages/
 │       ├── index.njk         # Package search page (/packages/)
-│       └── detail.njk        # Package details & file viewer (/packages/<name>/)
+│       └── detail.njk        # Package details & file viewer (/packages/<repo>/<name>/)
 ├── eleventy.config.mjs       # Eleventy configuration, filters, and JSON passthroughs
 └── deno.json                 # Deno tasks and dependencies
 ```
@@ -37,7 +41,7 @@ WebSite-Kit/
 - **Arch & AUR Native Design**: Uses original Arch global navbar, logo, search criteria box, and `table.results` styling.
 - **Interactive Search & Sort**: Real-time client-side search by Name, Package Base, or Maintainer with column sorting (Name, Votes, Popularity, Last Updated) and status filtering.
 - **Package Details View**: Full AUR-style details table with Git clone URL (click-to-copy), Package Actions card, dependencies, reverse dependencies, sources, and detailed package files table (`bsdtar -tf` artifact outputs).
-- **Public Data Endpoints**: Serves `packages.json`, `data/packages.json`, and `packageDetails/<name>.json` directly for CI PR previews (`diff-against-published.py`) and external API consumers.
+- **Public Data Endpoints**: Serves `packages.json`, `data/packages.json`, `packageDetails/<repo>/<name>.json`, and `data/packageDetails/<repo>/<name>.json` directly for CI PR previews and external API consumers, plus legacy `/packages/<name>/` redirect stubs.
 
 ## Usage
 
