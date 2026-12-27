@@ -340,10 +340,10 @@
     "pkgbase": "paseo-bin",
     "distro": "archlinux",
     "source_type": "aur",
-    "version": "0.22.4-1",
+    "version": "0.22.4-2",
     "description": "One interface for all your Claude Code, Codex and OpenCode agents (Electron desktop app)",
     "maintainer": "jinzhongjia",
-    "last_updated": "2026-12-24T12:10:59Z",
+    "last_updated": "2026-12-27T03:37:15Z",
     "build_status": "published",
     "detail_url": "/packages/paseo-bin/"
   },

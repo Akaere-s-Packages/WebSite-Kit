@@ -6,7 +6,7 @@
   "maintainer": "XNicON",
   "submitter": "XNicON",
   "votes": 2,
-  "popularity": 0.043471,
+  "popularity": 0.037698,
   "first_submitted": "2024-01-19T09:10:10Z",
   "description": "MBW determines the copy memory bandwidth available to userspace programs. Its simplistic approach models that of real applications. It is not tuned to extremes and it is not aware of hardware architecture, just like your average software package.",
   "url": "https://github.com/raas/mbw",

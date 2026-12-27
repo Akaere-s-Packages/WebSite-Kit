@@ -1,5 +1,10 @@
 [
   {
+    "name": "paseo-bin",
+    "version": "0.22.4-2",
+    "date": "2026-12-27T03:37:15Z"
+  },
+  {
     "name": "ddns-go-bin",
     "version": "6.18.5-1",
     "date": "2026-12-26T19:24:28Z"
@@ -92,11 +97,6 @@
   {
     "name": "piper-tts",
     "version": "1.9.2-1",
-    "date": "2026-12-24T12:10:59Z"
-  },
-  {
-    "name": "paseo-bin",
-    "version": "0.22.4-1",
     "date": "2026-12-24T12:10:59Z"
   }
 ]

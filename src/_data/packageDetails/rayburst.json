@@ -6,7 +6,7 @@
   "maintainer": "lmartinez-dev",
   "submitter": "lmartinez-dev",
   "votes": 4,
-  "popularity": 0.079594,
+  "popularity": 0.069021,
   "first_submitted": "2026-09-24T21:08:10Z",
   "description": "A full-featured download manager rebuilt with Tauri 2, Vue 3, and Rust",
   "url": "https://github.com/AnInsomniacy/rayburst",

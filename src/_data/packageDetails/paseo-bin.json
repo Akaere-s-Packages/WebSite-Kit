@@ -36,9 +36,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936564",
-  "version": "0.22.4-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52051109734/job/160942208464",
+  "version": "0.22.4-2",
+  "last_updated": "2026-12-27T03:37:15Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -67,7 +67,12 @@
       "repo": "core"
     },
     {
-      "name": "gcc-libs",
+      "name": "libgcc",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
+      "name": "libstdc++",
       "type": "depends",
       "repo": "core"
     },
@@ -1845,6 +1850,6 @@
       "size_bytes": 1096
     }
   ],
-  "filename": "paseo-bin-0.22.4-1-x86_64.pkg.tar.zst",
-  "sha256": "efe55de457a9934f6b7cbccc4961c1426a5142e7adebda53a45ce7f4ad69cd33"
+  "filename": "paseo-bin-0.22.4-2-x86_64.pkg.tar.zst",
+  "sha256": "6fb1309d9813d174d0bbfb90d0d1088b88ffc4e71289f9246a06b7274a54326d"
 }
