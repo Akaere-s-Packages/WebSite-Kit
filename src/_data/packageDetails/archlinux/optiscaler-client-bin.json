@@ -11,7 +11,7 @@
   "description": "A modern manager for OptiScaler",
   "url": "https://github.com/Optiscaler-Client/Optiscaler-Client",
   "licenses": [
-    "GPL3"
+    "GPL-3.0-only"
   ],
   "sources": [
     {
