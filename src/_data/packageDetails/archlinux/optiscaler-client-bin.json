@@ -24,12 +24,16 @@
     },
     {
       "name": "optiscaler-client.desktop"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Optiscaler-Client/Optiscaler-Client/OptiscalerClient-1.1.0/LICENSE"
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936402",
-  "version": "1.1.0-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52144298264/job/161240303570",
+  "version": "1.1.0-2",
+  "last_updated": "2026-12-27T17:25:33Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -53,7 +57,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 80831519,
+  "package_size_bytes": 80866668,
   "files": [
     {
       "path": "/opt/optiscaler-client/OptiscalerClient",
@@ -110,10 +114,14 @@
     {
       "path": "/usr/share/icons/hicolor/256x256/apps/optiscaler-client.png",
       "size_bytes": 1273903
+    },
+    {
+      "path": "/usr/share/licenses/optiscaler-client-bin/LICENSE",
+      "size_bytes": 35149
     }
   ],
-  "filename": "optiscaler-client-bin-1.1.0-1-x86_64.pkg.tar.zst",
-  "sha256": "0e8224dff5c8e3d53854119bf3fcd1cf1d906ab09d87910c79991a72d8b97834",
+  "filename": "optiscaler-client-bin-1.1.0-2-x86_64.pkg.tar.zst",
+  "sha256": "efb5873142d03bbe8e0d71f1e5a03f32754c2bb44f3253eea7e6547efb2a0222",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
