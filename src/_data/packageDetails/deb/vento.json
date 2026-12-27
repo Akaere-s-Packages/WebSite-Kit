@@ -1,0 +1,93 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "vento",
+  "pkgbase": "vento",
+  "version": "8-1",
+  "architectures": [
+    "amd64"
+  ],
+  "description": "Fast, fluid VNC, RDP, SPICE and RustDesk remote desktop client",
+  "url": "https://pgaskin.net/vento",
+  "licenses": [
+    "GPL-3.0-only"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [
+    {
+      "name": "libc6",
+      "type": "depends",
+      "constraint": "(>= 2.27)"
+    },
+    {
+      "name": "libgcc-s1",
+      "type": "depends"
+    },
+    {
+      "name": "libstdc++6",
+      "type": "depends"
+    },
+    {
+      "name": "zlib1g",
+      "type": "depends"
+    },
+    {
+      "name": "ca-certificates",
+      "type": "depends"
+    }
+  ],
+  "sources": [
+    {
+      "name": "pgaskin/vento",
+      "url": "https://github.com/pgaskin/vento/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "vento_8-1_amd64.deb",
+      "package_size_bytes": 26615956,
+      "sha256": "b3ab59ea8481139da109f66d89bd5b2ad74bc3b99c63d61c0d187bb912fb12f7"
+    }
+  ],
+  "files": [
+    {
+      "path": "/usr/bin/vento",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/lib/vento/lib/libvento_freerdp.so",
+      "size_bytes": 12344240
+    },
+    {
+      "path": "/usr/lib/vento/lib/libvento_libvnc.so",
+      "size_bytes": 3604808
+    },
+    {
+      "path": "/usr/lib/vento/lib/libvento_realvnc.so",
+      "size_bytes": 5195040
+    },
+    {
+      "path": "/usr/lib/vento/lib/libvento_tigervnc.so",
+      "size_bytes": 4364040
+    },
+    {
+      "path": "/usr/lib/vento/vento",
+      "size_bytes": 45965336
+    },
+    {
+      "path": "/usr/share/doc/vento/copyright",
+      "size_bytes": 348
+    }
+  ],
+  "filename": "vento_8-1_amd64.deb",
+  "sha256": "b3ab59ea8481139da109f66d89bd5b2ad74bc3b99c63d61c0d187bb912fb12f7",
+  "package_size_bytes": 26615956
+}

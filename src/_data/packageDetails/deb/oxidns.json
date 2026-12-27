@@ -1,0 +1,452 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "oxidns",
+  "pkgbase": "oxidns",
+  "version": "1.7.1-1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "description": "High-performance programmable DNS engine written in Rust",
+  "url": "https://oxidns.org",
+  "licenses": [
+    "GPL-3.0-or-later"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [
+    {
+      "name": "libc6",
+      "type": "depends",
+      "constraint": "(>= 2.39)"
+    },
+    {
+      "name": "libgcc-s1",
+      "type": "depends"
+    },
+    {
+      "name": "ca-certificates",
+      "type": "depends"
+    }
+  ],
+  "sources": [
+    {
+      "name": "svenshi/oxidns",
+      "url": "https://github.com/svenshi/oxidns/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "oxidns_1.7.1-1_amd64.deb",
+      "package_size_bytes": 8033572,
+      "sha256": "0f7ef6e6f327f8fa291909cd3f06953668f01c3496e67815bd076db5606e3021"
+    },
+    {
+      "arch": "arm64",
+      "filename": "oxidns_1.7.1-1_arm64.deb",
+      "package_size_bytes": 8115806,
+      "sha256": "388fb10769e246f446fd5b4e91d845f967f08ae0db0ad496ddd6fd5496742400"
+    }
+  ],
+  "files": [
+    {
+      "path": "/etc/oxidns/config.yaml",
+      "size_bytes": 1000
+    },
+    {
+      "path": "/usr/bin/oxidns",
+      "size_bytes": 14060920
+    },
+    {
+      "path": "/usr/lib/systemd/system/oxidns.service",
+      "size_bytes": 281
+    },
+    {
+      "path": "/usr/share/doc/oxidns/copyright",
+      "size_bytes": 35340
+    },
+    {
+      "path": "/usr/share/oxidns/webui/404.html",
+      "size_bytes": 12234
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next.!KGNvbnNvbGUp.__PAGE__.txt",
+      "size_bytes": 1511
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next.!KGNvbnNvbGUp.txt",
+      "size_bytes": 3223
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next._full.txt",
+      "size_bytes": 10783
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next._head.txt",
+      "size_bytes": 1557
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next._index.txt",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/share/oxidns/webui/__next._tree.txt",
+      "size_bytes": 599
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/01y09tmbo2o75.js",
+      "size_bytes": 19052
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0249250pmuipj.js",
+      "size_bytes": 31660
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/031dkpm1kwaf3.js",
+      "size_bytes": 12698
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/03~yq9q893hmn.js",
+      "size_bytes": 112594
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/096kwpuy8kelc.js",
+      "size_bytes": 761
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/09_zmxm.zhvds.js",
+      "size_bytes": 203383
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0a24bkfrn-vnc.js",
+      "size_bytes": 17848
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0c94qgj1nwut3.js",
+      "size_bytes": 61550
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0cgjc57mwpa~8.js",
+      "size_bytes": 140
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0dmrj7lo-hwc4.js",
+      "size_bytes": 28691
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0f~4v4~4i1fy0.js",
+      "size_bytes": 494545
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0hwes.cll~3k3.css",
+      "size_bytes": 4159
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0l.q09s.f-m9f.js",
+      "size_bytes": 24041
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0l88axm~s883g.js",
+      "size_bytes": 188657
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0lm50z_xuj1~6.js",
+      "size_bytes": 33758
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0mdhi37_87apc.js",
+      "size_bytes": 55013
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0n5.ia7xb~a2v.js",
+      "size_bytes": 10620
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0of2yy4b9kdcb.css",
+      "size_bytes": 182817
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0pu31exq4p_b4.js",
+      "size_bytes": 141
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0sv7h7h6fuzed.js",
+      "size_bytes": 46585
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0ujg9wyvthkw6.js",
+      "size_bytes": 54638
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0vbuz71fputu5.js",
+      "size_bytes": 445221
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0xwfgncp3tgts.js",
+      "size_bytes": 203490
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0xxjfcrh6e62k.js",
+      "size_bytes": 52182
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/0yme_449dfxdw.js",
+      "size_bytes": 51049
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/10te08gja98n1.js",
+      "size_bytes": 3377
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/11h8iy4o1ek.s.js",
+      "size_bytes": 566110
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/13fhpt9rcm2d1.js",
+      "size_bytes": 821733
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/14hsnwni_z2-3.js",
+      "size_bytes": 139
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/chunks/turbopack-0hen0a7m4ykqi.js",
+      "size_bytes": 10580
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/13bf9871fe164e7f-s.0s19wthhh_6~m.woff2",
+      "size_bytes": 2020
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/1bffadaabf893a1e-s.16ipb6fqu393i.woff2",
+      "size_bytes": 85272
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/2bbe8d2671613f1f-s.067x_6k0k23tk.woff2",
+      "size_bytes": 10280
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/2c55a0e60120577a-s.0bjc5tiuqdqro.woff2",
+      "size_bytes": 25844
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/3fe682a82f50d426-s.09q3q1i5159bl.woff2",
+      "size_bytes": 15204
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/5476f68d60460930-s.0wxq9webf.ew4.woff2",
+      "size_bytes": 19044
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/70bc3e132a0a741e-s.p.1409xf.ylxg8g.woff2",
+      "size_bytes": 40480
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/71b036adf157cdcf-s.03nf~dfjdkf~..woff2",
+      "size_bytes": 9084
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+      "size_bytes": 48432
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/89b21bb081cb7469-s.0gfhww.tctz1o.woff2",
+      "size_bytes": 7468
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/9c72aa0f40e4eef8-s.0m6w47a4e5dy9.woff2",
+      "size_bytes": 18744
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/ad66f9afd8947f86-s.11u06r12fd6v_.woff2",
+      "size_bytes": 11272
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/media/cc545e633e20c56d-s.0dza.stei.9v7.woff2",
+      "size_bytes": 12064
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/oFCsBEFzgfLXTdu-FPCSb/_buildManifest.js",
+      "size_bytes": 219
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/oFCsBEFzgfLXTdu-FPCSb/_clientMiddlewareManifest.js",
+      "size_bytes": 96
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_next/static/oFCsBEFzgfLXTdu-FPCSb/_ssgManifest.js",
+      "size_bytes": 80
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found.html",
+      "size_bytes": 12234
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found.txt",
+      "size_bytes": 7558
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._full.txt",
+      "size_bytes": 7558
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._head.txt",
+      "size_bytes": 1608
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._index.txt",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._not-found.__PAGE__.txt",
+      "size_bytes": 1502
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._not-found.txt",
+      "size_bytes": 524
+    },
+    {
+      "path": "/usr/share/oxidns/webui/_not-found/__next._tree.txt",
+      "size_bytes": 373
+    },
+    {
+      "path": "/usr/share/oxidns/webui/index.html",
+      "size_bytes": 46760
+    },
+    {
+      "path": "/usr/share/oxidns/webui/index.txt",
+      "size_bytes": 10783
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logo-dark.png",
+      "size_bytes": 25551
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logo-light.png",
+      "size_bytes": 27616
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs.html",
+      "size_bytes": 47426
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs.txt",
+      "size_bytes": 11050
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next.!KGNvbnNvbGUp.logs.__PAGE__.txt",
+      "size_bytes": 1384
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next.!KGNvbnNvbGUp.logs.txt",
+      "size_bytes": 524
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next.!KGNvbnNvbGUp.txt",
+      "size_bytes": 3223
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next._full.txt",
+      "size_bytes": 11050
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next._head.txt",
+      "size_bytes": 1557
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next._index.txt",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/share/oxidns/webui/logs/__next._tree.txt",
+      "size_bytes": 667
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins.html",
+      "size_bytes": 38618
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins.txt",
+      "size_bytes": 11212
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next.!KGNvbnNvbGUp.plugins.__PAGE__.txt",
+      "size_bytes": 1509
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next.!KGNvbnNvbGUp.plugins.txt",
+      "size_bytes": 524
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next.!KGNvbnNvbGUp.txt",
+      "size_bytes": 3223
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next._full.txt",
+      "size_bytes": 11212
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next._head.txt",
+      "size_bytes": 1557
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next._index.txt",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/share/oxidns/webui/plugins/__next._tree.txt",
+      "size_bytes": 670
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings.html",
+      "size_bytes": 44723
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings.txt",
+      "size_bytes": 11216
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next.!KGNvbnNvbGUp.settings.__PAGE__.txt",
+      "size_bytes": 1511
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next.!KGNvbnNvbGUp.settings.txt",
+      "size_bytes": 524
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next.!KGNvbnNvbGUp.txt",
+      "size_bytes": 3223
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next._full.txt",
+      "size_bytes": 11216
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next._head.txt",
+      "size_bytes": 1557
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next._index.txt",
+      "size_bytes": 3072
+    },
+    {
+      "path": "/usr/share/oxidns/webui/settings/__next._tree.txt",
+      "size_bytes": 671
+    },
+    {
+      "path": "/var/lib/oxidns/webui",
+      "size_bytes": 0
+    }
+  ],
+  "filename": "oxidns_1.7.1-1_amd64.deb",
+  "sha256": "0f7ef6e6f327f8fa291909cd3f06953668f01c3496e67815bd076db5606e3021",
+  "package_size_bytes": 8033572
+}

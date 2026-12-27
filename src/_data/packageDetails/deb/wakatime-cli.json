@@ -1,0 +1,67 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "wakatime-cli",
+  "pkgbase": "wakatime-cli",
+  "version": "2.28.5-1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "description": "Command-line interface used by WakaTime text editor plugins",
+  "url": "https://wakatime.com/plugins",
+  "licenses": [
+    "BSD-3-Clause"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [
+    {
+      "name": "ca-certificates",
+      "type": "depends"
+    }
+  ],
+  "sources": [
+    {
+      "name": "wakatime/wakatime-cli",
+      "url": "https://github.com/wakatime/wakatime-cli/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "wakatime-cli_2.28.5-1_amd64.deb",
+      "package_size_bytes": 8650740,
+      "sha256": "83f1f03264c04825cd7e0f556bfa9d72b4b9580d6e00234276a83035e080a331"
+    },
+    {
+      "arch": "arm64",
+      "filename": "wakatime-cli_2.28.5-1_arm64.deb",
+      "package_size_bytes": 7995602,
+      "sha256": "7eaa314cee5e114599c747600e70689b751e20fb04517caad6aacc1ba076a0ea"
+    }
+  ],
+  "files": [
+    {
+      "path": "/usr/bin/wakatime",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/bin/wakatime-cli",
+      "size_bytes": 22548640
+    },
+    {
+      "path": "/usr/share/doc/wakatime-cli/copyright",
+      "size_bytes": 348
+    }
+  ],
+  "filename": "wakatime-cli_2.28.5-1_amd64.deb",
+  "sha256": "83f1f03264c04825cd7e0f556bfa9d72b4b9580d6e00234276a83035e080a331",
+  "package_size_bytes": 8650740
+}

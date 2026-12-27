@@ -1,0 +1,75 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "ddns-go",
+  "pkgbase": "ddns-go",
+  "version": "6.18.5-1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "description": "Simple and easy-to-use dynamic DNS updater with WebUI",
+  "url": "https://github.com/jeessy2/ddns-go",
+  "licenses": [
+    "MIT"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [
+    {
+      "name": "ca-certificates",
+      "type": "depends"
+    }
+  ],
+  "sources": [
+    {
+      "name": "jeessy2/ddns-go",
+      "url": "https://github.com/jeessy2/ddns-go/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "ddns-go_6.18.5-1_amd64.deb",
+      "package_size_bytes": 4779856,
+      "sha256": "f8b7d9cd94774bb71b4b8cb903960986e57f47fe03c1140d5ab0008456de38b8"
+    },
+    {
+      "arch": "arm64",
+      "filename": "ddns-go_6.18.5-1_arm64.deb",
+      "package_size_bytes": 4326758,
+      "sha256": "a27db2b331d7bf4e7d8a6480ec7e2108cb732ad2c7531ebeee992166fbaf4cbb"
+    }
+  ],
+  "files": [
+    {
+      "path": "/usr/bin/ddns-go",
+      "size_bytes": 11710626
+    },
+    {
+      "path": "/usr/lib/systemd/system/ddns-go.service",
+      "size_bytes": 322
+    },
+    {
+      "path": "/usr/share/doc/ddns-go/README.md",
+      "size_bytes": 11780
+    },
+    {
+      "path": "/usr/share/doc/ddns-go/README_EN.md",
+      "size_bytes": 7305
+    },
+    {
+      "path": "/usr/share/doc/ddns-go/copyright",
+      "size_bytes": 1062
+    }
+  ],
+  "filename": "ddns-go_6.18.5-1_amd64.deb",
+  "sha256": "f8b7d9cd94774bb71b4b8cb903960986e57f47fe03c1140d5ab0008456de38b8",
+  "package_size_bytes": 4779856
+}

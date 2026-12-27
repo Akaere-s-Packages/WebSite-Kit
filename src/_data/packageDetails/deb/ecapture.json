@@ -1,0 +1,66 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "ecapture",
+  "pkgbase": "ecapture",
+  "version": "2.12.2-1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "description": "eBPF-based TLS and system audit tracing utility for Linux",
+  "url": "https://ecapture.cc",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [],
+  "sources": [
+    {
+      "name": "gojue/ecapture",
+      "url": "https://github.com/gojue/ecapture/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "ecapture_2.12.2-1_amd64.deb",
+      "package_size_bytes": 10896470,
+      "sha256": "0c4ffbb8ccd10d5f6bfbbfb13030d5f6dde98b9029e67fafca82751dea0a191d"
+    },
+    {
+      "arch": "arm64",
+      "filename": "ecapture_2.12.2-1_arm64.deb",
+      "package_size_bytes": 9854362,
+      "sha256": "0e9ed1c9c040410052bf78969c3c573e14be358b45b130322327ca15a800dea1"
+    }
+  ],
+  "files": [
+    {
+      "path": "/usr/bin/ecapture",
+      "size_bytes": 26704344
+    },
+    {
+      "path": "/usr/share/doc/ecapture/README-zh_Hans.md",
+      "size_bytes": 19236
+    },
+    {
+      "path": "/usr/share/doc/ecapture/README.md",
+      "size_bytes": 19166
+    },
+    {
+      "path": "/usr/share/doc/ecapture/copyright",
+      "size_bytes": 11348
+    }
+  ],
+  "filename": "ecapture_2.12.2-1_amd64.deb",
+  "sha256": "0c4ffbb8ccd10d5f6bfbbfb13030d5f6dde98b9029e67fafca82751dea0a191d",
+  "package_size_bytes": 10896470
+}

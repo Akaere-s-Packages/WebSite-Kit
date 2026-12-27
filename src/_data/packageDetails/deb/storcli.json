@@ -1,0 +1,78 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "storcli",
+  "pkgbase": "storcli",
+  "version": "007.3811.0000-1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "description": "CLI program for Broadcom / LSI MegaRAID and HBA controllers",
+  "url": "https://www.broadcom.com/",
+  "licenses": [
+    "LicenseRef-Broadcom-Proprietary"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T11:00:37Z",
+  "first_submitted": "2026-12-25T11:00:37Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [],
+  "sources": [
+    {
+      "name": "storcli",
+      "url": "https://www.broadcom.com/"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "storcli_007.3811.0000-1_amd64.deb",
+      "package_size_bytes": 6313290,
+      "sha256": "4401935aa1ab63d294ea66c3b8dac595476550c17d496af33eeefb310145d29a"
+    },
+    {
+      "arch": "arm64",
+      "filename": "storcli_007.3811.0000-1_arm64.deb",
+      "package_size_bytes": 5671256,
+      "sha256": "5dfc6d7a898492d1438e716705304ddd914e789fb2f6d81b140e0c87895f564c"
+    }
+  ],
+  "files": [
+    {
+      "path": "/opt/MegaRAID/storcli/storcli",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/MegaRAID/storcli/storcli-legacy",
+      "size_bytes": 0
+    },
+    {
+      "path": "/opt/MegaRAID/storcli/storcli64",
+      "size_bytes": 0
+    },
+    {
+      "path": "/usr/bin/storcli",
+      "size_bytes": 8893088
+    },
+    {
+      "path": "/usr/bin/storcli-legacy",
+      "size_bytes": 8208384
+    },
+    {
+      "path": "/usr/share/doc/storcli/ThirdPartyLicenseNotice.pdf",
+      "size_bytes": 501000
+    },
+    {
+      "path": "/usr/share/doc/storcli/copyright",
+      "size_bytes": 399
+    }
+  ],
+  "filename": "storcli_007.3811.0000-1_amd64.deb",
+  "sha256": "4401935aa1ab63d294ea66c3b8dac595476550c17d496af33eeefb310145d29a",
+  "package_size_bytes": 6313290
+}

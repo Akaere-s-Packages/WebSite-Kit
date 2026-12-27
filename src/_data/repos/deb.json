@@ -1,0 +1,170 @@
+[
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "ddns-go",
+    "pkgbase": "ddns-go",
+    "version": "6.18.5-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "Simple and easy-to-use dynamic DNS updater with WebUI",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/ddns-go/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "ecapture",
+    "pkgbase": "ecapture",
+    "version": "2.12.2-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "eBPF-based TLS and system audit tracing utility for Linux",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/ecapture/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "oxidns",
+    "pkgbase": "oxidns",
+    "version": "1.7.1-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "High-performance programmable DNS engine written in Rust",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/oxidns/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "q-dns",
+    "pkgbase": "q-dns",
+    "version": "0.19.12-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "Tiny command-line DNS client with DoT, DoH, DoQ and ODoH support",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/q-dns/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "storcli",
+    "pkgbase": "storcli",
+    "version": "007.3811.0000-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "CLI program for Broadcom / LSI MegaRAID and HBA controllers",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T11:00:37Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/storcli/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "vento",
+    "pkgbase": "vento",
+    "version": "8-1",
+    "architectures": [
+      "amd64"
+    ],
+    "description": "Fast, fluid VNC, RDP, SPICE and RustDesk remote desktop client",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/vento/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "vkpeak",
+    "pkgbase": "vkpeak",
+    "version": "20260527-1",
+    "architectures": [
+      "amd64"
+    ],
+    "description": "Vulkan device peak compute and bandwidth profiling tool",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/vkpeak/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "wakatime-cli",
+    "pkgbase": "wakatime-cli",
+    "version": "2.28.5-1",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ],
+    "description": "Command-line interface used by WakaTime text editor plugins",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T15:37:23Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/wakatime-cli/"
+  },
+  {
+    "repo": "deb",
+    "distro": "deb",
+    "source_type": "nfpm",
+    "name": "y-cruncher",
+    "pkgbase": "y-cruncher",
+    "version": "0.8.7.9547-1",
+    "architectures": [
+      "amd64"
+    ],
+    "description": "Scalable multi-threaded Pi-benchmark and constant computation tool",
+    "maintainer": "Akaere Packages",
+    "last_updated": "2026-12-27T06:42:17Z",
+    "first_added": "2026-12-25T11:00:37Z",
+    "outdated": false,
+    "build_status": "published",
+    "detail_url": "/packages/deb/y-cruncher/"
+  }
+]

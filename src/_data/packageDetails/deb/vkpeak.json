@@ -1,0 +1,73 @@
+{
+  "repo": "deb",
+  "distro": "deb",
+  "source_type": "nfpm",
+  "name": "vkpeak",
+  "pkgbase": "vkpeak",
+  "version": "20260527-1",
+  "architectures": [
+    "amd64"
+  ],
+  "description": "Vulkan device peak compute and bandwidth profiling tool",
+  "url": "https://github.com/nihui/vkpeak",
+  "licenses": [
+    "MIT"
+  ],
+  "maintainer": "Akaere Packages",
+  "packager": "Akaere Packages <packages@pysio.online>",
+  "first_added": "2026-12-25T15:37:23Z",
+  "first_submitted": "2026-12-25T15:37:23Z",
+  "last_updated": "2026-12-27T06:42:17Z",
+  "build_status": "published",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52068960694",
+  "dependencies": [
+    {
+      "name": "libc6",
+      "type": "depends",
+      "constraint": "(>= 2.14)"
+    },
+    {
+      "name": "libstdc++6",
+      "type": "depends"
+    },
+    {
+      "name": "libgcc-s1",
+      "type": "depends"
+    },
+    {
+      "name": "libvulkan1",
+      "type": "depends"
+    }
+  ],
+  "sources": [
+    {
+      "name": "nihui/vkpeak",
+      "url": "https://github.com/nihui/vkpeak/releases"
+    }
+  ],
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "filename": "vkpeak_20260527-1_amd64.deb",
+      "package_size_bytes": 1444898,
+      "sha256": "0c02dc3938de7cef4d3c6337b501776b8186bf980376c7363b30fe826a655e21"
+    }
+  ],
+  "files": [
+    {
+      "path": "/usr/bin/vkpeak",
+      "size_bytes": 3770784
+    },
+    {
+      "path": "/usr/share/doc/vkpeak/README.md",
+      "size_bytes": 3870
+    },
+    {
+      "path": "/usr/share/doc/vkpeak/copyright",
+      "size_bytes": 1072
+    }
+  ],
+  "filename": "vkpeak_20260527-1_amd64.deb",
+  "sha256": "0c02dc3938de7cef4d3c6337b501776b8186bf980376c7363b30fe826a655e21",
+  "package_size_bytes": 1444898
+}
