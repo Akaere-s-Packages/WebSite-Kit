@@ -15,37 +15,32 @@
   ],
   "sources": [
     {
-      "name": "LICENSE-2026.52.0",
-      "url": "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/2026.52.0/LICENSE"
+      "name": "LICENSE-2026.52.1",
+      "url": "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/2026.52.1/LICENSE"
     },
     {
-      "name": "ladybird_2026.52.0-1~ubuntu26.04_amd64.deb",
-      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_amd64.deb"
+      "name": "ladybird_2026.52.1-1~ubuntu26.04_amd64.deb",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.1-1~ubuntu26.04_amd64.deb"
     },
     {
-      "name": "ladybird_2026.52.0-1~ubuntu26.04_amd64.deb.asc",
-      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_amd64.deb.asc"
+      "name": "ladybird_2026.52.1-1~ubuntu26.04_amd64.deb.asc",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.1-1~ubuntu26.04_amd64.deb.asc"
     },
     {
-      "name": "ladybird_2026.52.0-1~ubuntu26.04_arm64.deb",
-      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_arm64.deb"
+      "name": "ladybird_2026.52.1-1~ubuntu26.04_arm64.deb",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.1-1~ubuntu26.04_arm64.deb"
     },
     {
-      "name": "ladybird_2026.52.0-1~ubuntu26.04_arm64.deb.asc",
-      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu26.04_arm64.deb.asc"
+      "name": "ladybird_2026.52.1-1~ubuntu26.04_arm64.deb.asc",
+      "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.1-1~ubuntu26.04_arm64.deb.asc"
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936358",
-  "version": "2026.52.0-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52379638169/job/162016709583",
+  "version": "2026.52.1-1",
+  "last_updated": "2026-12-28T20:38:50Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
-    {
-      "name": "gcc-libs",
-      "type": "depends",
-      "repo": "core"
-    },
     {
       "name": "glib2",
       "type": "depends",
@@ -57,9 +52,19 @@
       "repo": "core"
     },
     {
+      "name": "libatomic",
+      "type": "depends",
+      "repo": "core"
+    },
+    {
       "name": "libdrm",
       "type": "depends",
       "repo": "extra"
+    },
+    {
+      "name": "libgcc",
+      "type": "depends",
+      "repo": "core"
     },
     {
       "name": "libglvnd",
@@ -75,6 +80,11 @@
       "name": "libpulse",
       "type": "depends",
       "repo": "extra"
+    },
+    {
+      "name": "libstdc++",
+      "type": "depends",
+      "repo": "core"
     },
     {
       "name": "libxcb",
@@ -118,15 +128,15 @@
       "description": "additional media codecs"
     }
   ],
-  "package_size_bytes": 270700967,
+  "package_size_bytes": 271371369,
   "files": [
     {
       "path": "/opt/ladybird/bin/ladybird",
-      "size_bytes": 17499576
+      "size_bytes": 17576504
     },
     {
       "path": "/opt/ladybird/bin/ladybird-driver",
-      "size_bytes": 7986384
+      "size_bytes": 7983696
     },
     {
       "path": "/opt/ladybird/lib/libavcodec-ladybird.so.63 -> libavcodec-ladybird.so.63.24.100",
@@ -210,31 +220,31 @@
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-audio",
-      "size_bytes": 2497232
+      "size_bytes": 2495056
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-camera",
-      "size_bytes": 2344976
+      "size_bytes": 2342096
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-gpu",
-      "size_bytes": 18262424
+      "size_bytes": 18264664
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-hub",
-      "size_bytes": 30187536
+      "size_bytes": 30378320
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-image",
-      "size_bytes": 7774800
+      "size_bytes": 7771984
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-media",
-      "size_bytes": 3843728
+      "size_bytes": 3840080
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-net",
-      "size_bytes": 13576168
+      "size_bytes": 13584296
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-probe",
@@ -242,19 +252,19 @@
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-render",
-      "size_bytes": 84533072
+      "size_bytes": 84647184
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-symbolizer",
-      "size_bytes": 1669456
+      "size_bytes": 1669200
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-video",
-      "size_bytes": 2458256
+      "size_bytes": 2453840
     },
     {
       "path": "/opt/ladybird/libexec/ladybird-webrtc",
-      "size_bytes": 10054608
+      "size_bytes": 10360720
     },
     {
       "path": "/opt/ladybird/share/Lagom/fonts/NotoEmoji.ttf",
@@ -330,7 +340,7 @@
     },
     {
       "path": "/opt/ladybird/share/Lagom/ladybird/LICENSES.txt.br",
-      "size_bytes": 73668
+      "size_bytes": 73579
     },
     {
       "path": "/opt/ladybird/share/Lagom/ladybird/Noto-COLRv1.ttf",
@@ -917,14 +927,6 @@
       "size_bytes": 469105
     },
     {
-      "path": "/opt/ladybird/share/Lagom/ladybird/templates/directory.html",
-      "size_bytes": 1590
-    },
-    {
-      "path": "/opt/ladybird/share/Lagom/ladybird/templates/error.html",
-      "size_bytes": 7343
-    },
-    {
       "path": "/opt/ladybird/share/Lagom/ladybird/utils.js",
       "size_bytes": 996
     },
@@ -965,8 +967,8 @@
       "size_bytes": 1863
     }
   ],
-  "filename": "ladybird-bin-2026.52.0-1-x86_64.pkg.tar.zst",
-  "sha256": "74fb59f2777c1650ca187093250b7a3910716ac3f43d3986015a565f1e2c501b",
+  "filename": "ladybird-bin-2026.52.1-1-x86_64.pkg.tar.zst",
+  "sha256": "808596b7b86b8cd5024208af0e785c21a6342256665bf80bba5f373f61eeaac9",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
