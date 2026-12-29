@@ -14,9 +14,9 @@
     "MIT"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52143295719/job/161237137683",
-  "version": "19.8.15-1",
-  "last_updated": "2026-12-27T17:20:29Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52514894380/job/162469650557",
+  "version": "19.8.16-1",
+  "last_updated": "2026-12-29T12:00:16Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -85,11 +85,11 @@
       "description": "compositor-specific backend for Wayland computer tool input"
     }
   ],
-  "package_size_bytes": 390225464,
+  "package_size_bytes": 390991416,
   "files": [
     {
       "path": "/usr/bin/omp",
-      "size_bytes": 390085136
+      "size_bytes": 390851088
     },
     {
       "path": "/usr/share/bash-completion/completions/omp",
@@ -110,21 +110,21 @@
   ],
   "sources": [
     {
-      "name": "LICENSE-19.8.15-1",
-      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.15/LICENSE"
+      "name": "LICENSE-19.8.16-1",
+      "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.8.16/LICENSE"
     },
     {
-      "name": "omp-19.8.15-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-x64"
+      "name": "omp-19.8.16-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-linux-x64"
     },
     {
-      "name": "omp-19.8.15-1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-arm64"
+      "name": "omp-19.8.16-1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-linux-arm64"
     }
   ],
   "required_by": [],
-  "filename": "oh-my-pi-bin-19.8.15-1-x86_64.pkg.tar.zst",
-  "sha256": "5c7510f4f9dce5ef8702b6f876fb1eec8e9df0de370d7475cd85be1fde05171d",
+  "filename": "oh-my-pi-bin-19.8.16-1-x86_64.pkg.tar.zst",
+  "sha256": "208ff3fa16f6d29a4cddbbb8cdd1613f23f732041d12b8ec1daa40360048ca05",
   "repo": "archlinux",
   "first_added": "2026-09-03T10:26:43Z"
 }
