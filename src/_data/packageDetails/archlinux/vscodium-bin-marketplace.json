@@ -22,9 +22,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159422852179",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52715472922/job/163148883188",
   "version": "1.76.0-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "last_updated": "2026-12-30T08:57:29Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -50,7 +50,7 @@
     }
   ],
   "filename": "vscodium-bin-marketplace-1.76.0-1-any.pkg.tar.zst",
-  "sha256": "88b6b3183e97119888cd80f7a2dfef17f0f661c25da263e6f410757646684524",
+  "sha256": "9e45e15d2ad8c648727752f53dbc435d32f53315343a815707bac5f02b871218",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }

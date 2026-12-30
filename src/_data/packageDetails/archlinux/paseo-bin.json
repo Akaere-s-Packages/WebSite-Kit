@@ -6,7 +6,7 @@
   "maintainer": "jinzhongjia",
   "submitter": "jinzhongjia",
   "votes": 6,
-  "popularity": 1.662685,
+  "popularity": 1.442044,
   "first_submitted": "2026-05-28T17:01:37Z",
   "description": "One interface for all your Claude Code, Codex and OpenCode agents (Electron desktop app)",
   "url": "https://paseo.sh",
@@ -15,12 +15,12 @@
   ],
   "sources": [
     {
-      "name": "paseo-bin-0.23.0.tar.gz",
-      "url": "https://github.com/getpaseo/paseo/releases/download/v0.23.0/Paseo-0.23.0-x64.tar.gz"
+      "name": "paseo-bin-0.23.1.tar.gz",
+      "url": "https://github.com/getpaseo/paseo/releases/download/v0.23.1/Paseo-0.23.1-x64.tar.gz"
     },
     {
-      "name": "LICENSE-0.23.0",
-      "url": "https://raw.githubusercontent.com/getpaseo/paseo/v0.23.0/LICENSE"
+      "name": "LICENSE-0.23.1",
+      "url": "https://raw.githubusercontent.com/getpaseo/paseo/v0.23.1/LICENSE"
     },
     {
       "name": "paseo.desktop"
