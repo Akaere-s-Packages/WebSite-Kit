@@ -25,7 +25,7 @@
     "maintainer": "viridivn",
     "last_updated": "2026-12-30T01:06:49Z",
     "first_added": "2026-12-24T06:36:17Z",
-    "outdated": false,
+    "outdated": true,
     "build_status": "published",
     "detail_url": "/packages/archlinux/antigravity-cli/"
   },
@@ -115,7 +115,7 @@
     "maintainer": "Glucy2",
     "last_updated": "2026-12-30T16:52:16Z",
     "first_added": "2026-12-24T06:36:17Z",
-    "outdated": false,
+    "outdated": true,
     "build_status": "published",
     "detail_url": "/packages/archlinux/ddns-go-bin/"
   },
@@ -340,7 +340,7 @@
     "maintainer": "bjin",
     "last_updated": "2026-12-30T01:08:52Z",
     "first_added": "2026-09-03T10:26:43Z",
-    "outdated": false,
+    "outdated": true,
     "build_status": "published",
     "detail_url": "/packages/archlinux/oh-my-pi-bin/"
   },
@@ -380,12 +380,12 @@
     "source_type": "aur",
     "name": "optiscaler-client-bin",
     "pkgbase": "optiscaler-client-bin",
-    "version": "1.2.0-1",
+    "version": "1.2.1-1",
     "description": "A modern manager for OptiScaler",
     "maintainer": "nasir91",
-    "last_updated": "2026-12-30T01:13:56Z",
+    "last_updated": "2026-12-30T22:41:16Z",
     "first_added": "2026-12-24T06:36:17Z",
-    "outdated": true,
+    "outdated": false,
     "build_status": "published",
     "detail_url": "/packages/archlinux/optiscaler-client-bin/"
   },

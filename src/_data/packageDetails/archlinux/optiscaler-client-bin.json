@@ -31,9 +31,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52652120177/job/162939873686",
-  "version": "1.2.0-1",
-  "last_updated": "2026-12-30T01:13:56Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52854513318/job/163620343800",
+  "version": "1.2.1-1",
+  "last_updated": "2026-12-30T22:41:16Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -57,11 +57,11 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 58082055,
+  "package_size_bytes": 58095559,
   "files": [
     {
       "path": "/opt/optiscaler-client/OptiscalerClient",
-      "size_bytes": 46141274
+      "size_bytes": 46154778
     },
     {
       "path": "/opt/optiscaler-client/libHarfBuzzSharp.so",
@@ -88,8 +88,8 @@
       "size_bytes": 35149
     }
   ],
-  "filename": "optiscaler-client-bin-1.2.0-1-x86_64.pkg.tar.zst",
-  "sha256": "69abf250b883c5c3336c9ed3d9c00e20deca5954ae169b59677107a4c04a5fd0",
+  "filename": "optiscaler-client-bin-1.2.1-1-x86_64.pkg.tar.zst",
+  "sha256": "2751a8bd2d93a8ba91501c4ecf8e248c823fbbd2fad418e66fa0028ed4317fa4",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
