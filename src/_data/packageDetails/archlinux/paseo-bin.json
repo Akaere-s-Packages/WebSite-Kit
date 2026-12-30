@@ -36,9 +36,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52440387955/job/162221859825",
-  "version": "0.23.0-1",
-  "last_updated": "2026-12-29T03:26:46Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52796326046/job/163422418450",
+  "version": "0.23.1-1",
+  "last_updated": "2026-12-30T16:58:20Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -167,7 +167,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 528168353,
+  "package_size_bytes": 528215961,
   "files": [
     {
       "path": "/opt/Paseo/LICENSE.electron.txt",
@@ -454,16 +454,16 @@
       "size_bytes": 1158
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-e5e8f25a82c9ffd9e67d8363984eb412.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-55b50b04d03bb1295f6c46597ae92308.js",
       "size_bytes": 159324
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-e5e8f25a82c9ffd9e67d8363984eb412.js.br",
-      "size_bytes": 35281
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-55b50b04d03bb1295f6c46597ae92308.js.br",
+      "size_bytes": 35260
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-e5e8f25a82c9ffd9e67d8363984eb412.js.gz",
-      "size_bytes": 42019
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__common-55b50b04d03bb1295f6c46597ae92308.js.gz",
+      "size_bytes": 42014
     },
     {
       "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js",
@@ -478,363 +478,363 @@
       "size_bytes": 1512
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-bd8951e306ebc1a50b64cb9669ab6fb2.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-b2c0d3b2639914887df94d8aa6a2919b.js",
       "size_bytes": 392764
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-bd8951e306ebc1a50b64cb9669ab6fb2.js.br",
-      "size_bytes": 42475
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-b2c0d3b2639914887df94d8aa6a2919b.js.br",
+      "size_bytes": 42473
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-bd8951e306ebc1a50b64cb9669ab6fb2.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ar-b2c0d3b2639914887df94d8aa6a2919b.js.gz",
       "size_bytes": 57296
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-1c617ff15d7550a32b989fa852fda1a4.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-fc2445c7d8a966ee37d89d653eeba360.js",
       "size_bytes": 2003676
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-1c617ff15d7550a32b989fa852fda1a4.js.br",
-      "size_bytes": 135571
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-fc2445c7d8a966ee37d89d653eeba360.js.br",
+      "size_bytes": 135679
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-1c617ff15d7550a32b989fa852fda1a4.js.gz",
-      "size_bytes": 183502
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/catalog-fc2445c7d8a966ee37d89d653eeba360.js.gz",
+      "size_bytes": 183516
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-b2641f08356e6428f27c89eeeddbec93.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-e72fb2635023e34fc97f1e905e197666.js",
       "size_bytes": 63943
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-b2641f08356e6428f27c89eeeddbec93.js.br",
-      "size_bytes": 15372
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-e72fb2635023e34fc97f1e905e197666.js.br",
+      "size_bytes": 15382
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-b2641f08356e6428f27c89eeeddbec93.js.gz",
-      "size_bytes": 18357
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/content-e72fb2635023e34fc97f1e905e197666.js.gz",
+      "size_bytes": 18353
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-45795fb699fc51ec05e20cf1f29eba2c.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-15d877919c6c1ed439e952be98f5813e.js",
       "size_bytes": 95231
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-45795fb699fc51ec05e20cf1f29eba2c.js.br",
-      "size_bytes": 23388
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-15d877919c6c1ed439e952be98f5813e.js.br",
+      "size_bytes": 23362
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-45795fb699fc51ec05e20cf1f29eba2c.js.gz",
-      "size_bytes": 29556
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/daemon-client-relay-e2ee-transport-15d877919c6c1ed439e952be98f5813e.js.gz",
+      "size_bytes": 29560
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-efc5028ec23dac5bbd17a6a06f99bfc3.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-4de868a4809528525f7584cec97fea6c.js",
       "size_bytes": 717
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-efc5028ec23dac5bbd17a6a06f99bfc3.js.br",
-      "size_bytes": 292
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-4de868a4809528525f7584cec97fea6c.js.br",
+      "size_bytes": 289
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-efc5028ec23dac5bbd17a6a06f99bfc3.js.gz",
-      "size_bytes": 346
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-bridge-4de868a4809528525f7584cec97fea6c.js.gz",
+      "size_bytes": 347
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-22845eb349f6c0bbb6d3c13bb35d2a42.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-b29d4987c5a513c4df4534ac61b0f705.js",
       "size_bytes": 3436
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-22845eb349f6c0bbb6d3c13bb35d2a42.js.br",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-b29d4987c5a513c4df4534ac61b0f705.js.br",
       "size_bytes": 1089
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-22845eb349f6c0bbb6d3c13bb35d2a42.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/desktop-attachment-store-b29d4987c5a513c4df4534ac61b0f705.js.gz",
       "size_bytes": 1214
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-46dc9ca2910b84658e8cc39b9cf4ca08.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-4f7cb4ba4c30c816675fb684426cc60d.js",
       "size_bytes": 212237
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-46dc9ca2910b84658e8cc39b9cf4ca08.js.br",
-      "size_bytes": 53843
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-4f7cb4ba4c30c816675fb684426cc60d.js.br",
+      "size_bytes": 53844
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-46dc9ca2910b84658e8cc39b9cf4ca08.js.gz",
-      "size_bytes": 66350
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/diff-panel-content-4f7cb4ba4c30c816675fb684426cc60d.js.gz",
+      "size_bytes": 66336
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-3acd3f273bd66662d5cb991662a24359.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-6717cf00f541bdcdd4b2effa6672e3cb.js",
       "size_bytes": 8893
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-3acd3f273bd66662d5cb991662a24359.js.br",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-6717cf00f541bdcdd4b2effa6672e3cb.js.br",
       "size_bytes": 4492
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-3acd3f273bd66662d5cb991662a24359.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/emitter-6717cf00f541bdcdd4b2effa6672e3cb.js.gz",
       "size_bytes": 4777
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-5fd52687cc48986bbc91aa10705a28f7.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-2bd2c04425cba61556748fef089d514b.js",
       "size_bytes": 149402
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-5fd52687cc48986bbc91aa10705a28f7.js.br",
-      "size_bytes": 36635
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-2bd2c04425cba61556748fef089d514b.js.br",
+      "size_bytes": 36642
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-5fd52687cc48986bbc91aa10705a28f7.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/es-2bd2c04425cba61556748fef089d514b.js.gz",
       "size_bytes": 43092
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-6b213c69fc6fefc9b82af1ea3048ca69.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-86ff4adf62cfe90158fd574ebced9c44.js",
       "size_bytes": 163981
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-6b213c69fc6fefc9b82af1ea3048ca69.js.br",
-      "size_bytes": 37284
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-86ff4adf62cfe90158fd574ebced9c44.js.br",
+      "size_bytes": 37267
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-6b213c69fc6fefc9b82af1ea3048ca69.js.gz",
-      "size_bytes": 43914
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/fr-86ff4adf62cfe90158fd574ebced9c44.js.gz",
+      "size_bytes": 43915
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-355691ce711474b2643ac52434b82a40.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-2b8d3c9fefb764d75f98754415f05490.js",
       "size_bytes": 3580040
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-355691ce711474b2643ac52434b82a40.js.br",
-      "size_bytes": 722779
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-2b8d3c9fefb764d75f98754415f05490.js.br",
+      "size_bytes": 723393
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-355691ce711474b2643ac52434b82a40.js.gz",
-      "size_bytes": 969686
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/html-2b8d3c9fefb764d75f98754415f05490.js.gz",
+      "size_bytes": 969687
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-00569aece6cf485800d8f736201bbdc4.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-aef574232a8db79812238d85b60ea3b9.js",
       "size_bytes": 604753
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-00569aece6cf485800d8f736201bbdc4.js.br",
-      "size_bytes": 213182
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-aef574232a8db79812238d85b60ea3b9.js.br",
+      "size_bytes": 213153
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-00569aece6cf485800d8f736201bbdc4.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-aef574232a8db79812238d85b60ea3b9.js.gz",
       "size_bytes": 258095
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-64078b428f74cebbc7542c5dda7698b9.js",
-      "size_bytes": 14992984
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js",
+      "size_bytes": 14992410
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-64078b428f74cebbc7542c5dda7698b9.js.br",
-      "size_bytes": 2786860
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js.br",
+      "size_bytes": 2787278
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-64078b428f74cebbc7542c5dda7698b9.js.gz",
-      "size_bytes": 3741574
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js.gz",
+      "size_bytes": 3741437
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-d6462e92a73dba2cbb25735680d6789a.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-cb827f081434011c56b76952bf6c1eaa.js",
       "size_bytes": 45354
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-d6462e92a73dba2cbb25735680d6789a.js.br",
-      "size_bytes": 13020
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-cb827f081434011c56b76952bf6c1eaa.js.br",
+      "size_bytes": 13015
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-d6462e92a73dba2cbb25735680d6789a.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-cb827f081434011c56b76952bf6c1eaa.js.gz",
       "size_bytes": 14799
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe6f0929039a5c34097412558d9a4aec.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe2aa4e8557ed508f064e72be8cd43a7.js",
       "size_bytes": 3532
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe6f0929039a5c34097412558d9a4aec.js.br",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe2aa4e8557ed508f064e72be8cd43a7.js.br",
       "size_bytes": 1483
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe6f0929039a5c34097412558d9a4aec.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-fe2aa4e8557ed508f064e72be8cd43a7.js.gz",
       "size_bytes": 1761
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-0900bc2e5cb32698bc4357dd9ef1fb2e.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-5f6a5851eee61a9610bff18472698a6b.js",
       "size_bytes": 3746
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-0900bc2e5cb32698bc4357dd9ef1fb2e.js.br",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-5f6a5851eee61a9610bff18472698a6b.js.br",
       "size_bytes": 1164
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-0900bc2e5cb32698bc4357dd9ef1fb2e.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/indexeddb-attachment-store-5f6a5851eee61a9610bff18472698a6b.js.gz",
       "size_bytes": 1313
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-1a622af08a6cb4099ab9aae4b1214b2f.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-18770d753403e6a6689052ac559c8e06.js",
       "size_bytes": 285854
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-1a622af08a6cb4099ab9aae4b1214b2f.js.br",
-      "size_bytes": 38827
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-18770d753403e6a6689052ac559c8e06.js.br",
+      "size_bytes": 38826
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-1a622af08a6cb4099ab9aae4b1214b2f.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ja-18770d753403e6a6689052ac559c8e06.js.gz",
       "size_bytes": 50072
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-62f0337e0c91dc53870d316c3e630266.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-174e5fbbfd8f3cdf11e1c8ec22f65f21.js",
       "size_bytes": 271395
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-62f0337e0c91dc53870d316c3e630266.js.br",
-      "size_bytes": 63153
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-174e5fbbfd8f3cdf11e1c8ec22f65f21.js.br",
+      "size_bytes": 63138
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-62f0337e0c91dc53870d316c3e630266.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-174e5fbbfd8f3cdf11e1c8ec22f65f21.js.gz",
       "size_bytes": 76585
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-d1c9029792d5a7f4faee85de1c82b6e7.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-29e45c86cee3505222e3984797f5fa13.js",
       "size_bytes": 25291
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-d1c9029792d5a7f4faee85de1c82b6e7.js.br",
-      "size_bytes": 3678
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-29e45c86cee3505222e3984797f5fa13.js.br",
+      "size_bytes": 3694
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-d1c9029792d5a7f4faee85de1c82b6e7.js.gz",
-      "size_bytes": 4600
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/katex-styles-29e45c86cee3505222e3984797f5fa13.js.gz",
+      "size_bytes": 4601
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-63631b8d4e14417abcb4caa9b4ec7962.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-02d8fc800508cada56117a1dc832cdfd.js",
       "size_bytes": 246486
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-63631b8d4e14417abcb4caa9b4ec7962.js.br",
-      "size_bytes": 38434
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-02d8fc800508cada56117a1dc832cdfd.js.br",
+      "size_bytes": 38418
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-63631b8d4e14417abcb4caa9b4ec7962.js.gz",
-      "size_bytes": 47857
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ko-02d8fc800508cada56117a1dc832cdfd.js.gz",
+      "size_bytes": 47859
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-ae07f8931656c6f7e8473cc5b05ac177.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-59fac29ea89b88e35de3a4bc19d2262c.js",
       "size_bytes": 4821
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-ae07f8931656c6f7e8473cc5b05ac177.js.br",
-      "size_bytes": 1660
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-59fac29ea89b88e35de3a4bc19d2262c.js.br",
+      "size_bytes": 1659
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-ae07f8931656c6f7e8473cc5b05ac177.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/native-file-attachment-store-59fac29ea89b88e35de3a4bc19d2262c.js.gz",
       "size_bytes": 1799
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-e6b7629fc391f46e1459bceaddcaf0d9.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-fce04799daff8854990f66a75e126d91.js",
       "size_bytes": 1783006
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-e6b7629fc391f46e1459bceaddcaf0d9.js.br",
-      "size_bytes": 442958
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-fce04799daff8854990f66a75e126d91.js.br",
+      "size_bytes": 442693
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-e6b7629fc391f46e1459bceaddcaf0d9.js.gz",
-      "size_bytes": 562460
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pane-fce04799daff8854990f66a75e126d91.js.gz",
+      "size_bytes": 562492
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-b2da46e3170f43cca406ea198d75ae01.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-23acb406fbfb769e386798097a647e71.js",
       "size_bytes": 91710
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-b2da46e3170f43cca406ea198d75ae01.js.br",
-      "size_bytes": 23283
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-23acb406fbfb769e386798097a647e71.js.br",
+      "size_bytes": 23326
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-b2da46e3170f43cca406ea198d75ae01.js.gz",
-      "size_bytes": 28386
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugin-screen-23acb406fbfb769e386798097a647e71.js.gz",
+      "size_bytes": 28382
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-34ada49dcd2839a16d8c29faa90dbc1f.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-d2fdcc1a8f702853df2d20769fb52b14.js",
       "size_bytes": 29095
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-34ada49dcd2839a16d8c29faa90dbc1f.js.br",
-      "size_bytes": 8623
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-d2fdcc1a8f702853df2d20769fb52b14.js.br",
+      "size_bytes": 8616
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-34ada49dcd2839a16d8c29faa90dbc1f.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/plugins-screen-d2fdcc1a8f702853df2d20769fb52b14.js.gz",
       "size_bytes": 10178
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-70323e49e4d753f2708f0d20c48d2265.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-bfb40b95ccdffb535a82e7ac4a093ab0.js",
       "size_bytes": 146927
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-70323e49e4d753f2708f0d20c48d2265.js.br",
-      "size_bytes": 35417
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-bfb40b95ccdffb535a82e7ac4a093ab0.js.br",
+      "size_bytes": 35407
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-70323e49e4d753f2708f0d20c48d2265.js.gz",
-      "size_bytes": 41357
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/pt-BR-bfb40b95ccdffb535a82e7ac4a093ab0.js.gz",
+      "size_bytes": 41358
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-d6722671a78cbe9dfc8420b143a8072f.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-8640f376dce128d60386cadd8f6fc269.js",
       "size_bytes": 503368
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-d6722671a78cbe9dfc8420b143a8072f.js.br",
-      "size_bytes": 44881
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-8640f376dce128d60386cadd8f6fc269.js.br",
+      "size_bytes": 44850
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-d6722671a78cbe9dfc8420b143a8072f.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/ru-8640f376dce128d60386cadd8f6fc269.js.gz",
       "size_bytes": 63269
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-37186c675ffbc8536202f1289734b13d.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-35aa48889f933204213cc6cfd2a0ef8e.js",
       "size_bytes": 266933
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-37186c675ffbc8536202f1289734b13d.js.br",
-      "size_bytes": 64694
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-35aa48889f933204213cc6cfd2a0ef8e.js.br",
+      "size_bytes": 64682
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-37186c675ffbc8536202f1289734b13d.js.gz",
-      "size_bytes": 81588
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/settings-screen-35aa48889f933204213cc6cfd2a0ef8e.js.gz",
+      "size_bytes": 81590
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-6a0ca47c269b8cd337a84ce87e9335b8.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-5d0917fba2640eb08df33fb4f93d7a1a.js",
       "size_bytes": 996128
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-6a0ca47c269b8cd337a84ce87e9335b8.js.br",
-      "size_bytes": 210672
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-5d0917fba2640eb08df33fb4f93d7a1a.js.br",
+      "size_bytes": 210751
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-6a0ca47c269b8cd337a84ce87e9335b8.js.gz",
-      "size_bytes": 270110
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/terminal-pane-5d0917fba2640eb08df33fb4f93d7a1a.js.gz",
+      "size_bytes": 270102
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-e53b33eab30909e0eaf08fb0039e7d43.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-a848a62d7e160ce6706bdc1bddb99e02.js",
       "size_bytes": 127471
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-e53b33eab30909e0eaf08fb0039e7d43.js.br",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-a848a62d7e160ce6706bdc1bddb99e02.js.br",
       "size_bytes": 31878
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-e53b33eab30909e0eaf08fb0039e7d43.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/thinking-tone.native-pcm-a848a62d7e160ce6706bdc1bddb99e02.js.gz",
       "size_bytes": 35638
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-8d012ecea715b385a830901cfa06bac9.js",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-cda4085fae135ab22f27b98f1d3f91f2.js",
       "size_bytes": 194451
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-8d012ecea715b385a830901cfa06bac9.js.br",
-      "size_bytes": 36514
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-cda4085fae135ab22f27b98f1d3f91f2.js.br",
+      "size_bytes": 36518
     },
     {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-8d012ecea715b385a830901cfa06bac9.js.gz",
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/zh-CN-cda4085fae135ab22f27b98f1d3f91f2.js.gz",
       "size_bytes": 44825
     },
     {
@@ -1031,7 +1031,7 @@
     },
     {
       "path": "/opt/Paseo/resources/app-dist/index.html.br",
-      "size_bytes": 1528
+      "size_bytes": 1525
     },
     {
       "path": "/opt/Paseo/resources/app-dist/index.html.gz",
@@ -1087,7 +1087,7 @@
     },
     {
       "path": "/opt/Paseo/resources/app.asar",
-      "size_bytes": 137989515
+      "size_bytes": 138030497
     },
     {
       "path": "/opt/Paseo/resources/app.asar.unpacked/dist/daemon/node-entrypoint-runner.js",
@@ -1371,15 +1371,19 @@
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/paseo-plugin.bundles.json",
-      "size_bytes": 30880
+      "size_bytes": 33304
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/paseo-plugin.json",
       "size_bytes": 72
     },
     {
+      "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/server/account-key.ts",
+      "size_bytes": 2096
+    },
+    {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/server/keyring-login.ts",
-      "size_bytes": 11878
+      "size_bytes": 13285
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/server/stores.ts",
@@ -1387,11 +1391,11 @@
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/server/usage.ts",
-      "size_bytes": 18641
+      "size_bytes": 19143
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/codex-usage-source/shared/input.ts",
-      "size_bytes": 689
+      "size_bytes": 737
     },
     {
       "path": "/opt/Paseo/resources/builtin-plugins/copilot-usage-source/icon.svg",
@@ -1986,8 +1990,8 @@
       "size_bytes": 1096
     }
   ],
-  "filename": "paseo-bin-0.23.0-1-x86_64.pkg.tar.zst",
-  "sha256": "63ba74970dac72c9f53269d67941fb36d6dfc5f76cf77359bf1790b050781de1",
+  "filename": "paseo-bin-0.23.1-1-x86_64.pkg.tar.zst",
+  "sha256": "38a961c8e1f168c1f76f90814565b33e22e224c7e5c053949e4fb517b928df99",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
