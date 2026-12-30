@@ -66,9 +66,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52794648425/job/163416718472",
-  "version": "7.0.3-1",
-  "last_updated": "2026-12-30T16:52:16Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52856131457/job/163625897986",
+  "version": "7.0.5-1",
+  "last_updated": "2026-12-30T22:52:02Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [],
   "package_size_bytes": 12073863,
@@ -86,8 +86,8 @@
       "size_bytes": 1062
     }
   ],
-  "filename": "ddns-go-bin-7.0.3-1-x86_64.pkg.tar.zst",
-  "sha256": "6adb71233a6fd549c247ae33234d3edd3d61a2304cb7ba2b8c640c9155921d23",
+  "filename": "ddns-go-bin-7.0.5-1-x86_64.pkg.tar.zst",
+  "sha256": "836c12ee02b6008828ceb0ebb29ebb2e3664d719c90353d9d4834d6172a3c813",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
