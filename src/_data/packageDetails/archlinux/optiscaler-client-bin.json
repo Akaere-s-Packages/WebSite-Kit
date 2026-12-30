@@ -31,9 +31,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52144298264/job/161240303570",
-  "version": "1.1.0-2",
-  "last_updated": "2026-12-27T17:25:33Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52652120177/job/162939873686",
+  "version": "1.2.0-1",
+  "last_updated": "2026-12-30T01:13:56Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -57,43 +57,11 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 80866668,
+  "package_size_bytes": 58082055,
   "files": [
     {
       "path": "/opt/optiscaler-client/OptiscalerClient",
-      "size_bytes": 67661210
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/dlss_version_map.json",
-      "size_bytes": 514
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/dlssg_sm86_manifest.json",
-      "size_bytes": 2767
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/easy_profile_editor_schema.json",
-      "size_bytes": 7538
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/fsr_version_map.json",
-      "size_bytes": 553
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/help-pages.json",
-      "size_bytes": 49733
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/profile_editor_schema.json",
-      "size_bytes": 116147
-    },
-    {
-      "path": "/opt/optiscaler-client/assets/configs/xess_version_map.json",
-      "size_bytes": 229
-    },
-    {
-      "path": "/opt/optiscaler-client/config.json",
-      "size_bytes": 2302
+      "size_bytes": 46141274
     },
     {
       "path": "/opt/optiscaler-client/libHarfBuzzSharp.so",
@@ -113,15 +81,15 @@
     },
     {
       "path": "/usr/share/icons/hicolor/256x256/apps/optiscaler-client.png",
-      "size_bytes": 1273903
+      "size_bytes": 189009
     },
     {
       "path": "/usr/share/licenses/optiscaler-client-bin/LICENSE",
       "size_bytes": 35149
     }
   ],
-  "filename": "optiscaler-client-bin-1.1.0-2-x86_64.pkg.tar.zst",
-  "sha256": "efb5873142d03bbe8e0d71f1e5a03f32754c2bb44f3253eea7e6547efb2a0222",
+  "filename": "optiscaler-client-bin-1.2.0-1-x86_64.pkg.tar.zst",
+  "sha256": "69abf250b883c5c3336c9ed3d9c00e20deca5954ae169b59677107a4c04a5fd0",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
