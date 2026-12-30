@@ -15,8 +15,8 @@
   ],
   "sources": [
     {
-      "name": "zensmu-bin-0.13.18-x86_64.tar.gz",
-      "url": "https://github.com/brauliobo/zensmu/releases/download/v0.13.18/zensmu-v0.13.18-x86_64-unknown-linux-gnu.tar.gz"
+      "name": "zensmu-bin-0.13.19-x86_64.tar.gz",
+      "url": "https://github.com/brauliobo/zensmu/releases/download/v0.13.19/zensmu-v0.13.19-x86_64-unknown-linux-gnu.tar.gz"
     }
   ],
   "build_status": "published",

@@ -18,18 +18,18 @@
       "name": "LICENSE"
     },
     {
-      "name": "antigravity-cli-1.6.4_4620199824064512-x86_64.tar.gz",
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz"
+      "name": "antigravity-cli-1.6.5_6320729260687360-x86_64.tar.gz",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.5-6320729260687360/linux-x64/cli_linux_x64.tar.gz"
     },
     {
-      "name": "antigravity-cli-1.6.4_4620199824064512-aarch64.tar.gz",
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz"
+      "name": "antigravity-cli-1.6.5_6320729260687360-aarch64.tar.gz",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.5-6320729260687360/linux-arm/cli_linux_arm64.tar.gz"
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/51578617829/job/159414936275",
-  "version": "1.6.4_4620199824064512-1",
-  "last_updated": "2026-12-24T12:10:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52651120127/job/162936507344",
+  "version": "1.6.5_6320729260687360-1",
+  "last_updated": "2026-12-30T01:06:49Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -44,19 +44,19 @@
       "description": "to authenticate and share session state from the desktop application"
     }
   ],
-  "package_size_bytes": 377485475,
+  "package_size_bytes": 376826019,
   "files": [
     {
       "path": "/usr/bin/agy",
-      "size_bytes": 377484264
+      "size_bytes": 376824808
     },
     {
       "path": "/usr/share/licenses/antigravity-cli/LICENSE",
       "size_bytes": 1211
     }
   ],
-  "filename": "antigravity-cli-1.6.4_4620199824064512-1-x86_64.pkg.tar.zst",
-  "sha256": "ed7c8198f98618e15dbeaedc3fb5a1b33ee483ea91ee235ef9b24f4eb3445446",
+  "filename": "antigravity-cli-1.6.5_6320729260687360-1-x86_64.pkg.tar.zst",
+  "sha256": "9fd64d68f185282a4a9326d99ddd484b88551fef364116dace3acf7dd4675ae6",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
