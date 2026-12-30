@@ -27,9 +27,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52651120127/job/162936507344",
-  "version": "1.6.5_6320729260687360-1",
-  "last_updated": "2026-12-30T01:06:49Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52855176551/job/163622600433",
+  "version": "1.6.6_5246849309868032-1",
+  "last_updated": "2026-12-30T22:47:08Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -44,19 +44,19 @@
       "description": "to authenticate and share session state from the desktop application"
     }
   ],
-  "package_size_bytes": 376826019,
+  "package_size_bytes": 378071203,
   "files": [
     {
       "path": "/usr/bin/agy",
-      "size_bytes": 376824808
+      "size_bytes": 378069992
     },
     {
       "path": "/usr/share/licenses/antigravity-cli/LICENSE",
       "size_bytes": 1211
     }
   ],
-  "filename": "antigravity-cli-1.6.5_6320729260687360-1-x86_64.pkg.tar.zst",
-  "sha256": "9fd64d68f185282a4a9326d99ddd484b88551fef364116dace3acf7dd4675ae6",
+  "filename": "antigravity-cli-1.6.6_5246849309868032-1-x86_64.pkg.tar.zst",
+  "sha256": "d8b8a80a473c759ee865ba672df987b24ad6146bb57621ef779cdbd45d9e0861",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
