@@ -36,9 +36,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52796326046/job/163422418450",
-  "version": "0.23.1-1",
-  "last_updated": "2026-12-30T16:58:20Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53024742219/job/164186429654",
+  "version": "0.23.2-1",
+  "last_updated": "2026-12-31T19:27:43Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -167,7 +167,7 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 528215961,
+  "package_size_bytes": 528216397,
   "files": [
     {
       "path": "/opt/Paseo/LICENSE.electron.txt",
@@ -610,6 +610,18 @@
       "size_bytes": 969687
     },
     {
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-740b2db4397fa3c99459fb64d4564453.js",
+      "size_bytes": 14992410
+    },
+    {
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-740b2db4397fa3c99459fb64d4564453.js.br",
+      "size_bytes": 2787681
+    },
+    {
+      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-740b2db4397fa3c99459fb64d4564453.js.gz",
+      "size_bytes": 3741436
+    },
+    {
       "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-aef574232a8db79812238d85b60ea3b9.js",
       "size_bytes": 604753
     },
@@ -620,18 +632,6 @@
     {
       "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-aef574232a8db79812238d85b60ea3b9.js.gz",
       "size_bytes": 258095
-    },
-    {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js",
-      "size_bytes": 14992410
-    },
-    {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js.br",
-      "size_bytes": 2787278
-    },
-    {
-      "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-b03c7d4631047eb168112c613bba757c.js.gz",
-      "size_bytes": 3741437
     },
     {
       "path": "/opt/Paseo/resources/app-dist/_expo/static/js/web/index-cb827f081434011c56b76952bf6c1eaa.js",
@@ -1031,11 +1031,11 @@
     },
     {
       "path": "/opt/Paseo/resources/app-dist/index.html.br",
-      "size_bytes": 1525
+      "size_bytes": 1528
     },
     {
       "path": "/opt/Paseo/resources/app-dist/index.html.gz",
-      "size_bytes": 1941
+      "size_bytes": 1942
     },
     {
       "path": "/opt/Paseo/resources/app-dist/manifest.json",
@@ -1087,7 +1087,7 @@
     },
     {
       "path": "/opt/Paseo/resources/app.asar",
-      "size_bytes": 138030497
+      "size_bytes": 138030527
     },
     {
       "path": "/opt/Paseo/resources/app.asar.unpacked/dist/daemon/node-entrypoint-runner.js",
@@ -1990,8 +1990,8 @@
       "size_bytes": 1096
     }
   ],
-  "filename": "paseo-bin-0.23.1-1-x86_64.pkg.tar.zst",
-  "sha256": "38a961c8e1f168c1f76f90814565b33e22e224c7e5c053949e4fb517b928df99",
+  "filename": "paseo-bin-0.23.2-1-x86_64.pkg.tar.zst",
+  "sha256": "f433f5ebe44ba457aca7a5b62137d272d117524cc2359074c7dbe436f0fc92d2",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
