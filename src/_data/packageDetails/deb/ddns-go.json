@@ -4,7 +4,7 @@
   "source_type": "nfpm",
   "name": "ddns-go",
   "pkgbase": "ddns-go",
-  "version": "7.0.2-1",
+  "version": "7.0.5-1",
   "architectures": [
     "amd64",
     "arm64"
@@ -18,9 +18,9 @@
   "packager": "Akaere Packages <packages@pysio.online>",
   "first_added": "2026-12-25T15:37:23Z",
   "first_submitted": "2026-12-25T15:37:23Z",
-  "last_updated": "2026-12-30T10:54:21Z",
+  "last_updated": "2026-12-31T11:09:55Z",
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52734658476",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52953518010",
   "dependencies": [
     {
       "name": "ca-certificates",
@@ -36,15 +36,15 @@
   "artifacts": [
     {
       "arch": "amd64",
-      "filename": "ddns-go_7.0.2-1_amd64.deb",
-      "package_size_bytes": 4916606,
-      "sha256": "5a3823e1f30a116a94f15e9bf59f20c925cf7f88e5daf74ac2f1b97e62f17e5f"
+      "filename": "ddns-go_7.0.5-1_amd64.deb",
+      "package_size_bytes": 4918148,
+      "sha256": "1268b602b7f9eee7d520e39e330222dbbd008f729a3255feb71890f31c0cb8b5"
     },
     {
       "arch": "arm64",
-      "filename": "ddns-go_7.0.2-1_arm64.deb",
-      "package_size_bytes": 4463110,
-      "sha256": "d8a67d15280d9741275a067ee342ed9c67859921747ccfb51746d28770a943b1"
+      "filename": "ddns-go_7.0.5-1_arm64.deb",
+      "package_size_bytes": 4464848,
+      "sha256": "20e148e953ff6f080ef4c639132b735e20608104624740b7de43e93496808a2a"
     }
   ],
   "files": [
@@ -58,18 +58,18 @@
     },
     {
       "path": "/usr/share/doc/ddns-go/README.md",
-      "size_bytes": 11780
+      "size_bytes": 12023
     },
     {
       "path": "/usr/share/doc/ddns-go/README_EN.md",
-      "size_bytes": 7305
+      "size_bytes": 7802
     },
     {
       "path": "/usr/share/doc/ddns-go/copyright",
       "size_bytes": 1062
     }
   ],
-  "filename": "ddns-go_7.0.2-1_amd64.deb",
-  "sha256": "5a3823e1f30a116a94f15e9bf59f20c925cf7f88e5daf74ac2f1b97e62f17e5f",
-  "package_size_bytes": 4916606
+  "filename": "ddns-go_7.0.5-1_amd64.deb",
+  "sha256": "1268b602b7f9eee7d520e39e330222dbbd008f729a3255feb71890f31c0cb8b5",
+  "package_size_bytes": 4918148
 }
