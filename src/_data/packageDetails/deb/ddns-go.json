@@ -4,7 +4,7 @@
   "source_type": "nfpm",
   "name": "ddns-go",
   "pkgbase": "ddns-go",
-  "version": "7.0.5-1",
+  "version": "7.0.9-1",
   "architectures": [
     "amd64",
     "arm64"
@@ -18,9 +18,9 @@
   "packager": "Akaere Packages <packages@pysio.online>",
   "first_added": "2026-12-25T15:37:23Z",
   "first_submitted": "2026-12-25T15:37:23Z",
-  "last_updated": "2026-12-31T11:09:55Z",
+  "last_updated": "2027-01-01T11:17:48Z",
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52953518010",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53130559993",
   "dependencies": [
     {
       "name": "ca-certificates",
@@ -36,21 +36,21 @@
   "artifacts": [
     {
       "arch": "amd64",
-      "filename": "ddns-go_7.0.5-1_amd64.deb",
-      "package_size_bytes": 4918148,
-      "sha256": "1268b602b7f9eee7d520e39e330222dbbd008f729a3255feb71890f31c0cb8b5"
+      "filename": "ddns-go_7.0.9-1_amd64.deb",
+      "package_size_bytes": 5148000,
+      "sha256": "81941601ec007c32ecbd4c341d3b05b8e5670fc44df041a68771aadc604e4b42"
     },
     {
       "arch": "arm64",
-      "filename": "ddns-go_7.0.5-1_arm64.deb",
-      "package_size_bytes": 4464848,
-      "sha256": "20e148e953ff6f080ef4c639132b735e20608104624740b7de43e93496808a2a"
+      "filename": "ddns-go_7.0.9-1_arm64.deb",
+      "package_size_bytes": 4697670,
+      "sha256": "45fd10458bd25b85d0d3a9f2ed009512726464a3b29fcbe54fcc69b280780497"
     }
   ],
   "files": [
     {
       "path": "/usr/bin/ddns-go",
-      "size_bytes": 12075170
+      "size_bytes": 12312738
     },
     {
       "path": "/usr/lib/systemd/system/ddns-go.service",
@@ -69,7 +69,7 @@
       "size_bytes": 1062
     }
   ],
-  "filename": "ddns-go_7.0.5-1_amd64.deb",
-  "sha256": "1268b602b7f9eee7d520e39e330222dbbd008f729a3255feb71890f31c0cb8b5",
-  "package_size_bytes": 4918148
+  "filename": "ddns-go_7.0.9-1_amd64.deb",
+  "sha256": "81941601ec007c32ecbd4c341d3b05b8e5670fc44df041a68771aadc604e4b42",
+  "package_size_bytes": 5148000
 }

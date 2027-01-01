@@ -5,14 +5,14 @@
     "source_type": "nfpm",
     "name": "ddns-go",
     "pkgbase": "ddns-go",
-    "version": "7.0.5-1",
+    "version": "7.0.9-1",
     "architectures": [
       "amd64",
       "arm64"
     ],
     "description": "Simple and easy-to-use dynamic DNS updater with WebUI",
     "maintainer": "Akaere Packages",
-    "last_updated": "2026-12-31T11:09:55Z",
+    "last_updated": "2027-01-01T11:17:48Z",
     "first_added": "2026-12-25T15:37:23Z",
     "outdated": false,
     "build_status": "published",
