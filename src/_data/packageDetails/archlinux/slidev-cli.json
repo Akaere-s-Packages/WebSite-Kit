@@ -15,8 +15,8 @@
   ],
   "sources": [
     {
-      "name": "cli-53.5.2.tgz",
-      "url": "https://registry.npmjs.org/@slidev/cli/-/cli-53.5.2.tgz"
+      "name": "cli-54.0.0.tgz",
+      "url": "https://registry.npmjs.org/@slidev/cli/-/cli-54.0.0.tgz"
     }
   ],
   "build_status": "published",

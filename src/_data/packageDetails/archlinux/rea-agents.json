@@ -15,8 +15,8 @@
   ],
   "sources": [
     {
-      "name": "rea-agents-7.1.0.tgz",
-      "url": "https://registry.npmjs.org/rea-agents/-/rea-agents-7.1.0.tgz"
+      "name": "rea-agents-7.2.0.tgz",
+      "url": "https://registry.npmjs.org/rea-agents/-/rea-agents-7.2.0.tgz"
     }
   ],
   "build_status": "published",
