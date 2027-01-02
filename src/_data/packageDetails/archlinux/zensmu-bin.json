@@ -20,9 +20,9 @@
     }
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/52795231253/job/163418830316",
-  "version": "0.13.19-1",
-  "last_updated": "2026-12-30T16:52:22Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53241183655/job/164876663515",
+  "version": "0.14.0-1",
+  "last_updated": "2027-01-02T03:22:57Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -77,15 +77,15 @@
       "description": "X11 windowing for zensmu-gui"
     }
   ],
-  "package_size_bytes": 24836860,
+  "package_size_bytes": 25090649,
   "files": [
     {
       "path": "/usr/bin/zensmu",
-      "size_bytes": 7835992
+      "size_bytes": 7961352
     },
     {
       "path": "/usr/bin/zensmu-gui",
-      "size_bytes": 15879696
+      "size_bytes": 16006624
     },
     {
       "path": "/usr/lib/systemd/system-sleep/zensmu-resume",
@@ -133,7 +133,7 @@
     },
     {
       "path": "/usr/share/man/man1/zensmu.1.gz",
-      "size_bytes": 2209
+      "size_bytes": 2208
     },
     {
       "path": "/usr/share/polkit-1/actions/org.zensmu.policy",
@@ -157,11 +157,11 @@
     },
     {
       "path": "/usr/share/zensmu/ryzen_smu-dkms/drv.c",
-      "size_bytes": 32851
+      "size_bytes": 34259
     },
     {
       "path": "/usr/share/zensmu/ryzen_smu-dkms/ryzen_smu_ioctl.h",
-      "size_bytes": 1156
+      "size_bytes": 1250
     },
     {
       "path": "/usr/share/zensmu/ryzen_smu-dkms/smu.c",
@@ -180,8 +180,8 @@
       "size_bytes": 332413
     }
   ],
-  "filename": "zensmu-bin-0.13.19-1-x86_64.pkg.tar.zst",
-  "sha256": "9392b94e0288d2a55e36cd70f65cfde4621d2672a1c14d537c4679698c2e5376",
+  "filename": "zensmu-bin-0.14.0-1-x86_64.pkg.tar.zst",
+  "sha256": "e3a8e38051a775686f63a1818e694dfcdf540bc3182de16d98ffd5f82b520bee",
   "repo": "archlinux",
   "first_added": "2026-12-24T06:36:17Z"
 }
