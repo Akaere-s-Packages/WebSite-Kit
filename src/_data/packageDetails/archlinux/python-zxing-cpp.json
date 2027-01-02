@@ -14,9 +14,9 @@
     "Apache-2.0"
   ],
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/48882347779/job/150327046740",
-  "version": "3.2.2-1",
-  "last_updated": "2026-12-11T21:48:59Z",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53330853797/job/165160903770",
+  "version": "3.2.3-1",
+  "last_updated": "2027-01-02T17:24:50Z",
   "packager": "Lilithya <me@lilithya.su>",
   "dependencies": [
     {
@@ -60,22 +60,22 @@
       "repo": "extra"
     }
   ],
-  "package_size_bytes": 1698009,
+  "package_size_bytes": 1702121,
   "files": [
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/METADATA",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.3.dist-info/METADATA",
       "size_bytes": 2984
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/RECORD",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.3.dist-info/RECORD",
       "size_bytes": 625
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/WHEEL",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.3.dist-info/WHEEL",
       "size_bytes": 108
     },
     {
-      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.2.dist-info/licenses/LICENSE",
+      "path": "/usr/lib/python3.14/site-packages/zxing_cpp-3.2.3.dist-info/licenses/LICENSE",
       "size_bytes": 11358
     },
     {
@@ -96,17 +96,17 @@
     },
     {
       "path": "/usr/lib/python3.14/site-packages/zxingcpp/zxingcpp.abi3.so",
-      "size_bytes": 1661816
+      "size_bytes": 1665912
     },
     {
       "path": "/usr/lib/python3.14/site-packages/zxingcpp/zxingcpp.pyi",
-      "size_bytes": 20558
+      "size_bytes": 20574
     }
   ],
   "sources": [
     {
-      "name": "zxing-cpp-3.2.2.tar.gz",
-      "url": "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.2/zxing-cpp-3.2.2.tar.gz"
+      "name": "zxing-cpp-3.2.3.tar.gz",
+      "url": "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.3/zxing-cpp-3.2.3.tar.gz"
     }
   ],
   "required_by": [
@@ -114,8 +114,8 @@
       "name": "yubico-authenticator"
     }
   ],
-  "filename": "python-zxing-cpp-3.2.2-1-x86_64.pkg.tar.zst",
-  "sha256": "6f5f6a8c26bbecb218378bc8c8e6a9bf1eaee6ba3aa8b639523d301b477c0644",
+  "filename": "python-zxing-cpp-3.2.3-1-x86_64.pkg.tar.zst",
+  "sha256": "1f2b2ab99abe1605a05e385ff4fc6ed6ca8cd874cb64cdb1fe36dbe51c0d38c1",
   "repo": "archlinux",
   "first_added": "2026-09-03T10:26:43Z"
 }
