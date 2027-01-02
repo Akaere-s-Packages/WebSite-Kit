@@ -4,7 +4,7 @@
   "source_type": "nfpm",
   "name": "ddns-go",
   "pkgbase": "ddns-go",
-  "version": "7.0.9-1",
+  "version": "7.0.10-1",
   "architectures": [
     "amd64",
     "arm64"
@@ -18,9 +18,9 @@
   "packager": "Akaere Packages <packages@pysio.online>",
   "first_added": "2026-12-25T15:37:23Z",
   "first_submitted": "2026-12-25T15:37:23Z",
-  "last_updated": "2027-01-01T11:17:48Z",
+  "last_updated": "2027-01-02T10:33:57Z",
   "build_status": "published",
-  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53130559993",
+  "build_run_url": "https://github.com/Akaere-s-Packages/Registry/actions/runs/53284822722",
   "dependencies": [
     {
       "name": "ca-certificates",
@@ -36,15 +36,15 @@
   "artifacts": [
     {
       "arch": "amd64",
-      "filename": "ddns-go_7.0.9-1_amd64.deb",
-      "package_size_bytes": 5148000,
-      "sha256": "81941601ec007c32ecbd4c341d3b05b8e5670fc44df041a68771aadc604e4b42"
+      "filename": "ddns-go_7.0.10-1_amd64.deb",
+      "package_size_bytes": 5149274,
+      "sha256": "adc0814eff4baa009b9a2834c4cf066a0c7e66dda07722986eeb6d175490a250"
     },
     {
       "arch": "arm64",
-      "filename": "ddns-go_7.0.9-1_arm64.deb",
-      "package_size_bytes": 4697670,
-      "sha256": "45fd10458bd25b85d0d3a9f2ed009512726464a3b29fcbe54fcc69b280780497"
+      "filename": "ddns-go_7.0.10-1_arm64.deb",
+      "package_size_bytes": 4698322,
+      "sha256": "987a012e2394596d6cccace85d1b460e987ca020072b18f1d87b738cb969e3f5"
     }
   ],
   "files": [
@@ -69,7 +69,7 @@
       "size_bytes": 1062
     }
   ],
-  "filename": "ddns-go_7.0.9-1_amd64.deb",
-  "sha256": "81941601ec007c32ecbd4c341d3b05b8e5670fc44df041a68771aadc604e4b42",
-  "package_size_bytes": 5148000
+  "filename": "ddns-go_7.0.10-1_amd64.deb",
+  "sha256": "adc0814eff4baa009b9a2834c4cf066a0c7e66dda07722986eeb6d175490a250",
+  "package_size_bytes": 5149274
 }
